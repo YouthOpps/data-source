@@ -7,12 +7,12 @@
   "publisher_type": "university",
   "publisher_country": "GR",
   "attribution": "Source: Aristotle University of Thessaloniki, Materials Science and Engineering",
-  "status": "success",
+  "status": "fail",
   "record_count": 1,
-  "last_attempt_at": "2026-11-28T01:52:52.806Z",
+  "last_attempt_at": "2026-11-29T00:28:01.899Z",
   "last_success_at": "2026-11-28T01:54:14.373Z",
   "last_checked_at": "2026-11-28T01:54:14.373Z",
-  "message": "Collected and checked the official MSEn intake",
-  "failure_stage": null,
-  "error": null
+  "message": "Collection failed; retained the last successful dataset",
+  "failure_stage": "collection",
+  "error": "Source could not produce a validated intake"
 }
