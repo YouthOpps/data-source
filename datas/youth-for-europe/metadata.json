@@ -6,13 +6,14 @@
   "language": "en",
   "publisher_country": null,
   "publisher_type": "aggregator",
-  "status": "success",
-  "last_attempt_at": "2026-11-28T16:55:16.236Z",
+  "status": "fail",
+  "last_attempt_at": "2026-11-29T14:34:01.793Z",
   "last_success_at": "2026-11-28T16:55:16.236Z",
   "last_checked_at": "2026-11-28T16:55:16.236Z",
   "record_count": 12,
   "inventory_scope": "complete-publisher-browse-opportunities",
-  "message": "Validated refresh retains 12 records",
-  "error": null,
-  "attribution": "Youth for Europe / Associazione Joint"
+  "message": "Collection failed; last-good data preserved",
+  "error": "Robots policy has no user-agent group: kind=HTML, characters=12543, sha256=dba2ab7b2bc1151b2afda7a4a1b1d2ed026b6c2cea7cc08321a6e8ba119adbc4",
+  "attribution": "Youth for Europe / Associazione Joint",
+  "failure_stage": "access"
 }
