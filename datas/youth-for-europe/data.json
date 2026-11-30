@@ -25,8 +25,8 @@
     "created_at": "2026-11-17T23:40:29.555Z",
     "updated_at": "2026-11-17T23:40:29.555Z",
     "first_seen_at": "2026-11-17T23:40:29.555Z",
-    "last_seen_at": "2026-11-28T16:55:16.236Z",
-    "last_checked_at": "2026-11-28T16:55:16.236Z",
+    "last_seen_at": "2026-11-30T07:54:40.331Z",
+    "last_checked_at": "2026-11-30T07:54:40.331Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-native-listing-type",
@@ -62,8 +62,8 @@
     "created_at": "2026-11-17T23:40:29.555Z",
     "updated_at": "2026-11-17T23:40:29.555Z",
     "first_seen_at": "2026-11-17T23:40:29.555Z",
-    "last_seen_at": "2026-11-28T16:55:16.236Z",
-    "last_checked_at": "2026-11-28T16:55:16.236Z",
+    "last_seen_at": "2026-11-30T07:54:40.331Z",
+    "last_checked_at": "2026-11-30T07:54:40.331Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-native-listing-type",
@@ -102,8 +102,8 @@
     "created_at": "2026-11-17T23:40:29.555Z",
     "updated_at": "2026-11-17T23:40:29.555Z",
     "first_seen_at": "2026-11-17T23:40:29.555Z",
-    "last_seen_at": "2026-11-28T16:55:16.236Z",
-    "last_checked_at": "2026-11-28T16:55:16.236Z",
+    "last_seen_at": "2026-11-30T07:54:40.331Z",
+    "last_checked_at": "2026-11-30T07:54:40.331Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-native-listing-type",
@@ -141,8 +141,8 @@
     "created_at": "2026-11-17T23:40:29.555Z",
     "updated_at": "2026-11-17T23:40:29.555Z",
     "first_seen_at": "2026-11-17T23:40:29.555Z",
-    "last_seen_at": "2026-11-28T16:55:16.236Z",
-    "last_checked_at": "2026-11-28T16:55:16.236Z",
+    "last_seen_at": "2026-11-30T07:54:40.331Z",
+    "last_checked_at": "2026-11-30T07:54:40.331Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-native-listing-type",
@@ -180,8 +180,8 @@
     "created_at": "2026-11-17T23:40:29.555Z",
     "updated_at": "2026-11-17T23:40:29.555Z",
     "first_seen_at": "2026-11-17T23:40:29.555Z",
-    "last_seen_at": "2026-11-28T16:55:16.236Z",
-    "last_checked_at": "2026-11-28T16:55:16.236Z",
+    "last_seen_at": "2026-11-30T07:54:40.331Z",
+    "last_checked_at": "2026-11-30T07:54:40.331Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-native-listing-type",
@@ -190,43 +190,6 @@
         "Native listing type: evs-project",
         "Publisher detail: https://youthforeurope.eu/project/esc-volunteering-in-a-womens-community-house-and-a-nursery/",
         "Application Closing Date (day/month/year): 30/11/2026"
-      ]
-    }
-  },
-  {
-    "id": "youth-for-europe-98444",
-    "title": "English Teaching Professional Internship in Buenos Aires, Argentina",
-    "url": "https://youthforeurope.eu/project/english-teaching-professional-internship-in-buenos-aires-argentina/",
-    "source": "youth-for-europe",
-    "source_url": "https://youthforeurope.eu/explore/?type=general&sort=latest",
-    "published_at": "2026-10-18T01:24:53+00:00",
-    "summary": "",
-    "attribution": "Youth for Europe / Associazione Joint",
-    "tags": [],
-    "location": "Buenos Aires, Argentina",
-    "deadline": "2029-11-30",
-    "language": "en",
-    "category": "volunteering",
-    "categories": [
-      "volunteering"
-    ],
-    "kind": "opportunity",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": null,
-    "created_at": "2026-10-20T10:22:46.778Z",
-    "updated_at": "2026-11-28T16:55:16.236Z",
-    "first_seen_at": "2026-10-20T10:22:46.778Z",
-    "last_seen_at": "2026-11-28T16:55:16.236Z",
-    "last_checked_at": "2026-11-28T16:55:16.236Z",
-    "status": "unknown",
-    "classification": {
-      "method": "publisher-native-listing-type",
-      "status": "classified",
-      "evidence": [
-        "Native listing type: volunteering-try",
-        "Publisher detail: https://youthforeurope.eu/project/english-teaching-professional-internship-in-buenos-aires-argentina/",
-        "Application Closing Date (day/month/year): 30/11/2029"
       ]
     }
   },
@@ -284,8 +247,8 @@
     "created_at": "2026-10-14T20:54:48.167Z",
     "updated_at": "2026-11-24T16:21:14.087Z",
     "first_seen_at": "2026-10-14T20:54:48.167Z",
-    "last_seen_at": "2026-11-28T16:55:16.236Z",
-    "last_checked_at": "2026-11-28T16:55:16.236Z",
+    "last_seen_at": "2026-11-30T07:54:40.331Z",
+    "last_checked_at": "2026-11-30T07:54:40.331Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-native-listing-type",
@@ -322,8 +285,8 @@
     "created_at": "2026-10-14T20:54:48.167Z",
     "updated_at": "2026-10-14T20:54:48.167Z",
     "first_seen_at": "2026-10-14T20:54:48.167Z",
-    "last_seen_at": "2026-11-28T16:55:16.236Z",
-    "last_checked_at": "2026-11-28T16:55:16.236Z",
+    "last_seen_at": "2026-11-30T07:54:40.331Z",
+    "last_checked_at": "2026-11-30T07:54:40.331Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-native-listing-type",
@@ -361,8 +324,8 @@
     "created_at": "2026-10-14T20:54:48.167Z",
     "updated_at": "2026-10-14T20:54:48.167Z",
     "first_seen_at": "2026-10-14T20:54:48.167Z",
-    "last_seen_at": "2026-11-28T16:55:16.236Z",
-    "last_checked_at": "2026-11-28T16:55:16.236Z",
+    "last_seen_at": "2026-11-30T07:54:40.331Z",
+    "last_checked_at": "2026-11-30T07:54:40.331Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-native-listing-type",
@@ -400,8 +363,8 @@
     "created_at": "2026-11-17T23:40:29.555Z",
     "updated_at": "2026-11-17T23:40:29.555Z",
     "first_seen_at": "2026-11-17T23:40:29.555Z",
-    "last_seen_at": "2026-11-28T16:55:16.236Z",
-    "last_checked_at": "2026-11-28T16:55:16.236Z",
+    "last_seen_at": "2026-11-30T07:54:40.331Z",
+    "last_checked_at": "2026-11-30T07:54:40.331Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-native-listing-type",
@@ -439,8 +402,8 @@
     "created_at": "2026-11-25T16:00:35.264Z",
     "updated_at": "2026-11-25T16:00:35.264Z",
     "first_seen_at": "2026-11-25T16:00:35.264Z",
-    "last_seen_at": "2026-11-28T16:55:16.236Z",
-    "last_checked_at": "2026-11-28T16:55:16.236Z",
+    "last_seen_at": "2026-11-30T07:54:40.331Z",
+    "last_checked_at": "2026-11-30T07:54:40.331Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-native-listing-type",
@@ -478,8 +441,8 @@
     "created_at": "2026-11-25T16:00:35.264Z",
     "updated_at": "2026-11-25T16:00:35.264Z",
     "first_seen_at": "2026-11-25T16:00:35.264Z",
-    "last_seen_at": "2026-11-28T16:55:16.236Z",
-    "last_checked_at": "2026-11-28T16:55:16.236Z",
+    "last_seen_at": "2026-11-30T07:54:40.331Z",
+    "last_checked_at": "2026-11-30T07:54:40.331Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-native-listing-type",
