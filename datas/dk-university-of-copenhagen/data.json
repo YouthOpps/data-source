@@ -24,8 +24,8 @@
     "created_at": "2026-10-08T20:44:07.301Z",
     "updated_at": "2026-11-17T07:16:11.718Z",
     "first_seen_at": "2026-10-08T20:44:07.301Z",
-    "last_seen_at": "2026-11-29T15:51:12.926Z",
-    "last_checked_at": "2026-11-29T15:51:12.926Z",
+    "last_seen_at": "2026-11-30T19:42:19.802Z",
+    "last_checked_at": "2026-11-30T19:42:19.802Z",
     "status": "unknown",
     "classification": {
       "method": "official-programme-conditions",
@@ -60,8 +60,8 @@
     "created_at": "2026-10-08T20:44:07.301Z",
     "updated_at": "2026-11-17T07:16:11.718Z",
     "first_seen_at": "2026-10-08T20:44:07.301Z",
-    "last_seen_at": "2026-11-29T15:51:12.926Z",
-    "last_checked_at": "2026-11-29T15:51:12.926Z",
+    "last_seen_at": "2026-11-30T19:42:19.802Z",
+    "last_checked_at": "2026-11-30T19:42:19.802Z",
     "status": "unknown",
     "classification": {
       "method": "official-programme-conditions",
@@ -98,8 +98,8 @@
     "created_at": "2026-10-08T20:44:07.301Z",
     "updated_at": "2026-11-17T07:16:11.718Z",
     "first_seen_at": "2026-10-08T20:44:07.301Z",
-    "last_seen_at": "2026-11-29T15:51:12.926Z",
-    "last_checked_at": "2026-11-29T15:51:12.926Z",
+    "last_seen_at": "2026-11-30T19:42:19.802Z",
+    "last_checked_at": "2026-11-30T19:42:19.802Z",
     "status": "unknown",
     "classification": {
       "method": "official-programme-conditions",
@@ -138,8 +138,8 @@
     "created_at": "2026-10-08T20:44:07.301Z",
     "updated_at": "2026-11-17T07:16:11.718Z",
     "first_seen_at": "2026-10-08T20:44:07.301Z",
-    "last_seen_at": "2026-11-29T15:51:12.926Z",
-    "last_checked_at": "2026-11-29T15:51:12.926Z",
+    "last_seen_at": "2026-11-30T19:42:19.802Z",
+    "last_checked_at": "2026-11-30T19:42:19.802Z",
     "status": "unknown",
     "classification": {
       "method": "official-programme-conditions",
@@ -148,49 +148,6 @@
         "UCPH-published programme identity: FUNED",
         "External administrator; only this university's published conditions are collected.",
         "Application terms are described in the official university entry."
-      ]
-    }
-  },
-  {
-    "id": "30b86f06edf0670e0beda761",
-    "title": "Research Assistant with opportunity for PhD-fellowship continuation at the Department of Biomedical Sciences, Faculty of Health and Medical Sciences, NNF Center of Stem Cell Medicine (reNEW)",
-    "url": "https://employment.ku.dk/all-vacancies/?show=172290",
-    "source": "dk-university-of-copenhagen",
-    "source_url": "https://www.ku.dk/studies/admission/scholarships-for-full-degree-students",
-    "published_at": null,
-    "summary": "Research assistant recruitment at Department of Biomedical Sciences, UCPH. The initial appointment is as a research assistant; the notice describes a possible subsequent PhD pathway. Application is through the official notice; consult its subject, language and employment conditions.",
-    "tags": [
-      "PhD",
-      "University of Copenhagen"
-    ],
-    "location": "Department of Biomedical Sciences, Denmark",
-    "deadline": "2026-11-29T23:00:00.000Z",
-    "language": "en",
-    "category": "jobs",
-    "categories": [
-      "jobs"
-    ],
-    "kind": "opportunity",
-    "host_countries": [
-      "DK"
-    ],
-    "eligible_countries": [],
-    "publisher_country": "DK",
-    "created_at": "2026-11-17T07:16:11.718Z",
-    "updated_at": "2026-11-17T07:16:11.718Z",
-    "first_seen_at": "2026-11-17T07:16:11.718Z",
-    "last_seen_at": "2026-11-29T15:51:12.926Z",
-    "last_checked_at": "2026-11-29T15:51:12.926Z",
-    "status": "open",
-    "classification": {
-      "method": "official-research-assistant-phd-pathway",
-      "status": "classified",
-      "evidence": [
-        "Official current PhD listing: https://employment.ku.dk/all-vacancies/",
-        "Listing faculty: Faculty of Health and Medical Sciences",
-        "Deadline for application 29 November 2026, 24:00 CET Interviews are expected to be held in week 50-51. We ",
-        "Transition to a funded PhD requires evaluation and mutual agreement; it is not an immediate PhD appointment.",
-        "The initial research assistant appointment is one year."
       ]
     }
   },
@@ -219,8 +176,8 @@
     "created_at": "2026-10-08T20:44:07.301Z",
     "updated_at": "2026-11-17T07:16:11.718Z",
     "first_seen_at": "2026-10-08T20:44:07.301Z",
-    "last_seen_at": "2026-11-29T15:51:12.926Z",
-    "last_checked_at": "2026-11-29T15:51:12.926Z",
+    "last_seen_at": "2026-11-30T19:42:19.802Z",
+    "last_checked_at": "2026-11-30T19:42:19.802Z",
     "status": "unknown",
     "classification": {
       "method": "official-programme-conditions",
@@ -261,8 +218,8 @@
     "created_at": "2026-10-08T20:44:07.301Z",
     "updated_at": "2026-11-17T07:16:11.718Z",
     "first_seen_at": "2026-10-08T20:44:07.301Z",
-    "last_seen_at": "2026-11-29T15:51:12.926Z",
-    "last_checked_at": "2026-11-29T15:51:12.926Z",
+    "last_seen_at": "2026-11-30T19:42:19.802Z",
+    "last_checked_at": "2026-11-30T19:42:19.802Z",
     "status": "unknown",
     "classification": {
       "method": "official-programme-conditions",
@@ -299,8 +256,8 @@
     "created_at": "2026-10-08T20:44:07.301Z",
     "updated_at": "2026-11-17T07:16:11.718Z",
     "first_seen_at": "2026-10-08T20:44:07.301Z",
-    "last_seen_at": "2026-11-29T15:51:12.926Z",
-    "last_checked_at": "2026-11-29T15:51:12.926Z",
+    "last_seen_at": "2026-11-30T19:42:19.802Z",
+    "last_checked_at": "2026-11-30T19:42:19.802Z",
     "status": "unknown",
     "classification": {
       "method": "official-programme-conditions",
@@ -341,8 +298,8 @@
     "created_at": "2026-10-19T13:53:22.780Z",
     "updated_at": "2026-11-17T07:16:11.718Z",
     "first_seen_at": "2026-10-19T13:53:22.780Z",
-    "last_seen_at": "2026-11-29T15:51:12.926Z",
-    "last_checked_at": "2026-11-29T15:51:12.926Z",
+    "last_seen_at": "2026-11-30T19:42:19.802Z",
+    "last_checked_at": "2026-11-30T19:42:19.802Z",
     "status": "open",
     "classification": {
       "method": "official-funded-doctoral-vacancy",
@@ -382,8 +339,8 @@
     "created_at": "2026-10-08T20:44:07.301Z",
     "updated_at": "2026-11-17T07:16:11.718Z",
     "first_seen_at": "2026-10-08T20:44:07.301Z",
-    "last_seen_at": "2026-11-29T15:51:12.926Z",
-    "last_checked_at": "2026-11-29T15:51:12.926Z",
+    "last_seen_at": "2026-11-30T19:42:19.802Z",
+    "last_checked_at": "2026-11-30T19:42:19.802Z",
     "status": "unknown",
     "classification": {
       "method": "official-programme-conditions",
@@ -418,8 +375,8 @@
     "created_at": "2026-10-08T20:44:07.301Z",
     "updated_at": "2026-11-17T07:16:11.718Z",
     "first_seen_at": "2026-10-08T20:44:07.301Z",
-    "last_seen_at": "2026-11-29T15:51:12.926Z",
-    "last_checked_at": "2026-11-29T15:51:12.926Z",
+    "last_seen_at": "2026-11-30T19:42:19.802Z",
+    "last_checked_at": "2026-11-30T19:42:19.802Z",
     "status": "unknown",
     "classification": {
       "method": "official-programme-conditions",
@@ -456,8 +413,8 @@
     "created_at": "2026-10-08T20:44:07.301Z",
     "updated_at": "2026-11-17T07:16:11.718Z",
     "first_seen_at": "2026-10-08T20:44:07.301Z",
-    "last_seen_at": "2026-11-29T15:51:12.926Z",
-    "last_checked_at": "2026-11-29T15:51:12.926Z",
+    "last_seen_at": "2026-11-30T19:42:19.802Z",
+    "last_checked_at": "2026-11-30T19:42:19.802Z",
     "status": "unknown",
     "classification": {
       "method": "official-programme-conditions",
@@ -466,50 +423,6 @@
         "UCPH-published programme identity: Citadel Capital Scholarship Foundation",
         "External administrator; only this university's published conditions are collected.",
         "Application terms are described in the official university entry."
-      ]
-    }
-  },
-  {
-    "id": "766a3c909e5d319bfe5026e3",
-    "title": "PhD position in Geoscience Education Research",
-    "url": "https://employment.ku.dk/all-vacancies/?show=171284",
-    "source": "dk-university-of-copenhagen",
-    "source_url": "https://www.ku.dk/studies/admission/scholarships-for-full-degree-students",
-    "published_at": null,
-    "summary": "Funded doctoral recruitment at Department of Science Education, UCPH. The notice specifies relevant degree and academic requirements. Application is through the official notice; consult its subject, language and employment conditions.",
-    "tags": [
-      "PhD",
-      "University of Copenhagen"
-    ],
-    "location": "Department of Science Education, Denmark",
-    "deadline": "2026-11-29T22:59:00.000Z",
-    "language": "en",
-    "category": "fellowships",
-    "categories": [
-      "fellowships",
-      "jobs"
-    ],
-    "kind": "opportunity",
-    "host_countries": [
-      "DK"
-    ],
-    "eligible_countries": [],
-    "publisher_country": "DK",
-    "created_at": "2026-10-19T13:53:22.780Z",
-    "updated_at": "2026-11-17T07:16:11.718Z",
-    "first_seen_at": "2026-10-19T13:53:22.780Z",
-    "last_seen_at": "2026-11-29T15:51:12.926Z",
-    "last_checked_at": "2026-11-29T15:51:12.926Z",
-    "status": "open",
-    "classification": {
-      "method": "official-funded-doctoral-vacancy",
-      "status": "classified",
-      "evidence": [
-        "Official current PhD listing: https://employment.ku.dk/all-vacancies/",
-        "Listing faculty: Faculty of Science",
-        "Application deadline : November 29, 2026 23:59 GMT +1 We reserve the right not to consider material recei",
-        "Have excellent written and oral English skills.",
-        "Qualifications needed To be eligible for the PhD programme, you must have completed a degree programme, equivalent to a Danish master’s degree (180 ECTS/3 FTE BSc + 120 ECTS/2 FTE MSc) related to the subject area of the project, e.g., in…"
       ]
     }
   },
@@ -538,8 +451,8 @@
     "created_at": "2026-10-08T20:44:07.301Z",
     "updated_at": "2026-11-17T07:16:11.718Z",
     "first_seen_at": "2026-10-08T20:44:07.301Z",
-    "last_seen_at": "2026-11-29T15:51:12.926Z",
-    "last_checked_at": "2026-11-29T15:51:12.926Z",
+    "last_seen_at": "2026-11-30T19:42:19.802Z",
+    "last_checked_at": "2026-11-30T19:42:19.802Z",
     "status": "unknown",
     "classification": {
       "method": "official-programme-conditions",
@@ -574,8 +487,8 @@
     "created_at": "2026-10-08T20:44:07.301Z",
     "updated_at": "2026-11-17T07:16:11.718Z",
     "first_seen_at": "2026-10-08T20:44:07.301Z",
-    "last_seen_at": "2026-11-29T15:51:12.926Z",
-    "last_checked_at": "2026-11-29T15:51:12.926Z",
+    "last_seen_at": "2026-11-30T19:42:19.802Z",
+    "last_checked_at": "2026-11-30T19:42:19.802Z",
     "status": "unknown",
     "classification": {
       "method": "official-programme-conditions",
@@ -612,8 +525,8 @@
     "created_at": "2026-10-08T20:44:07.301Z",
     "updated_at": "2026-11-17T07:16:11.718Z",
     "first_seen_at": "2026-10-08T20:44:07.301Z",
-    "last_seen_at": "2026-11-29T15:51:12.926Z",
-    "last_checked_at": "2026-11-29T15:51:12.926Z",
+    "last_seen_at": "2026-11-30T19:42:19.802Z",
+    "last_checked_at": "2026-11-30T19:42:19.802Z",
     "status": "unknown",
     "classification": {
       "method": "official-programme-conditions",
@@ -650,8 +563,8 @@
     "created_at": "2026-10-08T20:44:07.301Z",
     "updated_at": "2026-11-17T07:16:11.718Z",
     "first_seen_at": "2026-10-08T20:44:07.301Z",
-    "last_seen_at": "2026-11-29T15:51:12.926Z",
-    "last_checked_at": "2026-11-29T15:51:12.926Z",
+    "last_seen_at": "2026-11-30T19:42:19.802Z",
+    "last_checked_at": "2026-11-30T19:42:19.802Z",
     "status": "unknown",
     "classification": {
       "method": "official-programme-conditions",
@@ -690,8 +603,8 @@
     "created_at": "2026-10-08T20:44:07.301Z",
     "updated_at": "2026-11-17T07:16:11.718Z",
     "first_seen_at": "2026-10-08T20:44:07.301Z",
-    "last_seen_at": "2026-11-29T15:51:12.926Z",
-    "last_checked_at": "2026-11-29T15:51:12.926Z",
+    "last_seen_at": "2026-11-30T19:42:19.802Z",
+    "last_checked_at": "2026-11-30T19:42:19.802Z",
     "status": "unknown",
     "classification": {
       "method": "official-programme-conditions",
@@ -727,8 +640,8 @@
     "created_at": "2026-10-08T20:44:07.301Z",
     "updated_at": "2026-11-17T07:16:11.718Z",
     "first_seen_at": "2026-10-08T20:44:07.301Z",
-    "last_seen_at": "2026-11-29T15:51:12.926Z",
-    "last_checked_at": "2026-11-29T15:51:12.926Z",
+    "last_seen_at": "2026-11-30T19:42:19.802Z",
+    "last_checked_at": "2026-11-30T19:42:19.802Z",
     "status": "unknown",
     "classification": {
       "method": "official-programme-conditions",
@@ -769,8 +682,8 @@
     "created_at": "2026-10-16T13:47:41.410Z",
     "updated_at": "2026-11-17T07:16:11.718Z",
     "first_seen_at": "2026-10-16T13:47:41.410Z",
-    "last_seen_at": "2026-11-29T15:51:12.926Z",
-    "last_checked_at": "2026-11-29T15:51:12.926Z",
+    "last_seen_at": "2026-11-30T19:42:19.802Z",
+    "last_checked_at": "2026-11-30T19:42:19.802Z",
     "status": "open",
     "classification": {
       "method": "official-funded-doctoral-vacancy",
@@ -809,8 +722,8 @@
     "created_at": "2026-10-08T20:44:07.301Z",
     "updated_at": "2026-11-17T07:16:11.718Z",
     "first_seen_at": "2026-10-08T20:44:07.301Z",
-    "last_seen_at": "2026-11-29T15:51:12.926Z",
-    "last_checked_at": "2026-11-29T15:51:12.926Z",
+    "last_seen_at": "2026-11-30T19:42:19.802Z",
+    "last_checked_at": "2026-11-30T19:42:19.802Z",
     "status": "unknown",
     "classification": {
       "method": "official-programme-conditions",
@@ -849,8 +762,8 @@
     "created_at": "2026-10-08T20:44:07.301Z",
     "updated_at": "2026-11-17T07:16:11.718Z",
     "first_seen_at": "2026-10-08T20:44:07.301Z",
-    "last_seen_at": "2026-11-29T15:51:12.926Z",
-    "last_checked_at": "2026-11-29T15:51:12.926Z",
+    "last_seen_at": "2026-11-30T19:42:19.802Z",
+    "last_checked_at": "2026-11-30T19:42:19.802Z",
     "status": "unknown",
     "classification": {
       "method": "official-programme-conditions",
@@ -890,8 +803,8 @@
     "created_at": "2026-10-08T20:44:07.301Z",
     "updated_at": "2026-11-17T07:16:11.718Z",
     "first_seen_at": "2026-10-08T20:44:07.301Z",
-    "last_seen_at": "2026-11-29T15:51:12.926Z",
-    "last_checked_at": "2026-11-29T15:51:12.926Z",
+    "last_seen_at": "2026-11-30T19:42:19.802Z",
+    "last_checked_at": "2026-11-30T19:42:19.802Z",
     "status": "unknown",
     "classification": {
       "method": "official-programme-conditions",
@@ -926,8 +839,8 @@
     "created_at": "2026-10-08T20:44:07.301Z",
     "updated_at": "2026-11-17T07:16:11.718Z",
     "first_seen_at": "2026-10-08T20:44:07.301Z",
-    "last_seen_at": "2026-11-29T15:51:12.926Z",
-    "last_checked_at": "2026-11-29T15:51:12.926Z",
+    "last_seen_at": "2026-11-30T19:42:19.802Z",
+    "last_checked_at": "2026-11-30T19:42:19.802Z",
     "status": "unknown",
     "classification": {
       "method": "official-programme-conditions",
@@ -966,8 +879,8 @@
     "created_at": "2026-10-08T20:44:07.301Z",
     "updated_at": "2026-10-08T20:44:07.301Z",
     "first_seen_at": "2026-10-08T20:44:07.301Z",
-    "last_seen_at": "2026-11-29T15:51:12.926Z",
-    "last_checked_at": "2026-11-29T15:51:12.926Z",
+    "last_seen_at": "2026-11-30T19:42:19.802Z",
+    "last_checked_at": "2026-11-30T19:42:19.802Z",
     "status": "unknown",
     "classification": {
       "method": "official-programme-conditions",
