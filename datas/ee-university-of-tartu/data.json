@@ -1,19 +1,18 @@
 [
   {
-    "id": "0dae5f58d24c5f135ad19c54",
-    "title": "AMITY challenge: Accelerating Microbial Technologies for a Sustainable Circular Economy",
-    "url": "https://courses.enlight-eu.org/joint-courses/54d62544-f7a3-470e-b99a-138a9d0d36c6",
+    "id": "16c83d55bec876eb8b1bbe7d",
+    "title": "Upcoming exchange round: Tbilisi State University (Georgia)",
+    "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-b5ea22a8-1cc5-4ea4-b388-37b393882d67",
     "source": "ee-university-of-tartu",
     "source_url": "https://ut.ee/en/open-calls",
     "published_at": null,
-    "summary": "University of Tartu students only. Host: Ghent University. Level: Bachelor, Master Entry requirements: interest for environmental biotechnology and circular economy  Erasmus+ mobility grant; apply through UT SoleMOVE.",
+    "summary": "University of Tartu students only. Upcoming application round. Publisher application deadline or period: 14 January 2027. Target group: All study fields. Published support: Free accommodation and monthly scholarship (500 lari/~150 EUR). Current application opening is not confirmed.",
     "tags": [
-      "ENLIGHT",
-      "Erasmus+",
-      "blended-mobility"
+      "exchange",
+      "upcoming"
     ],
     "location": null,
-    "deadline": "2026-11-15",
+    "deadline": "2027-01-14",
     "language": "en",
     "category": "training",
     "categories": [
@@ -23,77 +22,73 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-10-08T16:33:07.207Z",
-    "updated_at": "2026-10-15T23:05:23.843Z",
-    "first_seen_at": "2026-10-08T16:33:07.207Z",
-    "last_seen_at": "2026-10-25T15:36:58.792Z",
-    "last_checked_at": "2026-10-25T15:36:58.792Z",
-    "status": "open",
+    "created_at": "2026-11-30T12:14:10.733Z",
+    "updated_at": "2026-11-30T12:14:10.733Z",
+    "first_seen_at": "2026-11-30T12:14:10.733Z",
+    "last_seen_at": "2026-11-30T12:14:10.733Z",
+    "last_checked_at": "2026-11-30T12:14:10.733Z",
+    "status": "unknown",
     "classification": {
-      "method": "tartu-current-enlight-course-list",
+      "method": "tartu-announced-application-round",
       "status": "classified",
       "evidence": [
         "https://ut.ee/en/open-calls",
-        "https://ut.ee/en/news/enlight-short-term-blended-mobility-courses",
-        "https://courses.enlight-eu.org/joint-courses/54d62544-f7a3-470e-b99a-138a9d0d36c6"
+        "https://ut.ee/en/competitions-ut-partner-universities#accordion-b5ea22a8-1cc5-4ea4-b388-37b393882d67"
       ]
     }
   },
   {
-    "id": "179c08ba53093dbab87dc88c",
-    "title": "Language for Environmental Futures (LEAF)",
-    "url": "https://courses.enlight-eu.org/joint-courses/c41f20b9-9ba4-4277-9df9-5f6ed3f0559a",
+    "id": "326cea161b30fbedec4eb36f",
+    "title": "Upcoming exchange round: Utrecht Network Young Researcher's Grant",
+    "url": "https://ut.ee/en/node/115099",
     "source": "ee-university-of-tartu",
     "source_url": "https://ut.ee/en/open-calls",
     "published_at": null,
-    "summary": "University of Tartu students only. Host: University of Galway. Level: Master, PhD Entry requirements: Postgraduate students with an interest in climate activism from a variety of disciplinary perspectives, especially (but not limited to) in the humanities and social sciences  Erasmus+ mobility grant; apply through UT SoleMOVE.",
+    "summary": "University of Tartu students only. Upcoming application round. Publisher application deadline or period: February 2027. Target group: All study fields (Master's and PhD Students). Published support: One-time scholarship 1200 EUR. Current application opening is not confirmed.",
     "tags": [
-      "ENLIGHT",
-      "Erasmus+",
-      "blended-mobility"
+      "exchange",
+      "upcoming"
     ],
     "location": null,
-    "deadline": "2026-11-15",
+    "deadline": null,
     "language": "en",
-    "category": "training",
+    "category": "grants",
     "categories": [
-      "training"
+      "grants"
     ],
     "kind": "opportunity",
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-10-08T16:33:07.207Z",
-    "updated_at": "2026-10-15T23:05:23.843Z",
-    "first_seen_at": "2026-10-08T16:33:07.207Z",
-    "last_seen_at": "2026-10-25T15:36:58.792Z",
-    "last_checked_at": "2026-10-25T15:36:58.792Z",
-    "status": "open",
+    "created_at": "2026-11-30T12:14:10.733Z",
+    "updated_at": "2026-11-30T12:14:10.733Z",
+    "first_seen_at": "2026-11-30T12:14:10.733Z",
+    "last_seen_at": "2026-11-30T12:14:10.733Z",
+    "last_checked_at": "2026-11-30T12:14:10.733Z",
+    "status": "unknown",
     "classification": {
-      "method": "tartu-current-enlight-course-list",
+      "method": "tartu-announced-application-round",
       "status": "classified",
       "evidence": [
         "https://ut.ee/en/open-calls",
-        "https://ut.ee/en/news/enlight-short-term-blended-mobility-courses",
-        "https://courses.enlight-eu.org/joint-courses/c41f20b9-9ba4-4277-9df9-5f6ed3f0559a"
+        "https://ut.ee/en/node/115099"
       ]
     }
   },
   {
-    "id": "4408599e03760f561a6734b8",
-    "title": "Translational Cancer Research - The Translational Journey: How Discoveries Become Therapies",
-    "url": "https://courses.enlight-eu.org/joint-courses/9075d7bb-3df8-4145-a217-8d6a3b351467",
+    "id": "3402e5206bb45a2bd2eff14b",
+    "title": "Upcoming exchange round: Erasmus+ Programme studies at the partner university",
+    "url": "https://ut.ee/en/node/112791",
     "source": "ee-university-of-tartu",
     "source_url": "https://ut.ee/en/open-calls",
     "published_at": null,
-    "summary": "University of Tartu students only. Host: University of Bern. Level: Master, PhD Entry requirements: Basic knowledge of cancer biology  Erasmus+ mobility grant; apply through UT SoleMOVE.",
+    "summary": "University of Tartu students only. Upcoming application round. Publisher application deadline or period: 8 March 2027. Target group: All study fields. Published support: Erasmus+ grant. Current application opening is not confirmed.",
     "tags": [
-      "ENLIGHT",
-      "Erasmus+",
-      "blended-mobility"
+      "exchange",
+      "upcoming"
     ],
     "location": null,
-    "deadline": "2026-11-15",
+    "deadline": "2027-03-08",
     "language": "en",
     "category": "training",
     "categories": [
@@ -103,37 +98,35 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-10-08T16:33:07.207Z",
-    "updated_at": "2026-10-15T23:05:23.843Z",
-    "first_seen_at": "2026-10-08T16:33:07.207Z",
-    "last_seen_at": "2026-10-25T15:36:58.792Z",
-    "last_checked_at": "2026-10-25T15:36:58.792Z",
-    "status": "open",
+    "created_at": "2026-11-30T12:14:10.733Z",
+    "updated_at": "2026-11-30T12:14:10.733Z",
+    "first_seen_at": "2026-11-30T12:14:10.733Z",
+    "last_seen_at": "2026-11-30T12:14:10.733Z",
+    "last_checked_at": "2026-11-30T12:14:10.733Z",
+    "status": "unknown",
     "classification": {
-      "method": "tartu-current-enlight-course-list",
+      "method": "tartu-announced-application-round",
       "status": "classified",
       "evidence": [
         "https://ut.ee/en/open-calls",
-        "https://ut.ee/en/news/enlight-short-term-blended-mobility-courses",
-        "https://courses.enlight-eu.org/joint-courses/9075d7bb-3df8-4145-a217-8d6a3b351467"
+        "https://ut.ee/en/node/112791"
       ]
     }
   },
   {
-    "id": "6a2fcfb74ec5edd510a04dc3",
-    "title": "ITEM - International Training Excavation Module",
-    "url": "https://courses.enlight-eu.org/joint-courses/5b7a181a-6964-4610-852a-0cd6eb1a2ec8",
+    "id": "5f063b7cc4001725c8caa34a",
+    "title": "Upcoming exchange round: ISEP Programme",
+    "url": "https://ut.ee/en/isep",
     "source": "ee-university-of-tartu",
     "source_url": "https://ut.ee/en/open-calls",
     "published_at": null,
-    "summary": "University of Tartu students only. Host: University of Galway. Level: Bachelor, Master Entry requirements: Student of archaeology, anthropology  Erasmus+ mobility grant; apply through UT SoleMOVE.",
+    "summary": "University of Tartu students only. Upcoming application round. Publisher application deadline or period: 14 January 2027. Target group: All study fields. Published support: Free accommodation in the dormitory and free meals or meal stipend. Current application opening is not confirmed.",
     "tags": [
-      "ENLIGHT",
-      "Erasmus+",
-      "blended-mobility"
+      "exchange",
+      "upcoming"
     ],
     "location": null,
-    "deadline": "2026-11-15",
+    "deadline": "2027-01-14",
     "language": "en",
     "category": "training",
     "categories": [
@@ -143,37 +136,35 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-10-08T16:33:07.207Z",
-    "updated_at": "2026-10-15T23:05:23.843Z",
-    "first_seen_at": "2026-10-08T16:33:07.207Z",
-    "last_seen_at": "2026-10-25T15:36:58.792Z",
-    "last_checked_at": "2026-10-25T15:36:58.792Z",
-    "status": "open",
+    "created_at": "2026-11-30T12:14:10.733Z",
+    "updated_at": "2026-11-30T12:14:10.733Z",
+    "first_seen_at": "2026-11-30T12:14:10.733Z",
+    "last_seen_at": "2026-11-30T12:14:10.733Z",
+    "last_checked_at": "2026-11-30T12:14:10.733Z",
+    "status": "unknown",
     "classification": {
-      "method": "tartu-current-enlight-course-list",
+      "method": "tartu-announced-application-round",
       "status": "classified",
       "evidence": [
         "https://ut.ee/en/open-calls",
-        "https://ut.ee/en/news/enlight-short-term-blended-mobility-courses",
-        "https://courses.enlight-eu.org/joint-courses/5b7a181a-6964-4610-852a-0cd6eb1a2ec8"
+        "https://ut.ee/en/isep"
       ]
     }
   },
   {
-    "id": "6b98b862837d90ca868f3a3b",
-    "title": "Nutritional Epidemiology: From Dietary Assessment to Study Design",
-    "url": "https://courses.enlight-eu.org/joint-courses/56b7d85f-70e0-42e3-8eb9-7de51c2d50aa",
+    "id": "84ad5ad1df855d10b95d58b7",
+    "title": "Upcoming exchange round: Universities in USA: West Virginia , Salisbury , North-Carolina in Greensboro",
+    "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-9a1c995c-1558-4c6f-a6c6-4f6773f97206",
     "source": "ee-university-of-tartu",
     "source_url": "https://ut.ee/en/open-calls",
     "published_at": null,
-    "summary": "University of Tartu students only. Host: University of Bern. Level: Master, PhD Entry requirements: students in epidemiology, nutrition, public health, medicine, ageing research, biostatistics and related disciplines. Participants should have basic knowledge of epidemiologic study design and quantitative research methods.  Erasmus+ mobility grant; apply through UT SoleMOVE.",
+    "summary": "University of Tartu students only. Upcoming application round. Publisher application deadline or period: 14 January 2027. Target group: All study fields. Published support: No scholarship provided, except for North-Carolina in Greensboro where free accommodation and meals are included. Current application opening is not confirmed.",
     "tags": [
-      "ENLIGHT",
-      "Erasmus+",
-      "blended-mobility"
+      "exchange",
+      "upcoming"
     ],
     "location": null,
-    "deadline": "2026-11-15",
+    "deadline": "2027-01-14",
     "language": "en",
     "category": "training",
     "categories": [
@@ -183,37 +174,37 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-10-08T16:33:07.207Z",
-    "updated_at": "2026-10-15T23:05:23.843Z",
-    "first_seen_at": "2026-10-08T16:33:07.207Z",
-    "last_seen_at": "2026-10-25T15:36:58.792Z",
-    "last_checked_at": "2026-10-25T15:36:58.792Z",
-    "status": "open",
+    "created_at": "2026-11-30T12:14:10.733Z",
+    "updated_at": "2026-11-30T12:14:10.733Z",
+    "first_seen_at": "2026-11-30T12:14:10.733Z",
+    "last_seen_at": "2026-11-30T12:14:10.733Z",
+    "last_checked_at": "2026-11-30T12:14:10.733Z",
+    "status": "unknown",
     "classification": {
-      "method": "tartu-current-enlight-course-list",
+      "method": "tartu-announced-application-round",
       "status": "classified",
       "evidence": [
         "https://ut.ee/en/open-calls",
-        "https://ut.ee/en/news/enlight-short-term-blended-mobility-courses",
-        "https://courses.enlight-eu.org/joint-courses/56b7d85f-70e0-42e3-8eb9-7de51c2d50aa"
+        "https://ut.ee/en/competitions-ut-partner-universities#accordion-9a1c995c-1558-4c6f-a6c6-4f6773f97206",
+        "https://ut.ee/en/competitions-ut-partner-universities#accordion-22bc23df-6bc4-4db5-b41b-9217853f8c5c",
+        "https://ut.ee/en/competitions-ut-partner-universities#accordion-52e1901c-cb23-43fb-b92e-a9b2c1dac4c7"
       ]
     }
   },
   {
-    "id": "722315a0b61a7723f4a9bf9f",
-    "title": "Internationalisation and Peer Learning",
-    "url": "https://courses.enlight-eu.org/joint-courses/fc9f654f-a602-483c-b9ad-965689318da3",
+    "id": "a0a7c77ecafa7bcd9a40dc0b",
+    "title": "Upcoming exchange round: Universities in South Korea: Chung-Ang , Pusan and Soongsil",
+    "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-f4ac1025-ccf7-42bb-9a36-f785d6749f8e",
     "source": "ee-university-of-tartu",
     "source_url": "https://ut.ee/en/open-calls",
     "published_at": null,
-    "summary": "University of Tartu students only. Host: Comenius University in Bratislava. Level: Bachelor, Master, PhD Entry requirements: Students of Education (Pedagogy)  Erasmus+ mobility grant; apply through UT SoleMOVE.",
+    "summary": "University of Tartu students only. Upcoming application round. Publisher application deadline or period: 14 January 2027. Target group: All study fields. Published support: No scholarship provided. Current application opening is not confirmed.",
     "tags": [
-      "ENLIGHT",
-      "Erasmus+",
-      "blended-mobility"
+      "exchange",
+      "upcoming"
     ],
     "location": null,
-    "deadline": "2026-11-15",
+    "deadline": "2027-01-14",
     "language": "en",
     "category": "training",
     "categories": [
@@ -223,37 +214,37 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-10-08T16:33:07.207Z",
-    "updated_at": "2026-10-15T23:05:23.843Z",
-    "first_seen_at": "2026-10-08T16:33:07.207Z",
-    "last_seen_at": "2026-10-25T15:36:58.792Z",
-    "last_checked_at": "2026-10-25T15:36:58.792Z",
-    "status": "open",
+    "created_at": "2026-11-30T12:14:10.733Z",
+    "updated_at": "2026-11-30T12:14:10.733Z",
+    "first_seen_at": "2026-11-30T12:14:10.733Z",
+    "last_seen_at": "2026-11-30T12:14:10.733Z",
+    "last_checked_at": "2026-11-30T12:14:10.733Z",
+    "status": "unknown",
     "classification": {
-      "method": "tartu-current-enlight-course-list",
+      "method": "tartu-announced-application-round",
       "status": "classified",
       "evidence": [
         "https://ut.ee/en/open-calls",
-        "https://ut.ee/en/news/enlight-short-term-blended-mobility-courses",
-        "https://courses.enlight-eu.org/joint-courses/fc9f654f-a602-483c-b9ad-965689318da3"
+        "https://ut.ee/en/competitions-ut-partner-universities#accordion-f4ac1025-ccf7-42bb-9a36-f785d6749f8e",
+        "https://ut.ee/en/competitions-ut-partner-universities#accordion-2ce6f715-6c98-4f56-bb75-34b972a8e63e",
+        "https://ut.ee/en/competitions-ut-partner-universities#accordion-2027f5ae-c492-43b9-8520-788fce4b3fde"
       ]
     }
   },
   {
-    "id": "79b00bd11231ccaa71079e57",
-    "title": "AI and Law: Technical and Legal Challenges",
-    "url": "https://courses.enlight-eu.org/joint-courses/bdb74d48-efef-4a94-b8d4-d6d1ae3ec946",
+    "id": "b911e8a45dcdc29de5628466",
+    "title": "Upcoming exchange round: Erasmus+ Programme BIPs of the ENLIGHT network",
+    "url": "https://ut.ee/en/blended-mobility",
     "source": "ee-university-of-tartu",
     "source_url": "https://ut.ee/en/open-calls",
     "published_at": null,
-    "summary": "University of Tartu students only. Host: Ghent University. Level: Master Entry requirements: background in technical disciplines (AI, computer science, engineering) OR in law.  Erasmus+ mobility grant; apply through UT SoleMOVE.",
+    "summary": "University of Tartu students only. Upcoming application round. Publisher application deadline or period: May 2027. Target group: All study fields (according to the field of the BIP). Published support: Erasmus+ grant. Current application opening is not confirmed.",
     "tags": [
-      "ENLIGHT",
-      "Erasmus+",
-      "blended-mobility"
+      "exchange",
+      "upcoming"
     ],
     "location": null,
-    "deadline": "2026-11-15",
+    "deadline": null,
     "language": "en",
     "category": "training",
     "categories": [
@@ -263,37 +254,35 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-10-08T16:33:07.207Z",
-    "updated_at": "2026-10-15T23:05:23.843Z",
-    "first_seen_at": "2026-10-08T16:33:07.207Z",
-    "last_seen_at": "2026-10-25T15:36:58.792Z",
-    "last_checked_at": "2026-10-25T15:36:58.792Z",
-    "status": "open",
+    "created_at": "2026-11-30T12:14:10.733Z",
+    "updated_at": "2026-11-30T12:14:10.733Z",
+    "first_seen_at": "2026-11-30T12:14:10.733Z",
+    "last_seen_at": "2026-11-30T12:14:10.733Z",
+    "last_checked_at": "2026-11-30T12:14:10.733Z",
+    "status": "unknown",
     "classification": {
-      "method": "tartu-current-enlight-course-list",
+      "method": "tartu-announced-application-round",
       "status": "classified",
       "evidence": [
         "https://ut.ee/en/open-calls",
-        "https://ut.ee/en/news/enlight-short-term-blended-mobility-courses",
-        "https://courses.enlight-eu.org/joint-courses/bdb74d48-efef-4a94-b8d4-d6d1ae3ec946"
+        "https://ut.ee/en/blended-mobility"
       ]
     }
   },
   {
-    "id": "8621c97c9696a1e0e504a355",
-    "title": "AI for Everyone",
-    "url": "https://courses.enlight-eu.org/joint-courses/52b795ac-04ea-4af5-a6b9-19d4a11d89a4",
+    "id": "d3bb57c08b8219e7740e9edf",
+    "title": "Upcoming exchange round: AEN , REARI-RJ and MAUI Programme",
+    "url": "https://ut.ee/en/aen",
     "source": "ee-university-of-tartu",
     "source_url": "https://ut.ee/en/open-calls",
     "published_at": null,
-    "summary": "University of Tartu students only. Host: Ghent University. Level: Bachelor, Master Entry requirements: This course is explicitly not intended for students who have studied computing on a full-time basis. It is ideally suited to students who have some technical background, exposure to coding, mathematics, or problem-solving, but who would not have had sufficient exposure to AI-related topics in their existing studies.  Erasmus+ mobility grant; apply through UT SoleMOVE.",
+    "summary": "University of Tartu students only. Upcoming application round. Publisher application deadline or period: 14 January 2027. Target group: All study fields. Published support: No scholarship provided. Current application opening is not confirmed.",
     "tags": [
-      "ENLIGHT",
-      "Erasmus+",
-      "blended-mobility"
+      "exchange",
+      "upcoming"
     ],
     "location": null,
-    "deadline": "2026-11-15",
+    "deadline": "2027-01-14",
     "language": "en",
     "category": "training",
     "categories": [
@@ -303,77 +292,75 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-10-08T16:33:07.207Z",
-    "updated_at": "2026-10-15T23:05:23.843Z",
-    "first_seen_at": "2026-10-08T16:33:07.207Z",
-    "last_seen_at": "2026-10-25T15:36:58.792Z",
-    "last_checked_at": "2026-10-25T15:36:58.792Z",
-    "status": "open",
+    "created_at": "2026-11-30T12:14:10.733Z",
+    "updated_at": "2026-11-30T12:14:10.733Z",
+    "first_seen_at": "2026-11-30T12:14:10.733Z",
+    "last_seen_at": "2026-11-30T12:14:10.733Z",
+    "last_checked_at": "2026-11-30T12:14:10.733Z",
+    "status": "unknown",
     "classification": {
-      "method": "tartu-current-enlight-course-list",
+      "method": "tartu-announced-application-round",
       "status": "classified",
       "evidence": [
         "https://ut.ee/en/open-calls",
-        "https://ut.ee/en/news/enlight-short-term-blended-mobility-courses",
-        "https://courses.enlight-eu.org/joint-courses/52b795ac-04ea-4af5-a6b9-19d4a11d89a4"
+        "https://ut.ee/en/aen",
+        "https://ut.ee/en/brazil-rearirj",
+        "https://ut.ee/en/maui-1"
       ]
     }
   },
   {
-    "id": "88b15c19a0c401851ffc7c7c",
-    "title": "Teacher Education Module (Teaching for Education for Sustainable Development and Global Citizenship in European Classrooms: A Challenge-Based Approach)",
-    "url": "https://courses.enlight-eu.org/joint-courses/a063423a-686a-4a02-9244-f12d57ab2601",
+    "id": "db1ff89562dfc3938a94ad1e",
+    "title": "Upcoming exchange round: Erasmus+ Programme traineeship abroad",
+    "url": "https://ut.ee/en/content/erasmus-traineeship-grant",
     "source": "ee-university-of-tartu",
     "source_url": "https://ut.ee/en/open-calls",
     "published_at": null,
-    "summary": "University of Tartu students only. Host: Georg-August-Universität Göttingen. Level: Bachelor, Master Entry requirements: teacher education  Erasmus+ mobility grant; apply through UT SoleMOVE.",
+    "summary": "University of Tartu students only. Upcoming application round. Publisher application deadline or period: May 2027. Target group: All study fields. Published support: Erasmus+ grant. Current application opening is not confirmed.",
     "tags": [
-      "ENLIGHT",
-      "Erasmus+",
-      "blended-mobility"
+      "exchange",
+      "upcoming"
     ],
     "location": null,
-    "deadline": "2026-11-15",
+    "deadline": null,
     "language": "en",
-    "category": "training",
+    "category": "internships",
     "categories": [
-      "training"
+      "internships"
     ],
     "kind": "opportunity",
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-10-08T16:33:07.207Z",
-    "updated_at": "2026-10-15T23:05:23.843Z",
-    "first_seen_at": "2026-10-08T16:33:07.207Z",
-    "last_seen_at": "2026-10-25T15:36:58.792Z",
-    "last_checked_at": "2026-10-25T15:36:58.792Z",
-    "status": "open",
+    "created_at": "2026-11-30T12:14:10.733Z",
+    "updated_at": "2026-11-30T12:14:10.733Z",
+    "first_seen_at": "2026-11-30T12:14:10.733Z",
+    "last_seen_at": "2026-11-30T12:14:10.733Z",
+    "last_checked_at": "2026-11-30T12:14:10.733Z",
+    "status": "unknown",
     "classification": {
-      "method": "tartu-current-enlight-course-list",
+      "method": "tartu-announced-application-round",
       "status": "classified",
       "evidence": [
         "https://ut.ee/en/open-calls",
-        "https://ut.ee/en/news/enlight-short-term-blended-mobility-courses",
-        "https://courses.enlight-eu.org/joint-courses/a063423a-686a-4a02-9244-f12d57ab2601"
+        "https://ut.ee/en/content/erasmus-traineeship-grant"
       ]
     }
   },
   {
-    "id": "91d04d69f18b50422e60c8a8",
-    "title": "Language Ideologies and Linguistic Diversity in Multilingual Europe",
-    "url": "https://courses.enlight-eu.org/joint-courses/47957816-4697-41d2-a89f-50ea42af849c",
+    "id": "e33ec161113fdf41ccf962e2",
+    "title": "Upcoming exchange round: University of Melbourne (Australia), Mayor University (Chile), UNAM (Mexico)",
+    "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-4b21fa6c-63bc-43b0-947a-a3f927b6d1d3",
     "source": "ee-university-of-tartu",
     "source_url": "https://ut.ee/en/open-calls",
     "published_at": null,
-    "summary": "University of Tartu students only. Host: University of Bern. Level: Master Entry requirements: Basic knowledge of linguistics  Erasmus+ mobility grant; apply through UT SoleMOVE.",
+    "summary": "University of Tartu students only. Upcoming application round. Publisher application deadline or period: 14 January 2027. Target group: All study fields. Published support: No scholarship provided. Current application opening is not confirmed.",
     "tags": [
-      "ENLIGHT",
-      "Erasmus+",
-      "blended-mobility"
+      "exchange",
+      "upcoming"
     ],
     "location": null,
-    "deadline": "2026-11-15",
+    "deadline": "2027-01-14",
     "language": "en",
     "category": "training",
     "categories": [
@@ -383,299 +370,20 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-10-08T16:33:07.207Z",
-    "updated_at": "2026-10-15T23:05:23.843Z",
-    "first_seen_at": "2026-10-08T16:33:07.207Z",
-    "last_seen_at": "2026-10-25T15:36:58.792Z",
-    "last_checked_at": "2026-10-25T15:36:58.792Z",
-    "status": "open",
+    "created_at": "2026-11-30T12:14:10.733Z",
+    "updated_at": "2026-11-30T12:14:10.733Z",
+    "first_seen_at": "2026-11-30T12:14:10.733Z",
+    "last_seen_at": "2026-11-30T12:14:10.733Z",
+    "last_checked_at": "2026-11-30T12:14:10.733Z",
+    "status": "unknown",
     "classification": {
-      "method": "tartu-current-enlight-course-list",
+      "method": "tartu-announced-application-round",
       "status": "classified",
       "evidence": [
         "https://ut.ee/en/open-calls",
-        "https://ut.ee/en/news/enlight-short-term-blended-mobility-courses",
-        "https://courses.enlight-eu.org/joint-courses/47957816-4697-41d2-a89f-50ea42af849c"
-      ]
-    }
-  },
-  {
-    "id": "ad0955a9633c74392f25454a",
-    "title": "Multiperspectivity on Russia’s war against Ukraine",
-    "url": "https://courses.enlight-eu.org/joint-courses/8128d5a0-1808-4b07-be7c-b0361e350b6f",
-    "source": "ee-university-of-tartu",
-    "source_url": "https://ut.ee/en/open-calls",
-    "published_at": null,
-    "summary": "University of Tartu students only. Host: Georg-August-Universität Göttingen. Level: Bachelor, Master  Erasmus+ mobility grant; apply through UT SoleMOVE.",
-    "tags": [
-      "ENLIGHT",
-      "Erasmus+",
-      "blended-mobility"
-    ],
-    "location": null,
-    "deadline": "2026-11-15",
-    "language": "en",
-    "category": "training",
-    "categories": [
-      "training"
-    ],
-    "kind": "opportunity",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "EE",
-    "created_at": "2026-10-08T16:33:07.207Z",
-    "updated_at": "2026-10-15T23:05:23.843Z",
-    "first_seen_at": "2026-10-08T16:33:07.207Z",
-    "last_seen_at": "2026-10-25T15:36:58.792Z",
-    "last_checked_at": "2026-10-25T15:36:58.792Z",
-    "status": "open",
-    "classification": {
-      "method": "tartu-current-enlight-course-list",
-      "status": "classified",
-      "evidence": [
-        "https://ut.ee/en/open-calls",
-        "https://ut.ee/en/news/enlight-short-term-blended-mobility-courses",
-        "https://courses.enlight-eu.org/joint-courses/8128d5a0-1808-4b07-be7c-b0361e350b6f"
-      ]
-    }
-  },
-  {
-    "id": "af55f2ba343fa6888523d08c",
-    "title": "Ageing, Healthspan, and Regenerative Strategies",
-    "url": "https://courses.enlight-eu.org/joint-courses/47d7ddd5-b18f-4e6f-814c-5c3a8228a299",
-    "source": "ee-university-of-tartu",
-    "source_url": "https://ut.ee/en/open-calls",
-    "published_at": null,
-    "summary": "University of Tartu students only. Host: University of Galway. Level: Bachelor, Master, PhD Entry requirements: Basic knowledge of biology; completed min. 120 ECTS in biology-related programmes in BSc level entry.  Erasmus+ mobility grant; apply through UT SoleMOVE.",
-    "tags": [
-      "ENLIGHT",
-      "Erasmus+",
-      "blended-mobility"
-    ],
-    "location": null,
-    "deadline": "2026-11-15",
-    "language": "en",
-    "category": "training",
-    "categories": [
-      "training"
-    ],
-    "kind": "opportunity",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "EE",
-    "created_at": "2026-10-08T16:33:07.207Z",
-    "updated_at": "2026-10-15T23:05:23.843Z",
-    "first_seen_at": "2026-10-08T16:33:07.207Z",
-    "last_seen_at": "2026-10-25T15:36:58.792Z",
-    "last_checked_at": "2026-10-25T15:36:58.792Z",
-    "status": "open",
-    "classification": {
-      "method": "tartu-current-enlight-course-list",
-      "status": "classified",
-      "evidence": [
-        "https://ut.ee/en/open-calls",
-        "https://ut.ee/en/news/enlight-short-term-blended-mobility-courses",
-        "https://courses.enlight-eu.org/joint-courses/47d7ddd5-b18f-4e6f-814c-5c3a8228a299"
-      ]
-    }
-  },
-  {
-    "id": "bbff56203477fbb19dbefeeb",
-    "title": "Villagescapes: trans-disciplinary research training for the study of non-urban diversity",
-    "url": "https://courses.enlight-eu.org/joint-courses/eb43d208-f74f-4de6-ba7b-b259d1df9d4d",
-    "source": "ee-university-of-tartu",
-    "source_url": "https://ut.ee/en/open-calls",
-    "published_at": null,
-    "summary": "University of Tartu students only. Host: University of Galway. Level: Master, PhD Entry requirements: Enrolled in a PhD program in a relevant field such as linguistics, translation studies, sociology, human geography, education, cultural studies, migration studies. Currently working on a Master thesis or PhD application in one of the fields above. An interest in performing fieldwork in rural regions.  Erasmus+ mobility grant; apply through UT SoleMOVE.",
-    "tags": [
-      "ENLIGHT",
-      "Erasmus+",
-      "blended-mobility"
-    ],
-    "location": null,
-    "deadline": "2026-11-15",
-    "language": "en",
-    "category": "training",
-    "categories": [
-      "training"
-    ],
-    "kind": "opportunity",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "EE",
-    "created_at": "2026-10-08T16:33:07.207Z",
-    "updated_at": "2026-10-15T23:05:23.843Z",
-    "first_seen_at": "2026-10-08T16:33:07.207Z",
-    "last_seen_at": "2026-10-25T15:36:58.792Z",
-    "last_checked_at": "2026-10-25T15:36:58.792Z",
-    "status": "open",
-    "classification": {
-      "method": "tartu-current-enlight-course-list",
-      "status": "classified",
-      "evidence": [
-        "https://ut.ee/en/open-calls",
-        "https://ut.ee/en/news/enlight-short-term-blended-mobility-courses",
-        "https://courses.enlight-eu.org/joint-courses/eb43d208-f74f-4de6-ba7b-b259d1df9d4d"
-      ]
-    }
-  },
-  {
-    "id": "da8559f9451c3fcd737307ea",
-    "title": "Connecting Cultures: Sustainability, Travel, Translation & Migration",
-    "url": "https://courses.enlight-eu.org/joint-courses/8f8432ba-372a-4bd0-9819-2e401bf4c9b4",
-    "source": "ee-university-of-tartu",
-    "source_url": "https://ut.ee/en/open-calls",
-    "published_at": null,
-    "summary": "University of Tartu students only. Host: University of the Basque Country. Level: Master, PhD Entry requirements: The course draws on translation studies, cultural transfer studies, travel studies, migration studies and sociolinguistics.  Erasmus+ mobility grant; apply through UT SoleMOVE.",
-    "tags": [
-      "ENLIGHT",
-      "Erasmus+",
-      "blended-mobility"
-    ],
-    "location": null,
-    "deadline": "2026-11-15",
-    "language": "en",
-    "category": "training",
-    "categories": [
-      "training"
-    ],
-    "kind": "opportunity",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "EE",
-    "created_at": "2026-10-08T16:33:07.207Z",
-    "updated_at": "2026-10-15T23:05:23.843Z",
-    "first_seen_at": "2026-10-08T16:33:07.207Z",
-    "last_seen_at": "2026-10-25T15:36:58.792Z",
-    "last_checked_at": "2026-10-25T15:36:58.792Z",
-    "status": "open",
-    "classification": {
-      "method": "tartu-current-enlight-course-list",
-      "status": "classified",
-      "evidence": [
-        "https://ut.ee/en/open-calls",
-        "https://ut.ee/en/news/enlight-short-term-blended-mobility-courses",
-        "https://courses.enlight-eu.org/joint-courses/8f8432ba-372a-4bd0-9819-2e401bf4c9b4"
-      ]
-    }
-  },
-  {
-    "id": "e31ba33b8822da3fa10ba074",
-    "title": "Artificial Intelligence for Forest and Landscape Remote Sensing",
-    "url": "https://courses.enlight-eu.org/joint-courses/88b1bf37-4fd2-42d9-80d5-012b090ccb32",
-    "source": "ee-university-of-tartu",
-    "source_url": "https://ut.ee/en/open-calls",
-    "published_at": null,
-    "summary": "University of Tartu students only. Host: University of Groningen. Level: Bachelor, Master, PhD Entry requirements: Basic programming knowledge, preferably in Python.  Erasmus+ mobility grant; apply through UT SoleMOVE.",
-    "tags": [
-      "ENLIGHT",
-      "Erasmus+",
-      "blended-mobility"
-    ],
-    "location": null,
-    "deadline": "2026-11-15",
-    "language": "en",
-    "category": "training",
-    "categories": [
-      "training"
-    ],
-    "kind": "opportunity",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "EE",
-    "created_at": "2026-10-08T16:33:07.207Z",
-    "updated_at": "2026-10-15T23:05:23.843Z",
-    "first_seen_at": "2026-10-08T16:33:07.207Z",
-    "last_seen_at": "2026-10-25T15:36:58.792Z",
-    "last_checked_at": "2026-10-25T15:36:58.792Z",
-    "status": "open",
-    "classification": {
-      "method": "tartu-current-enlight-course-list",
-      "status": "classified",
-      "evidence": [
-        "https://ut.ee/en/open-calls",
-        "https://ut.ee/en/news/enlight-short-term-blended-mobility-courses",
-        "https://courses.enlight-eu.org/joint-courses/88b1bf37-4fd2-42d9-80d5-012b090ccb32"
-      ]
-    }
-  },
-  {
-    "id": "e9c60a5b4afb9f2718cbf9b5",
-    "title": "Adapting to Climate Change: Ecosystem Services of Urban Green Zones 2027",
-    "url": "https://courses.enlight-eu.org/joint-courses/c1cbdab7-2eb6-4343-84f8-fe50d51ecfdd",
-    "source": "ee-university-of-tartu",
-    "source_url": "https://ut.ee/en/open-calls",
-    "published_at": null,
-    "summary": "University of Tartu students only. Host: Uppsala University. Level: Bachelor, Master Entry requirements: Learning for Sustainable Development and Global Health. 120 credits with at least 30 credits in medicine, social sciences or technical/natural sciences.  Erasmus+ mobility grant; apply through UT SoleMOVE.",
-    "tags": [
-      "ENLIGHT",
-      "Erasmus+",
-      "blended-mobility"
-    ],
-    "location": null,
-    "deadline": "2026-11-15",
-    "language": "en",
-    "category": "training",
-    "categories": [
-      "training"
-    ],
-    "kind": "opportunity",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "EE",
-    "created_at": "2026-10-08T16:33:07.207Z",
-    "updated_at": "2026-10-15T23:05:23.843Z",
-    "first_seen_at": "2026-10-08T16:33:07.207Z",
-    "last_seen_at": "2026-10-25T15:36:58.792Z",
-    "last_checked_at": "2026-10-25T15:36:58.792Z",
-    "status": "open",
-    "classification": {
-      "method": "tartu-current-enlight-course-list",
-      "status": "classified",
-      "evidence": [
-        "https://ut.ee/en/open-calls",
-        "https://ut.ee/en/news/enlight-short-term-blended-mobility-courses",
-        "https://courses.enlight-eu.org/joint-courses/c1cbdab7-2eb6-4343-84f8-fe50d51ecfdd"
-      ]
-    }
-  },
-  {
-    "id": "f5a0496c023be6049322217c",
-    "title": "Next-gen Offshore Renewable Energy Technologies",
-    "url": "https://courses.enlight-eu.org/joint-courses/8885ffa5-2c15-44f0-9e6a-e2b36228f27f",
-    "source": "ee-university-of-tartu",
-    "source_url": "https://ut.ee/en/open-calls",
-    "published_at": null,
-    "summary": "University of Tartu students only. Host: University of Groningen. Level: Master Entry requirements: The course unit assumes introductory competence in mathematics, statistics and data analysis, as well as engineering fields such as engineering design, computational methods, fluid mechanics and electrical circuits. English requirements should align with the University of Groningen admission requirements.  Erasmus+ mobility grant; apply through UT SoleMOVE.",
-    "tags": [
-      "ENLIGHT",
-      "Erasmus+",
-      "blended-mobility"
-    ],
-    "location": null,
-    "deadline": "2026-11-15",
-    "language": "en",
-    "category": "training",
-    "categories": [
-      "training"
-    ],
-    "kind": "opportunity",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "EE",
-    "created_at": "2026-10-08T16:33:07.207Z",
-    "updated_at": "2026-10-15T23:05:23.843Z",
-    "first_seen_at": "2026-10-08T16:33:07.207Z",
-    "last_seen_at": "2026-10-25T15:36:58.792Z",
-    "last_checked_at": "2026-10-25T15:36:58.792Z",
-    "status": "open",
-    "classification": {
-      "method": "tartu-current-enlight-course-list",
-      "status": "classified",
-      "evidence": [
-        "https://ut.ee/en/open-calls",
-        "https://ut.ee/en/news/enlight-short-term-blended-mobility-courses",
-        "https://courses.enlight-eu.org/joint-courses/8885ffa5-2c15-44f0-9e6a-e2b36228f27f"
+        "https://ut.ee/en/competitions-ut-partner-universities#accordion-4b21fa6c-63bc-43b0-947a-a3f927b6d1d3",
+        "https://ut.ee/en/competitions-ut-partner-universities#accordion-0336477e-18f3-40c9-8bbc-ef47a81df682",
+        "https://ut.ee/en/competitions-ut-partner-universities#accordion-1610e8f4-35ae-48eb-b752-e234a763cfba"
       ]
     }
   }

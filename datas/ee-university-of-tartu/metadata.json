@@ -6,13 +6,12 @@
   "language": "en",
   "publisher_country": "EE",
   "publisher_type": "university",
-  "status": "fail",
-  "last_attempt_at": "2026-10-29T18:04:20.249Z",
-  "last_success_at": "2026-10-25T15:36:58.792Z",
-  "last_checked_at": "2026-10-25T15:36:58.792Z",
-  "record_count": 17,
-  "message": "Collection failed; last-good data preserved",
-  "error": "Current competitions table changed",
-  "attribution": "University of Tartu",
-  "failure_stage": "parse"
+  "status": "success",
+  "last_attempt_at": "2026-11-30T12:14:10.733Z",
+  "last_success_at": "2026-11-30T12:14:10.733Z",
+  "last_checked_at": "2026-11-30T12:14:10.733Z",
+  "record_count": 10,
+  "message": "Validated refresh retains 10 records",
+  "error": null,
+  "attribution": "University of Tartu"
 }
