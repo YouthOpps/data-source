@@ -1,0 +1,78 @@
+[
+  {
+    "id": "fr-loreal-youth-programmes-4e49444b24c6880c2acb3f8b",
+    "title": "Internships & Apprenticeships at L'Oréal",
+    "url": "https://careers.loreal.com/en/internship-apprenticeship",
+    "source": "fr-loreal-youth-programmes",
+    "source_url": "https://careers.loreal.com/en/internship-apprenticeship",
+    "published_at": null,
+    "summary": "Official internship and apprenticeship programme overview. Internships are paid and typically last 3–12 months. Apprenticeships typically last 12–36 months. Formats and application requirements vary by country and individual role.",
+    "tags": [
+      "internship",
+      "apprenticeship",
+      "programme overview"
+    ],
+    "location": null,
+    "deadline": null,
+    "language": "en",
+    "category": "internships",
+    "categories": [
+      "internships"
+    ],
+    "kind": "programme",
+    "host_countries": [],
+    "eligible_countries": [],
+    "publisher_country": "FR",
+    "status": "unknown",
+    "classification": {
+      "method": "official-programme-overview",
+      "status": "unknown",
+      "evidence": [
+        "https://careers.loreal.com/en/internship-apprenticeship"
+      ]
+    },
+    "created_at": "2026-11-30T12:21:22.119875Z",
+    "updated_at": "2026-11-30T12:21:22.119875Z",
+    "first_seen_at": "2026-11-30T12:21:22.119875Z",
+    "last_seen_at": "2026-11-30T12:21:22.119875Z",
+    "last_checked_at": "2026-11-30T12:21:22.119875Z"
+  },
+  {
+    "id": "fr-loreal-youth-programmes-d2a5920642727fb0d9bfede6",
+    "title": "L’Oréal SeedZ Management Trainee Programme: make your move!",
+    "url": "https://careers.loreal.com/en/loreal-seedz-management-trainee-programme",
+    "source": "fr-loreal-youth-programmes",
+    "source_url": "https://careers.loreal.com/en/internship-apprenticeship",
+    "published_at": null,
+    "summary": "Official SeedZ graduate programme overview. Participants join as permanent full-time employees and complete at least three rotations, mainly within one market. The programme operates in more than 40 countries. Openings and eligibility depend on the individual role.",
+    "tags": [
+      "graduate programme",
+      "management trainee",
+      "programme overview"
+    ],
+    "location": null,
+    "deadline": null,
+    "language": "en",
+    "category": "jobs",
+    "categories": [
+      "jobs"
+    ],
+    "kind": "programme",
+    "host_countries": [],
+    "eligible_countries": [],
+    "publisher_country": "FR",
+    "status": "unknown",
+    "classification": {
+      "method": "official-programme-overview",
+      "status": "unknown",
+      "evidence": [
+        "https://careers.loreal.com/en/loreal-seedz-management-trainee-programme"
+      ]
+    },
+    "created_at": "2026-11-30T12:21:22.119875Z",
+    "updated_at": "2026-11-30T12:21:22.119875Z",
+    "first_seen_at": "2026-11-30T12:21:22.119875Z",
+    "last_seen_at": "2026-11-30T12:21:22.119875Z",
+    "last_checked_at": "2026-11-30T12:21:22.119875Z"
+  }
+]
