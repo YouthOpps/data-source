@@ -8,12 +8,11 @@
   "publisher_country": "CY",
   "publisher_type": "government",
   "attribution": "Youth Board of Cyprus (ONEK), https://youthfunds.onek.org.cy/en/; original factual summaries with canonical publisher links",
-  "status": "fail",
-  "last_attempt_at": "2026-11-30T02:10:44.324Z",
-  "last_success_at": "2026-11-27T03:10:52.277Z",
-  "last_checked_at": "2026-11-27T03:21:33.930Z",
+  "status": "success",
+  "last_attempt_at": "2026-12-01T09:34:15.854Z",
+  "last_success_at": "2026-12-01T09:34:15.854Z",
+  "last_checked_at": "2026-12-01T09:43:08.632Z",
   "record_count": 5,
-  "message": "Collection failed; last-good data preserved",
-  "error": "Required publisher input returned HTTP 500: https://youthfunds.onek.org.cy/en/the-1st-call-2027-for-the-youth-and-the-world-program-has-been-published/",
-  "failure_stage": "fetch"
+  "message": "Validated refresh retains 5 ONEK opportunities",
+  "error": null
 }
