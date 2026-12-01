@@ -22,8 +22,8 @@
     "created_at": "2026-10-14T21:06:36.598Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -194,8 +194,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -375,8 +375,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-10-14T21:06:36.598Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -455,8 +455,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-10-14T21:06:36.598Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -543,8 +543,8 @@
     "created_at": "2026-11-19T16:47:45.483Z",
     "updated_at": "2026-11-19T16:47:45.483Z",
     "first_seen_at": "2026-11-19T16:47:45.483Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -597,79 +597,6 @@
     "application_closed": false
   },
   {
-    "id": "116a35198aa9b66d29457c83",
-    "title": "Erasmus+ Sport – szkolenie regionalne w Krakowie",
-    "url": "https://www.frse.org.pl/wydarzenia-i-szkolenia/erasmus-sport-szkolenie-regionalne-w-krakowie",
-    "source": "pl-frse",
-    "source_url": "https://www.frse.org.pl/",
-    "published_at": null,
-    "summary": "FRSE; training. Brak jednoznacznego terminu zgłoszeń. Warunki udziału i szczegóły: oficjalna strona organizatora.",
-    "tags": [],
-    "location": "Kraków",
-    "deadline": null,
-    "language": "pl",
-    "category": "training",
-    "categories": [
-      "training"
-    ],
-    "kind": "opportunity",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "PL",
-    "created_at": "2026-11-17T13:38:39.723Z",
-    "updated_at": "2026-11-17T13:38:39.723Z",
-    "first_seen_at": "2026-11-17T13:38:39.723Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
-    "status": "unknown",
-    "classification": {
-      "method": "publisher-html",
-      "status": "classified",
-      "evidence": [
-        "Fundacja Rozwoju Systemu Edukacji (FRSE), https://www.frse.org.pl/; official Erasmus+, European Solidarity Corps and named FRSE programmes",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia/erasmus-sport-szkolenie-regionalne-w-krakowie"
-      ]
-    },
-    "country": "PL",
-    "details": {
-      "facts": {
-        "eligibility": [
-          "Udział w spotkaniu wymaga również osobnej, nieodpłatnej rejestracji na Forum:"
-        ],
-        "funding": [
-          "Zapraszamy na szkolenie z możliwości dofinansowania projektów w ramach programu Erasmus+ Sport w roku 2027."
-        ],
-        "application": [
-          "Udział w spotkaniu wymaga również osobnej, nieodpłatnej rejestracji na Forum:",
-          "Zarejestruj się"
-        ]
-      },
-      "links": [
-        "https://forumsportu.pl/rejestracja",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia"
-      ],
-      "material_sha256": "1c0f7289f82049d289b8dcb854d901164c7d3bac9ba7d1496bdedd075cf5f1fa",
-      "fields": [
-        {
-          "label": "Gdzie?",
-          "facts": {}
-        },
-        {
-          "label": "Kiedy?",
-          "facts": {}
-        }
-      ],
-      "supporting": []
-    },
-    "limitations": [
-      "HTML-reported conditions; linked programme rules can supersede overview text.",
-      "PDF-only eligibility, funding and deadlines are not verified by this adapter.",
-      "Residence and institutional affiliation are not nationality eligibility."
-    ],
-    "application_dates": [],
-    "application_closed": false
-  },
-  {
     "id": "1352c3dc67ed5e9681181c65",
     "title": "Zorganizuj wolontariat – wzmocnij swoją organizację!",
     "url": "https://www.frse.org.pl/finansowanie-projektow/zorganizuj-wolontariat-wzmocnij-swoja-organizacje",
@@ -692,8 +619,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -838,8 +765,8 @@
     "created_at": "2026-11-27T09:49:33.781Z",
     "updated_at": "2026-11-27T09:49:33.781Z",
     "first_seen_at": "2026-11-27T09:49:33.781Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "open",
     "classification": {
       "method": "publisher-html",
@@ -905,8 +832,8 @@
     "created_at": "2026-10-14T21:06:36.598Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -1042,8 +969,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-10-14T21:06:36.598Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -1114,8 +1041,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -1240,8 +1167,8 @@
     "created_at": "2026-10-14T21:06:36.598Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -1373,8 +1300,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -1514,153 +1441,6 @@
     "application_closed": false
   },
   {
-    "id": "3f9ad5151610c7d0f785dfb4",
-    "title": "Ogólnopolska debata: Edukacja dorosłych a kompetencje przyszłości",
-    "url": "https://www.frse.org.pl/wydarzenia-i-szkolenia/ogolnopolska-debata-edukacja-doroslych-a-kompetencje-przyszlosci",
-    "source": "pl-frse",
-    "source_url": "https://www.frse.org.pl/",
-    "published_at": null,
-    "summary": "FRSE; training. Brak jednoznacznego terminu zgłoszeń. Warunki udziału i szczegóły: oficjalna strona organizatora.",
-    "tags": [],
-    "location": "Warszawa",
-    "deadline": null,
-    "language": "pl",
-    "category": "training",
-    "categories": [
-      "training"
-    ],
-    "kind": "opportunity",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "PL",
-    "created_at": "2026-11-01T14:30:57.103Z",
-    "updated_at": "2026-11-17T13:38:39.723Z",
-    "first_seen_at": "2026-11-01T14:30:57.103Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
-    "status": "unknown",
-    "classification": {
-      "method": "publisher-html",
-      "status": "classified",
-      "evidence": [
-        "Fundacja Rozwoju Systemu Edukacji (FRSE), https://www.frse.org.pl/; official Erasmus+, European Solidarity Corps and named FRSE programmes",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia/ogolnopolska-debata-edukacja-doroslych-a-kompetencje-przyszlosci"
-      ]
-    },
-    "country": "PL",
-    "details": {
-      "facts": {
-        "eligibility": [
-          "Uczestnicy wspólnie wypracują również rekomendacje dotyczące projektowania nowoczesnych usług edukacyjnych i doradczych oraz skutecznego docierania do osób dorosłych o niskich kwalifikacjach.",
-          "Nocleg i wyżywienie (bezpłatne): uczestnicy wydarzenia, którzy mieszkają w odległości powyżej 50 km od Warszawy, mogą skorzystać z noclegu w Hotelu Mercure, który obejmuje również śniadanie.",
-          "W razie jakichkolwiek pytań zapraszamy do kontaktu : Anna Kamont, anna.kamont@frse.org.pl , tel. 572 675 439"
-        ],
-        "funding": [
-          "Nocleg i wyżywienie (bezpłatne): uczestnicy wydarzenia, którzy mieszkają w odległości powyżej 50 km od Warszawy, mogą skorzystać z noclegu w Hotelu Mercure, który obejmuje również śniadanie."
-        ],
-        "application": [
-          "Zarejestruj się na debatę",
-          "Liczba miejsc jest ograniczona, decyduje kolejność zgłoszeń."
-        ]
-      },
-      "links": [
-        "https://forms.cloud.microsoft/e/pw1akxXqSD",
-        "https://www.frse.org.pl/brepo/panel_repo_files/2026/11/05/grmjli/23-24112026-program-debaty.pdf",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia"
-      ],
-      "material_sha256": "a1a2ea0719d5685b22520d1b32700530a16ca72fbe8a5ea4f40506f638d2a25f",
-      "fields": [
-        {
-          "label": "Gdzie?",
-          "facts": {}
-        },
-        {
-          "label": "Kiedy?",
-          "facts": {}
-        }
-      ],
-      "supporting": []
-    },
-    "limitations": [
-      "HTML-reported conditions; linked programme rules can supersede overview text.",
-      "PDF-only eligibility, funding and deadlines are not verified by this adapter.",
-      "Residence and institutional affiliation are not nationality eligibility."
-    ],
-    "application_dates": [],
-    "application_closed": false
-  },
-  {
-    "id": "419724c7bcf102ca3a5a0563",
-    "title": "SkillsPoland 2026 za nami. Poznaj laureatów!",
-    "url": "https://www.frse.org.pl/aktualnosci/skillspoland-2026-za-nami-poznaj-laureatow",
-    "source": "pl-frse",
-    "source_url": "https://www.frse.org.pl/",
-    "published_at": null,
-    "summary": "FRSE; competitions. Brak jednoznacznego terminu zgłoszeń. Warunki udziału i szczegóły: oficjalna strona organizatora.",
-    "tags": [],
-    "location": null,
-    "deadline": null,
-    "language": "pl",
-    "category": "competitions",
-    "categories": [
-      "competitions"
-    ],
-    "kind": "opportunity",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "PL",
-    "created_at": "2026-11-30T20:31:42.151Z",
-    "updated_at": "2026-11-30T20:31:42.151Z",
-    "first_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
-    "status": "unknown",
-    "classification": {
-      "method": "publisher-html",
-      "status": "classified",
-      "evidence": [
-        "Fundacja Rozwoju Systemu Edukacji (FRSE), https://www.frse.org.pl/; official Erasmus+, European Solidarity Corps and named FRSE programmes",
-        "https://www.frse.org.pl/aktualnosci/skillspoland-2026-za-nami-poznaj-laureatow"
-      ]
-    },
-    "country": "PL",
-    "details": {
-      "facts": {
-        "eligibility": [
-          "[...] 20 konkurencji zawodowych i zadania opracowane zgodnie z wymaganiami współczesnej gospodarki – w dniach 26-27 listopada 2026 r. w Poznaniu odbył się konkurs SkillsPoland 2026.",
-          "Młodzi specjaliści stanęli przed wymagającymi zadaniami, tak by zaprezentować efekty swoich przygotowań i powalczyć o miejsce wśród najlepszych.",
-          "Gratulujemy wszystkim uczestnikom, a szczególnie medalistom!"
-        ]
-      },
-      "links": [
-        "https://worldskillspoland.org.pl/",
-        "https://www.frse.org.pl/brepo/panel_repo_images/2026/10/27/v2wi8k/n_11509_s_img_1050x570_20251204-mp-skill-166.jpg",
-        "https://www.frse.org.pl/brepo/panel_repo_images/2026/11/30/0tb5o8/n_11509_s_img_1050x570_skills-poland-2026-4.jpg",
-        "https://www.frse.org.pl/brepo/panel_repo_images/2026/11/30/cqlgj0/n_11509_s_img_1050x570_skills-poland-2026-11.jpg",
-        "https://www.frse.org.pl/brepo/panel_repo_images/2026/11/30/cr2lmw/n_11509_s_img_1050x570_skills-poland-2026-10.jpg",
-        "https://www.frse.org.pl/brepo/panel_repo_images/2026/11/30/eixrwk/n_11509_s_img_1050x570_skills2.jpg",
-        "https://www.frse.org.pl/brepo/panel_repo_images/2026/11/30/fmy0jv/n_11509_s_img_1050x570_skills-poland-2026-5.jpg",
-        "https://www.frse.org.pl/brepo/panel_repo_images/2026/11/30/iabdi1/n_11509_s_img_1050x570_skills-poland-2026-12.jpg",
-        "https://www.frse.org.pl/brepo/panel_repo_images/2026/11/30/ipwdew/n_11509_s_img_1050x570_skills-poland-2026-7.jpg",
-        "https://www.frse.org.pl/brepo/panel_repo_images/2026/11/30/l0pftd/n_11509_s_img_1050x570_skills-poland-2026-9.jpg",
-        "https://www.frse.org.pl/brepo/panel_repo_images/2026/11/30/rrxeke/n_11509_s_img_1050x570_skills-poland-2026-6.jpg",
-        "https://www.frse.org.pl/brepo/panel_repo_images/2026/11/30/slcwbl/n_11509_s_img_1050x570_skills-poland-2026-3.jpg",
-        "https://www.frse.org.pl/brepo/panel_repo_images/2026/11/30/unzdxs/n_11509_s_img_1050x570_skills-poland-2026-1.jpg",
-        "https://www.frse.org.pl/brepo/panel_repo_images/2026/11/30/vonrzm/cover-1050-570-skills-poland-2026-8.jpg"
-      ],
-      "material_sha256": "9996e89cecc7f934472dbb3e2f79a093d597c4add65dfe82aa4c016ee5bc28f2",
-      "fields": [],
-      "supporting": []
-    },
-    "limitations": [
-      "HTML-reported conditions; linked programme rules can supersede overview text.",
-      "PDF-only eligibility, funding and deadlines are not verified by this adapter.",
-      "Residence and institutional affiliation are not nationality eligibility."
-    ],
-    "application_dates": [],
-    "application_closed": false
-  },
-  {
     "id": "4428b1cbeeb7de6476c7707f",
     "title": "Rozwiń metody pracy z dorosłymi",
     "url": "https://www.frse.org.pl/finansowanie-projektow/rozwin-metody-pracy-z-doroslymi",
@@ -1683,8 +1463,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -1829,8 +1609,8 @@
     "created_at": "2026-10-14T21:06:36.598Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -1965,6 +1745,83 @@
     "application_closed": false
   },
   {
+    "id": "469364e852e35e293d8488f5",
+    "title": "Webinarium Erasmus+: Wnioskowanie w Akcji 1, Edukacja dorosłych, konkurs 2027",
+    "url": "https://www.frse.org.pl/wydarzenia-i-szkolenia/webinarium-erasmus-wnioskowanie-w-akcji-1-edukacja-doroslych-konkurs-2027",
+    "source": "pl-frse",
+    "source_url": "https://www.frse.org.pl/",
+    "published_at": null,
+    "summary": "FRSE; training. Termin zgłoszeń: 2027-02-18. Warunki udziału i szczegóły: oficjalna strona organizatora.",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-02-18",
+    "language": "pl",
+    "category": "training",
+    "categories": [
+      "training"
+    ],
+    "kind": "opportunity",
+    "host_countries": [],
+    "eligible_countries": [],
+    "publisher_country": "PL",
+    "created_at": "2026-12-01T08:18:06.858Z",
+    "updated_at": "2026-12-01T08:18:06.858Z",
+    "first_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
+    "status": "open",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Fundacja Rozwoju Systemu Edukacji (FRSE), https://www.frse.org.pl/; official Erasmus+, European Solidarity Corps and named FRSE programmes",
+        "https://www.frse.org.pl/wydarzenia-i-szkolenia/webinarium-erasmus-wnioskowanie-w-akcji-1-edukacja-doroslych-konkurs-2027"
+      ]
+    },
+    "country": "PL",
+    "details": {
+      "facts": {
+        "application": [
+          "Webinarium Erasmus+: Wnioskowanie w Akcji 1, Edukacja dorosłych, konkurs 2027",
+          "[...] Programu Erasmus+ zaprasza organizacje zainteresowane złożeniem wniosku o krótkoterminowe projekty mobilności w sektorze Edukacja dorosłych (KA122) na webinarium, podczas którego przedstawimy:",
+          "podstawowe aspekty merytoryczne i finansowe krótkoterminowych projektów mobilności w Akcji 1",
+          "wniosek o krótkoterminowe projekty mobilności",
+          "techniczne aspekty składania wniosku",
+          "Zarejestruj się",
+          "Termin na złożenie wniosków o krótkoterminowe projekty mobilności upływa 18 lutego 2027 r. , godz. 12:00 (czasu brukselskiego)."
+        ]
+      },
+      "links": [
+        "https://forms.cloud.microsoft/e/mA4UzddC3Z",
+        "https://www.frse.org.pl/wydarzenia-i-szkolenia"
+      ],
+      "material_sha256": "486c332e3aec6b292a6756544406c839c1e977d4f22e019d3d9bdc7fe315ab68",
+      "fields": [
+        {
+          "label": "Gdzie?",
+          "facts": {}
+        },
+        {
+          "label": "Kiedy?",
+          "facts": {}
+        }
+      ],
+      "supporting": []
+    },
+    "limitations": [
+      "HTML-reported conditions; linked programme rules can supersede overview text.",
+      "PDF-only eligibility, funding and deadlines are not verified by this adapter.",
+      "Residence and institutional affiliation are not nationality eligibility."
+    ],
+    "application_dates": [
+      {
+        "date": "2027-02-18",
+        "evidence": "wniosków o krótkoterminowe projekty mobilności upływa 18 lutego 2027"
+      }
+    ],
+    "application_closed": false
+  },
+  {
     "id": "49fcde1d5845a98d49cc0061",
     "title": "Erasmus Mundus Design Measures",
     "url": "https://www.frse.org.pl/finansowanie-projektow/erasmus-mundus-design-measures",
@@ -1987,8 +1844,8 @@
     "created_at": "2026-10-14T21:06:36.598Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -2141,8 +1998,8 @@
     "created_at": "2026-10-14T21:06:36.598Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -2296,72 +2153,6 @@
     "application_closed": false
   },
   {
-    "id": "4c33477c8360b3a175822860",
-    "title": "Webinarium EPALE: Razem możemy więcej. O współpracy, partnerstwach i wspólnym działaniu",
-    "url": "https://www.frse.org.pl/wydarzenia-i-szkolenia/webinarium-epale-razem-mozemy-wiecej-o-wspolpracy-partnerstwach-i-wspolnym-dzialaniu",
-    "source": "pl-frse",
-    "source_url": "https://www.frse.org.pl/",
-    "published_at": null,
-    "summary": "FRSE; training. Brak jednoznacznego terminu zgłoszeń. Warunki udziału i szczegóły: oficjalna strona organizatora.",
-    "tags": [],
-    "location": null,
-    "deadline": null,
-    "language": "pl",
-    "category": "training",
-    "categories": [
-      "training"
-    ],
-    "kind": "opportunity",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "PL",
-    "created_at": "2026-11-17T13:38:39.723Z",
-    "updated_at": "2026-11-17T13:38:39.723Z",
-    "first_seen_at": "2026-11-17T13:38:39.723Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
-    "status": "unknown",
-    "classification": {
-      "method": "publisher-html",
-      "status": "classified",
-      "evidence": [
-        "Fundacja Rozwoju Systemu Edukacji (FRSE), https://www.frse.org.pl/; official Erasmus+, European Solidarity Corps and named FRSE programmes",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia/webinarium-epale-razem-mozemy-wiecej-o-wspolpracy-partnerstwach-i-wspolnym-dzialaniu"
-      ]
-    },
-    "country": "PL",
-    "details": {
-      "facts": {
-        "application": [
-          "Szczegóły i rejestracja"
-        ]
-      },
-      "links": [
-        "https://epale.ec.europa.eu/pl/blog/webinarium-epale-razem-mozemy-wiecej-o-wspolpracy-partnerstwach-i-wspolnym-dzialaniu",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia"
-      ],
-      "material_sha256": "c4e4f6ab0dfe0bb59633f8f3a906f664520cabbcf7d7c37baefa92fea92e041e",
-      "fields": [
-        {
-          "label": "Gdzie?",
-          "facts": {}
-        },
-        {
-          "label": "Kiedy?",
-          "facts": {}
-        }
-      ],
-      "supporting": []
-    },
-    "limitations": [
-      "HTML-reported conditions; linked programme rules can supersede overview text.",
-      "PDF-only eligibility, funding and deadlines are not verified by this adapter.",
-      "Residence and institutional affiliation are not nationality eligibility."
-    ],
-    "application_dates": [],
-    "application_closed": false
-  },
-  {
     "id": "4ed80c93d58cff4bd2cc0348",
     "title": "Sojusze na rzecz edukacji i przedsiębiorstw",
     "url": "https://www.frse.org.pl/finansowanie-projektow/sojusze-na-rzecz-edukacji-i-przedsiebiorstw",
@@ -2384,8 +2175,8 @@
     "created_at": "2026-10-14T21:06:36.598Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -2512,8 +2303,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-10-14T21:06:36.598Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -2602,8 +2393,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-10-14T21:06:36.598Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "expired",
     "classification": {
       "method": "publisher-html",
@@ -2746,8 +2537,8 @@
     "created_at": "2026-10-14T21:06:36.598Z",
     "updated_at": "2026-10-14T21:06:36.598Z",
     "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -2796,78 +2587,6 @@
     "application_closed": false
   },
   {
-    "id": "64c76890a578a2daadac5b81",
-    "title": "Konferencja: Zagraniczni absolwenci w ekosystemie polskich uczelni",
-    "url": "https://www.frse.org.pl/wydarzenia-i-szkolenia/konferencja-zagraniczni-absolwenci-w-ekosystemie-polskich-uczelni",
-    "source": "pl-frse",
-    "source_url": "https://www.frse.org.pl/",
-    "published_at": null,
-    "summary": "FRSE; training. Brak jednoznacznego terminu zgłoszeń. Warunki udziału i szczegóły: oficjalna strona organizatora.",
-    "tags": [],
-    "location": "Katowice",
-    "deadline": null,
-    "language": "pl",
-    "category": "training",
-    "categories": [
-      "training"
-    ],
-    "kind": "opportunity",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "PL",
-    "created_at": "2026-10-23T12:52:05.510Z",
-    "updated_at": "2026-10-23T12:52:05.510Z",
-    "first_seen_at": "2026-10-23T12:52:05.510Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
-    "status": "unknown",
-    "classification": {
-      "method": "publisher-html",
-      "status": "classified",
-      "evidence": [
-        "Fundacja Rozwoju Systemu Edukacji (FRSE), https://www.frse.org.pl/; official Erasmus+, European Solidarity Corps and named FRSE programmes",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia/konferencja-zagraniczni-absolwenci-w-ekosystemie-polskich-uczelni"
-      ]
-    },
-    "country": "PL",
-    "details": {
-      "facts": {
-        "eligibility": [
-          "[...] w procesy umiędzynarodowienia oraz budowanie relacji z zagranicznymi studentami i absolwentami.",
-          "[...] nad rozwiązaniami w obszarze wspierania długofalowych relacji ze studentami zagranicznymi – zarówno tymi, którzy ukończyli w naszym kraju pełen cykl studiów, jak i tymi, którzy gościli na polskich uczelniach w ramach [...]",
-          "W tym ujęciu kluczowa jest ewolucyjna droga studenta zagranicznego w strukturze akademickiej, opisywana przez koncepcję 3 x A : od wejścia na rynek pracy z solidnymi kompetencjami ( A bsolwent), przez aktywną współpracę z całą [...]",
-          "[...] współpracujących z uczelniami w zakresie zatrudniania studentów."
-        ],
-        "application": [
-          "Szczegóły i rejestracja"
-        ]
-      },
-      "links": [
-        "https://erasmusplus.org.pl/konferencja-zagraniczni-absolwenci",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia"
-      ],
-      "material_sha256": "cc8c65967519e9e0d5a9aaeb06458741609b1c0dfab6f12d129e5a45cc6b0cb1",
-      "fields": [
-        {
-          "label": "Gdzie?",
-          "facts": {}
-        },
-        {
-          "label": "Kiedy?",
-          "facts": {}
-        }
-      ],
-      "supporting": []
-    },
-    "limitations": [
-      "HTML-reported conditions; linked programme rules can supersede overview text.",
-      "PDF-only eligibility, funding and deadlines are not verified by this adapter.",
-      "Residence and institutional affiliation are not nationality eligibility."
-    ],
-    "application_dates": [],
-    "application_closed": false
-  },
-  {
     "id": "64d2eed68049d5de6b0023bd",
     "title": "Erasmus Mundus Joint Masters",
     "url": "https://www.frse.org.pl/finansowanie-projektow/erasmus-mundus-joint-masters",
@@ -2890,8 +2609,8 @@
     "created_at": "2026-10-14T21:06:36.598Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -3078,8 +2797,8 @@
     "created_at": "2026-10-14T21:06:36.598Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -3265,6 +2984,82 @@
     "application_closed": false
   },
   {
+    "id": "74a48f879c20045cd395222a",
+    "title": "Konferencja: Śródokresowa ewaluacja Zintegrowanej Strategii Umiejętności 2030. Wstępna ocena i rekomendacje OECD",
+    "url": "https://www.frse.org.pl/wydarzenia-i-szkolenia/konferencja-srodokresowa-ewaluacja-zintegrowanej-strategii-umiejetnosci-2030-wstepna-ocena-i-rekom",
+    "source": "pl-frse",
+    "source_url": "https://www.frse.org.pl/",
+    "published_at": null,
+    "summary": "FRSE; training. Brak jednoznacznego terminu zgłoszeń. Warunki udziału i szczegóły: oficjalna strona organizatora.",
+    "tags": [],
+    "location": "Warszawa",
+    "deadline": null,
+    "language": "pl",
+    "category": "training",
+    "categories": [
+      "training"
+    ],
+    "kind": "opportunity",
+    "host_countries": [],
+    "eligible_countries": [],
+    "publisher_country": "PL",
+    "created_at": "2026-12-01T08:18:06.858Z",
+    "updated_at": "2026-12-01T08:18:06.858Z",
+    "first_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Fundacja Rozwoju Systemu Edukacji (FRSE), https://www.frse.org.pl/; official Erasmus+, European Solidarity Corps and named FRSE programmes",
+        "https://www.frse.org.pl/wydarzenia-i-szkolenia/konferencja-srodokresowa-ewaluacja-zintegrowanej-strategii-umiejetnosci-2030-wstepna-ocena-i-rekom"
+      ]
+    },
+    "country": "PL",
+    "details": {
+      "facts": {
+        "eligibility": [
+          "Po zakończeniu procesu rejestracji uczestnicy otrzymają pocztą elektroniczną potwierdzenie udziału w wydarzeniu."
+        ],
+        "application": [
+          "Termin: 8 grudnia 2026 r. (wtorek), godz. 10:00-16:30 Miejsce: Centrum Nauki Kopernik w Warszawie",
+          "Osoby zainteresowane udziałem prosimy o wypełnienie formularza rejestracyjnego:",
+          "Zarejestruj się",
+          "Formularz będzie aktywny do 1 grudnia 2026 r. do godz. 12:00 .",
+          "Po zakończeniu procesu rejestracji uczestnicy otrzymają pocztą elektroniczną potwierdzenie udziału w wydarzeniu.",
+          "W sprawach dotyczących formularza rejestracyjnego:"
+        ]
+      },
+      "links": [
+        "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=m3u22Uq0XUq9gInu3vy3h0YjtXcgglNOkfcT8CacL8RUMlVDVURKMkwzQTZSWk1WUUlEQTFVUElYOC4u",
+        "https://www.frse.org.pl/brepo/panel_repo_files/2026/11/26/sw0gt6/agenda-8-grudnia-2026-r-konferencja-srodokresowa-e.pdf",
+        "https://www.frse.org.pl/fers-lll",
+        "https://www.frse.org.pl/wydarzenia-i-szkolenia"
+      ],
+      "material_sha256": "4a2c4cbc89fb1533c70bfb7bb7358a38de9986d5404f619c115125a63bbbc222",
+      "fields": [
+        {
+          "label": "Gdzie?",
+          "facts": {}
+        },
+        {
+          "label": "Kiedy?",
+          "facts": {}
+        }
+      ],
+      "supporting": []
+    },
+    "limitations": [
+      "HTML-reported conditions; linked programme rules can supersede overview text.",
+      "PDF-only eligibility, funding and deadlines are not verified by this adapter.",
+      "Residence and institutional affiliation are not nationality eligibility."
+    ],
+    "application_dates": [],
+    "application_closed": false
+  },
+  {
     "id": "781778461cd5bf87e77dcd33",
     "title": "Współpracuj z innymi na rzecz młodzieży!",
     "url": "https://www.frse.org.pl/finansowanie-projektow/wspolpracuj-z-innymi-na-rzecz-mlodziezy",
@@ -3287,8 +3082,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -3412,8 +3207,8 @@
     "created_at": "2026-10-14T08:22:34.804Z",
     "updated_at": "2026-10-14T21:06:36.598Z",
     "first_seen_at": "2026-10-14T08:22:34.804Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "open",
     "classification": {
       "method": "publisher-html",
@@ -3483,8 +3278,8 @@
     "created_at": "2026-10-14T21:06:36.598Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -3606,146 +3401,6 @@
     "application_closed": false
   },
   {
-    "id": "7df2ac28e59ac9dcab34d572",
-    "title": "VI Forum Edukacji Zawodowej Europass, Euroguidance i EVET",
-    "url": "https://www.frse.org.pl/wydarzenia-i-szkolenia/vi-forum-edukacji-zawodowej-europass-euroguidance-i-evet",
-    "source": "pl-frse",
-    "source_url": "https://www.frse.org.pl/",
-    "published_at": null,
-    "summary": "FRSE; training. Brak jednoznacznego terminu zgłoszeń. Warunki udziału i szczegóły: oficjalna strona organizatora.",
-    "tags": [],
-    "location": "Warszawa",
-    "deadline": null,
-    "language": "pl",
-    "category": "training",
-    "categories": [
-      "training"
-    ],
-    "kind": "opportunity",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "PL",
-    "created_at": "2026-10-31T13:53:54.966Z",
-    "updated_at": "2026-11-17T13:38:39.723Z",
-    "first_seen_at": "2026-10-31T13:53:54.966Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
-    "status": "unknown",
-    "classification": {
-      "method": "publisher-html",
-      "status": "classified",
-      "evidence": [
-        "Fundacja Rozwoju Systemu Edukacji (FRSE), https://www.frse.org.pl/; official Erasmus+, European Solidarity Corps and named FRSE programmes",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia/vi-forum-edukacji-zawodowej-europass-euroguidance-i-evet"
-      ]
-    },
-    "country": "PL",
-    "details": {
-      "facts": {
-        "eligibility": [
-          "Uczestnicy podejmą dyskusję o tym, jak edukacja i doradztwo zawodowe mogą wspierać młodych ludzi, osoby uczące się i pracowników w przygotowaniu do wyzwań współczesnego rynku pracy."
-        ],
-        "application": [
-          "Rejestracja na wydarzenie trwa do 6 listopada (piątek) do godz. 12:00:",
-          "Zarejestruj się"
-        ]
-      },
-      "links": [
-        "https://forumedukacjizawodowej.pl/",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia",
-        "https://www.webankieta.pl/survey/1786707/vi-forum-edukacji-zawodowej.html"
-      ],
-      "material_sha256": "91c5ad79df092c689e9ff05373c3aa8c6ec39bd6244401241675abf1f2b85693",
-      "fields": [
-        {
-          "label": "Gdzie?",
-          "facts": {}
-        },
-        {
-          "label": "Kiedy?",
-          "facts": {}
-        }
-      ],
-      "supporting": []
-    },
-    "limitations": [
-      "HTML-reported conditions; linked programme rules can supersede overview text.",
-      "PDF-only eligibility, funding and deadlines are not verified by this adapter.",
-      "Residence and institutional affiliation are not nationality eligibility."
-    ],
-    "application_dates": [],
-    "application_closed": false
-  },
-  {
-    "id": "7fd1a83cac7cf569786a92ab",
-    "title": "Webinarium Erasmus+: Sojusze na rzecz innowacji",
-    "url": "https://www.frse.org.pl/wydarzenia-i-szkolenia/webinarium-erasmus-sojusze-na-rzecz-innowacji",
-    "source": "pl-frse",
-    "source_url": "https://www.frse.org.pl/",
-    "published_at": null,
-    "summary": "FRSE; training. Brak jednoznacznego terminu zgłoszeń. Warunki udziału i szczegóły: oficjalna strona organizatora.",
-    "tags": [],
-    "location": null,
-    "deadline": null,
-    "language": "pl",
-    "category": "training",
-    "categories": [
-      "training"
-    ],
-    "kind": "opportunity",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "PL",
-    "created_at": "2026-10-24T12:13:52.954Z",
-    "updated_at": "2026-10-24T12:13:52.954Z",
-    "first_seen_at": "2026-10-24T12:13:52.954Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
-    "status": "unknown",
-    "classification": {
-      "method": "publisher-html",
-      "status": "classified",
-      "evidence": [
-        "Fundacja Rozwoju Systemu Edukacji (FRSE), https://www.frse.org.pl/; official Erasmus+, European Solidarity Corps and named FRSE programmes",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia/webinarium-erasmus-sojusze-na-rzecz-innowacji"
-      ]
-    },
-    "country": "PL",
-    "details": {
-      "facts": {
-        "application": [
-          "Aby wziąć udział w webinarium, należy wypełnić formularz zgłoszeniowy:",
-          "Zarejestruj się",
-          "[...] kilka dni przed wydarzeniem na adres e-mailowy podany podczas rejestracji."
-        ]
-      },
-      "links": [
-        "https://erasmusplus.org.pl/sojusze-na-rzecz-innowacji",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia",
-        "https://www.webankieta.pl/survey/1776945/webinarium-sojusze-na-rzecz-innowacji-10-listopada-2026-r.html"
-      ],
-      "material_sha256": "88e6fe8c964cf723a6dae413ff07fa1ba0ab3fb0daa6c94b70168bee50679b76",
-      "fields": [
-        {
-          "label": "Gdzie?",
-          "facts": {}
-        },
-        {
-          "label": "Kiedy?",
-          "facts": {}
-        }
-      ],
-      "supporting": []
-    },
-    "limitations": [
-      "HTML-reported conditions; linked programme rules can supersede overview text.",
-      "PDF-only eligibility, funding and deadlines are not verified by this adapter.",
-      "Residence and institutional affiliation are not nationality eligibility."
-    ],
-    "application_dates": [],
-    "application_closed": false
-  },
-  {
     "id": "802f4e36efc70f54b5d28c0f",
     "title": "Edukacja przez całe życie",
     "url": "https://www.frse.org.pl/finansowanie-projektow/edukacja-przez-cale-zycie",
@@ -3768,8 +3423,8 @@
     "created_at": "2026-10-14T21:06:36.598Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -3924,8 +3579,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-10-14T21:06:36.598Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "expired",
     "classification": {
       "method": "publisher-html",
@@ -4115,8 +3770,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -4252,8 +3907,8 @@
     "created_at": "2026-10-14T21:06:36.598Z",
     "updated_at": "2026-10-14T21:06:36.598Z",
     "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "expired",
     "classification": {
       "method": "publisher-html",
@@ -4406,8 +4061,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -4533,8 +4188,8 @@
     "created_at": "2026-11-27T09:49:33.781Z",
     "updated_at": "2026-11-27T09:49:33.781Z",
     "first_seen_at": "2026-11-27T09:49:33.781Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -4630,8 +4285,8 @@
     "created_at": "2026-10-14T21:06:36.598Z",
     "updated_at": "2026-10-14T21:06:36.598Z",
     "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -4703,8 +4358,8 @@
     "created_at": "2026-10-14T21:06:36.598Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -4859,8 +4514,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -5003,218 +4658,6 @@
     ]
   },
   {
-    "id": "a984d043c81e05cadaca1cf3",
-    "title": "RPI Olsztyn: III Ogólnopolski Kongres Doradztwa Zawodowego",
-    "url": "https://www.frse.org.pl/wydarzenia-i-szkolenia/rpi-olsztyn-iii-ogolnopolski-kongres-doradztwa-zawodowego",
-    "source": "pl-frse",
-    "source_url": "https://www.frse.org.pl/",
-    "published_at": null,
-    "summary": "FRSE; training. Brak jednoznacznego terminu zgłoszeń. Warunki udziału i szczegóły: oficjalna strona organizatora.",
-    "tags": [],
-    "location": "Olsztyn",
-    "deadline": null,
-    "language": "pl",
-    "category": "training",
-    "categories": [
-      "training"
-    ],
-    "kind": "opportunity",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "PL",
-    "created_at": "2026-11-17T13:38:39.723Z",
-    "updated_at": "2026-11-17T13:38:39.723Z",
-    "first_seen_at": "2026-11-17T13:38:39.723Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
-    "status": "unknown",
-    "classification": {
-      "method": "publisher-html",
-      "status": "classified",
-      "evidence": [
-        "Fundacja Rozwoju Systemu Edukacji (FRSE), https://www.frse.org.pl/; official Erasmus+, European Solidarity Corps and named FRSE programmes",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia/rpi-olsztyn-iii-ogolnopolski-kongres-doradztwa-zawodowego"
-      ]
-    },
-    "country": "PL",
-    "details": {
-      "facts": {
-        "eligibility": [
-          "Główny cel wydarzenia to wspieranie doradców zawodowych, dyrektorów i nauczycieli w tworzeniu szerokiej gamy działań dla uczniów, tak by lepiej poznali siebie oraz bardziej świadomie wybierali dalszą drogę edukacyjno-zawodową.",
-          "nauczycieli doradztwa zawodowego i nauczycieli specjalistów: pedagogów, psychologów, logopedów, terapeutów",
-          "Uczestnicy wydarzenia:",
-          "poznają sposoby rozpoznawania zainteresowań, predyspozycji i potrzeb ucznia",
-          "poznają przykłady działań, dzięki którym uczniowie mogą doświadczać zawodów w szkołach, u pracodawców i w BCU"
-        ]
-      },
-      "links": [
-        "https://www.frse.org.pl/brepo/panel_repo_files/2026/11/13/olpmlq/program-rpi-olsztyn-2026-11-18.pdf",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia"
-      ],
-      "material_sha256": "11071599ef5c1add65fae34b53c6feb31e877a5527bac3b79b8499bad931a34f",
-      "fields": [
-        {
-          "label": "Gdzie?",
-          "facts": {}
-        },
-        {
-          "label": "Kiedy?",
-          "facts": {}
-        }
-      ],
-      "supporting": []
-    },
-    "limitations": [
-      "HTML-reported conditions; linked programme rules can supersede overview text.",
-      "PDF-only eligibility, funding and deadlines are not verified by this adapter.",
-      "Residence and institutional affiliation are not nationality eligibility."
-    ],
-    "application_dates": [],
-    "application_closed": false
-  },
-  {
-    "id": "b2710a69ff00de15a1fd83f5",
-    "title": "RPI Dolny Śląsk. Seminarium szkoleniowe: Europejska jakość edukacji",
-    "url": "https://www.frse.org.pl/wydarzenia-i-szkolenia/rpi-dolny-slask-seminarium-szkoleniowe-europejska-jakosc-edukacji",
-    "source": "pl-frse",
-    "source_url": "https://www.frse.org.pl/",
-    "published_at": null,
-    "summary": "FRSE; training. Brak jednoznacznego terminu zgłoszeń. Warunki udziału i szczegóły: oficjalna strona organizatora.",
-    "tags": [],
-    "location": "Mokrzeszów (dolnośląskie)",
-    "deadline": null,
-    "language": "pl",
-    "category": "training",
-    "categories": [
-      "training"
-    ],
-    "kind": "opportunity",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "PL",
-    "created_at": "2026-11-17T13:38:39.723Z",
-    "updated_at": "2026-11-17T13:38:39.723Z",
-    "first_seen_at": "2026-11-17T13:38:39.723Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
-    "status": "unknown",
-    "classification": {
-      "method": "publisher-html",
-      "status": "classified",
-      "evidence": [
-        "Fundacja Rozwoju Systemu Edukacji (FRSE), https://www.frse.org.pl/; official Erasmus+, European Solidarity Corps and named FRSE programmes",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia/rpi-dolny-slask-seminarium-szkoleniowe-europejska-jakosc-edukacji"
-      ]
-    },
-    "country": "PL",
-    "details": {
-      "facts": {
-        "eligibility": [
-          "Uczestnicy spotkania będą mogli:"
-        ],
-        "application": [
-          "Termin: 6 listopada 2026 r. (piątek), godz. 10:00-13:00 Miejsce: Zespół Szkół Centrum Kształcenia Rolniczego im."
-        ]
-      },
-      "links": [
-        "https://www.frse.org.pl/brepo/panel_repo_files/2026/11/02/yxphtp/program-rpi-mokrzeszow-2026-11-06.pdf",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia"
-      ],
-      "material_sha256": "304046fa5075bc0450a18d4a9a4bc18bc71d56160a7476ee86ceadfc163f6c52",
-      "fields": [
-        {
-          "label": "Gdzie?",
-          "facts": {}
-        },
-        {
-          "label": "Kiedy?",
-          "facts": {}
-        }
-      ],
-      "supporting": []
-    },
-    "limitations": [
-      "HTML-reported conditions; linked programme rules can supersede overview text.",
-      "PDF-only eligibility, funding and deadlines are not verified by this adapter.",
-      "Residence and institutional affiliation are not nationality eligibility."
-    ],
-    "application_dates": [],
-    "application_closed": false
-  },
-  {
-    "id": "b299b79cc3b612dcdc426084",
-    "title": "XI Forum Edukacji Dorosłych",
-    "url": "https://www.frse.org.pl/wydarzenia-i-szkolenia/xi-forum-edukacji-doroslych",
-    "source": "pl-frse",
-    "source_url": "https://www.frse.org.pl/",
-    "published_at": null,
-    "summary": "FRSE; training. Brak jednoznacznego terminu zgłoszeń. Warunki udziału i szczegóły: oficjalna strona organizatora.",
-    "tags": [],
-    "location": "Warszawa/online",
-    "deadline": null,
-    "language": "pl",
-    "category": "training",
-    "categories": [
-      "training"
-    ],
-    "kind": "opportunity",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "PL",
-    "created_at": "2026-10-28T14:30:45.638Z",
-    "updated_at": "2026-10-28T14:30:45.638Z",
-    "first_seen_at": "2026-10-28T14:30:45.638Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
-    "status": "unknown",
-    "classification": {
-      "method": "publisher-html",
-      "status": "classified",
-      "evidence": [
-        "Fundacja Rozwoju Systemu Edukacji (FRSE), https://www.frse.org.pl/; official Erasmus+, European Solidarity Corps and named FRSE programmes",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia/xi-forum-edukacji-doroslych"
-      ]
-    },
-    "country": "PL",
-    "details": {
-      "facts": {
-        "eligibility": [
-          "Podczas dwóch dni uczestnicy i uczestniczki zastanowią się nad tym, jak projektować przestrzenie odpowiadające na rzeczywiste potrzeby osób dorosłych, rozwijać współpracę między instytucjami edukacyjnymi, społecznymi oraz [...]",
-          "Osoby, które nie mogą do nas dołączyć w Warszawie, zapraszamy do udziału online."
-        ],
-        "application": [
-          "Szczegóły i rejestracja"
-        ],
-        "requirements": [
-          "Wszystkie wystąpienia w sesji plenarnej będą tłumaczone na Polski Język Migowy."
-        ]
-      },
-      "links": [
-        "https://epale.ec.europa.eu/pl/blog/zapraszamy-na-xi-forum-edukacji-doroslych",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia"
-      ],
-      "material_sha256": "1c7caf12ee3c49631d18875a63efcf0bdf438bd61af12500bf2be254e7a158fa",
-      "fields": [
-        {
-          "label": "Gdzie?",
-          "facts": {}
-        },
-        {
-          "label": "Kiedy?",
-          "facts": {}
-        }
-      ],
-      "supporting": []
-    },
-    "limitations": [
-      "HTML-reported conditions; linked programme rules can supersede overview text.",
-      "PDF-only eligibility, funding and deadlines are not verified by this adapter.",
-      "Residence and institutional affiliation are not nationality eligibility."
-    ],
-    "application_dates": [],
-    "application_closed": false
-  },
-  {
     "id": "b2ce116735f2f245acfad066",
     "title": "Twoja szkoła w partnerstwie z Europą",
     "url": "https://www.frse.org.pl/finansowanie-projektow/twoja-szkola-w-partnerstwie-z-europa",
@@ -5237,8 +4680,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -5355,8 +4798,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-10-14T21:06:36.598Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -5426,8 +4869,8 @@
     "created_at": "2026-10-14T21:06:36.598Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -5556,6 +4999,79 @@
     ]
   },
   {
+    "id": "b9fda81dcea8b6d62485ad34",
+    "title": "Konferencja: Mikropoświadczenia w strategii rozwoju nowoczesnych uniwersytetów",
+    "url": "https://www.frse.org.pl/wydarzenia-i-szkolenia/konferencja-mikroposwiadczenia-w-strategii-rozwoju-nowoczesnych-uniwersytetow",
+    "source": "pl-frse",
+    "source_url": "https://www.frse.org.pl/",
+    "published_at": null,
+    "summary": "FRSE; training. Brak jednoznacznego terminu zgłoszeń. Warunki udziału i szczegóły: oficjalna strona organizatora.",
+    "tags": [],
+    "location": "Lublin",
+    "deadline": null,
+    "language": "pl",
+    "category": "training",
+    "categories": [
+      "training"
+    ],
+    "kind": "opportunity",
+    "host_countries": [],
+    "eligible_countries": [],
+    "publisher_country": "PL",
+    "created_at": "2026-12-01T08:18:06.858Z",
+    "updated_at": "2026-12-01T08:18:06.858Z",
+    "first_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Fundacja Rozwoju Systemu Edukacji (FRSE), https://www.frse.org.pl/; official Erasmus+, European Solidarity Corps and named FRSE programmes",
+        "https://www.frse.org.pl/wydarzenia-i-szkolenia/konferencja-mikroposwiadczenia-w-strategii-rozwoju-nowoczesnych-uniwersytetow"
+      ]
+    },
+    "country": "PL",
+    "details": {
+      "facts": {
+        "eligibility": [
+          "nauczycieli akademickich oraz trenerów, którzy chcieliby realizować projekty dotyczące wdrażania nowatorskich metod kształcenia formalnego i/lub pozaformalnego, uwzględniających zagadnienie mikropoświadczeń",
+          "[...] współpracujących z uczelniami w zakresie zatrudniania studentów"
+        ],
+        "funding": [
+          "Udział w wydarzeniu jest bezpłatny."
+        ],
+        "application": [
+          "Szczegóły i rejestracja"
+        ]
+      },
+      "links": [
+        "https://erasmusplus.org.pl/konferencja-mikroposwiadczenia-lublin",
+        "https://www.frse.org.pl/wydarzenia-i-szkolenia"
+      ],
+      "material_sha256": "1b299789bd5a35f37bb95405b6f5ad2f42bd91105b1bbedba7111efdba0a94b0",
+      "fields": [
+        {
+          "label": "Gdzie?",
+          "facts": {}
+        },
+        {
+          "label": "Kiedy?",
+          "facts": {}
+        }
+      ],
+      "supporting": []
+    },
+    "limitations": [
+      "HTML-reported conditions; linked programme rules can supersede overview text.",
+      "PDF-only eligibility, funding and deadlines are not verified by this adapter.",
+      "Residence and institutional affiliation are not nationality eligibility."
+    ],
+    "application_dates": [],
+    "application_closed": false
+  },
+  {
     "id": "bd11ee4d988e2414d78f4f6e",
     "title": "Stwórz branżowe centrum umiejętności",
     "url": "https://www.frse.org.pl/finansowanie-projektow/stworz-branzowe-centrum-umiejetnosci",
@@ -5578,8 +5094,8 @@
     "created_at": "2026-10-14T21:06:36.598Z",
     "updated_at": "2026-10-14T21:06:36.598Z",
     "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -5691,153 +5207,6 @@
     "application_closed": false
   },
   {
-    "id": "c06c76c86887109394b91704",
-    "title": "Konferencja: Laboratorium Uniwersytetów Europejskich",
-    "url": "https://www.frse.org.pl/wydarzenia-i-szkolenia/konferencja-laboratorium-uniwersytetow-europejskich",
-    "source": "pl-frse",
-    "source_url": "https://www.frse.org.pl/",
-    "published_at": null,
-    "summary": "FRSE; training. Brak jednoznacznego terminu zgłoszeń. Warunki udziału i szczegóły: oficjalna strona organizatora.",
-    "tags": [],
-    "location": "Wrocław",
-    "deadline": null,
-    "language": "pl",
-    "category": "training",
-    "categories": [
-      "training"
-    ],
-    "kind": "opportunity",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "PL",
-    "created_at": "2026-11-01T14:30:57.103Z",
-    "updated_at": "2026-11-01T14:30:57.103Z",
-    "first_seen_at": "2026-11-01T14:30:57.103Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
-    "status": "unknown",
-    "classification": {
-      "method": "publisher-html",
-      "status": "classified",
-      "evidence": [
-        "Fundacja Rozwoju Systemu Edukacji (FRSE), https://www.frse.org.pl/; official Erasmus+, European Solidarity Corps and named FRSE programmes",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia/konferencja-laboratorium-uniwersytetow-europejskich"
-      ]
-    },
-    "country": "PL",
-    "details": {
-      "facts": {
-        "eligibility": [
-          "sesje dobrych praktyk – uczestnicy będą mieli okazję zapoznać się z praktycznymi przykładami i sukcesami dotychczasowych wdrożeń w ramach sojuszy europejskich."
-        ],
-        "application": [
-          "[...] Europejskich na polskie uczelnie” z omówieniem kluczowych wniosków",
-          "Szczegóły i rejestracja"
-        ]
-      },
-      "links": [
-        "https://erasmusplus.org.pl/laboratorium-uniwersytetow-europejskich",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia"
-      ],
-      "material_sha256": "cbdbf46c4a5e71a350780b790444e88880b89bca1898737b3d6b798ba13507a9",
-      "fields": [
-        {
-          "label": "Gdzie?",
-          "facts": {}
-        },
-        {
-          "label": "Kiedy?",
-          "facts": {}
-        }
-      ],
-      "supporting": []
-    },
-    "limitations": [
-      "HTML-reported conditions; linked programme rules can supersede overview text.",
-      "PDF-only eligibility, funding and deadlines are not verified by this adapter.",
-      "Residence and institutional affiliation are not nationality eligibility."
-    ],
-    "application_dates": [],
-    "application_closed": false
-  },
-  {
-    "id": "c1a061627b104d1c545a11c8",
-    "title": "SkillsPoland 2026 w Poznaniu",
-    "url": "https://www.frse.org.pl/wydarzenia-i-szkolenia/skillspoland-2026-w-poznaniu",
-    "source": "pl-frse",
-    "source_url": "https://www.frse.org.pl/",
-    "published_at": null,
-    "summary": "FRSE; training. Brak jednoznacznego terminu zgłoszeń. Warunki udziału i szczegóły: oficjalna strona organizatora.",
-    "tags": [],
-    "location": "Poznań",
-    "deadline": null,
-    "language": "pl",
-    "category": "training",
-    "categories": [
-      "training"
-    ],
-    "kind": "opportunity",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "PL",
-    "created_at": "2026-11-01T14:30:57.103Z",
-    "updated_at": "2026-11-01T14:30:57.103Z",
-    "first_seen_at": "2026-11-01T14:30:57.103Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
-    "status": "unknown",
-    "classification": {
-      "method": "publisher-html",
-      "status": "classified",
-      "evidence": [
-        "Fundacja Rozwoju Systemu Edukacji (FRSE), https://www.frse.org.pl/; official Erasmus+, European Solidarity Corps and named FRSE programmes",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia/skillspoland-2026-w-poznaniu"
-      ]
-    },
-    "country": "PL",
-    "details": {
-      "facts": {
-        "eligibility": [
-          "Uczestnicy będą wykonywać zadania odzwierciedlające rzeczywiste wyzwania zawodowe, a ich pracę ocenią eksperci reprezentujący poszczególne branże.",
-          "Na uczestników czekają:",
-          "Do udziału zapraszamy uczniów szkół podstawowych i ponadpodstawowych, studentów, nauczycieli, doradców zawodowych, przedstawicieli biznesu oraz wszystkich zainteresowanych nowoczesnymi technologiami i rozwojem umiejętności.",
-          "Dla uczniów szkół ponadpodstawowych i studentów – okazją do poznania najwyższych standardów pracy, nowych technologii i możliwości rozwoju kariery."
-        ],
-        "funding": [
-          "Wstęp na wydarzenie jest bezpłatny.",
-          "Gdzie: Międzynarodowe Targi Poznańskie, Poznań Wstęp: bezpłatny, obowiązuje wcześniejsza rejestracja"
-        ],
-        "application": [
-          "[...] Targi Poznańskie, Poznań Wstęp: bezpłatny, obowiązuje wcześniejsza rejestracja",
-          "Szczegółowe informacje i rejestracja"
-        ]
-      },
-      "links": [
-        "https://worldskillspoland.org.pl/wydarzenia/skills-poland-poznan",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia"
-      ],
-      "material_sha256": "b05d432c90d20475c504bc5bd0c770e45a00fa767e8fd0d601f412b815bc06e4",
-      "fields": [
-        {
-          "label": "Gdzie?",
-          "facts": {}
-        },
-        {
-          "label": "Kiedy?",
-          "facts": {}
-        }
-      ],
-      "supporting": []
-    },
-    "limitations": [
-      "HTML-reported conditions; linked programme rules can supersede overview text.",
-      "PDF-only eligibility, funding and deadlines are not verified by this adapter.",
-      "Residence and institutional affiliation are not nationality eligibility."
-    ],
-    "application_dates": [],
-    "application_closed": false
-  },
-  {
     "id": "c85a4712716961256128c962",
     "title": "40 słów o Erasmus+",
     "url": "https://erasmusplus.org.pl/konkursy-40-lat-erasmus#40-slow",
@@ -5860,8 +5229,8 @@
     "created_at": "2026-10-14T08:22:34.804Z",
     "updated_at": "2026-10-14T21:06:36.598Z",
     "first_seen_at": "2026-10-14T08:22:34.804Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "open",
     "classification": {
       "method": "publisher-html",
@@ -5913,6 +5282,88 @@
     "application_closed": false
   },
   {
+    "id": "c8f0b7e7db016e3caed2a730",
+    "title": "eTwinning: Sieciowanie w Erasmus+ InnHUB Lublin",
+    "url": "https://www.frse.org.pl/wydarzenia-i-szkolenia/etwinning-sieciowanie-w-erasmus-innhub-lublin",
+    "source": "pl-frse",
+    "source_url": "https://www.frse.org.pl/",
+    "published_at": null,
+    "summary": "FRSE; training. Brak jednoznacznego terminu zgłoszeń. Warunki udziału i szczegóły: oficjalna strona organizatora.",
+    "tags": [],
+    "location": "Lublin",
+    "deadline": null,
+    "language": "pl",
+    "category": "training",
+    "categories": [
+      "training"
+    ],
+    "kind": "opportunity",
+    "host_countries": [],
+    "eligible_countries": [],
+    "publisher_country": "PL",
+    "created_at": "2026-12-01T08:18:06.858Z",
+    "updated_at": "2026-12-01T08:18:06.858Z",
+    "first_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Fundacja Rozwoju Systemu Edukacji (FRSE), https://www.frse.org.pl/; official Erasmus+, European Solidarity Corps and named FRSE programmes",
+        "https://www.frse.org.pl/wydarzenia-i-szkolenia/etwinning-sieciowanie-w-erasmus-innhub-lublin"
+      ]
+    },
+    "country": "PL",
+    "details": {
+      "facts": {
+        "eligibility": [
+          "Spotkanie adresujemy do dyrekcji, nauczycieli oraz kadry wspierającej przedszkoli w województwie lubelskim .",
+          "Program umożliwia nauczycielom i uczniom wspólną naukę oraz realizację kreatywnych projektów.",
+          "Minimum formalności: w przeciwieństwie do tradycyjnych wymian eTwinning nie wymaga skomplikowanych wniosków finansowych – liczy się pasja i idea współpracy.",
+          "Elastyczność: to nauczyciel decyduje o temacie, czasie trwania i narzędziach projektu – bez sztywnych ram programowych."
+        ],
+        "funding": [
+          "zdobycia informacji nt. bezpłatnego doskonalenia zawodowego w ramach eTwinning",
+          "Wydarzenie jest bezpłatne, liczba miejsc ograniczona.",
+          "Bezpłatny rozwój: dostęp do darmowych szkoleń, kursów online i ogromnej bazy inspiracji dla pedagogów."
+        ],
+        "application": [
+          "Termin: 7 grudnia 2026 r. (poniedziałek), godz. 8:30-12:00 Miejsce: Lublin, ul.",
+          "Aby wziąć udział, należy wypełnić formularz zgłoszeniowy :",
+          "Zarejestruj się",
+          "[...] do tradycyjnych wymian eTwinning nie wymaga skomplikowanych wniosków finansowych – liczy się pasja i idea współpracy."
+        ]
+      },
+      "links": [
+        "https://etwinning.pl/",
+        "https://przedszkolattelublin.webankieta.pl/",
+        "https://www.frse.org.pl/brepo/panel_repo_files/2026/11/26/gfsuqz/przedszkolatte-agenda.pdf",
+        "https://www.frse.org.pl/wydarzenia-i-szkolenia"
+      ],
+      "material_sha256": "8eb18e7f72edd789945618a241b4041503c5aab5cf7f2992b0cd4fa4b1b36e33",
+      "fields": [
+        {
+          "label": "Gdzie?",
+          "facts": {}
+        },
+        {
+          "label": "Kiedy?",
+          "facts": {}
+        }
+      ],
+      "supporting": []
+    },
+    "limitations": [
+      "HTML-reported conditions; linked programme rules can supersede overview text.",
+      "PDF-only eligibility, funding and deadlines are not verified by this adapter.",
+      "Residence and institutional affiliation are not nationality eligibility."
+    ],
+    "application_dates": [],
+    "application_closed": false
+  },
+  {
     "id": "c9dcdf830cfdd9a960d26a70",
     "title": "Zostań wolontariuszem – bądź solidarny!",
     "url": "https://www.frse.org.pl/finansowanie-projektow/zostan-wolontariuszem-badz-solidarny",
@@ -5935,8 +5386,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -6086,8 +5537,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-10-14T21:06:36.598Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -6140,78 +5591,6 @@
     "application_closed": false
   },
   {
-    "id": "db5735083cdf36864b8bef9c",
-    "title": "Webinarium Erasmus+: Budowanie potencjału w szkolnictwie wyższym",
-    "url": "https://www.frse.org.pl/wydarzenia-i-szkolenia/webinarium-erasmus-budowanie-potencjalu-w-szkolnictwie-wyzszym",
-    "source": "pl-frse",
-    "source_url": "https://www.frse.org.pl/",
-    "published_at": null,
-    "summary": "FRSE; training. Brak jednoznacznego terminu zgłoszeń. Warunki udziału i szczegóły: oficjalna strona organizatora.",
-    "tags": [],
-    "location": null,
-    "deadline": null,
-    "language": "pl",
-    "category": "training",
-    "categories": [
-      "training"
-    ],
-    "kind": "opportunity",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "PL",
-    "created_at": "2026-11-01T14:30:57.103Z",
-    "updated_at": "2026-11-17T13:38:39.723Z",
-    "first_seen_at": "2026-11-01T14:30:57.103Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
-    "status": "unknown",
-    "classification": {
-      "method": "publisher-html",
-      "status": "classified",
-      "evidence": [
-        "Fundacja Rozwoju Systemu Edukacji (FRSE), https://www.frse.org.pl/; official Erasmus+, European Solidarity Corps and named FRSE programmes",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia/webinarium-erasmus-budowanie-potencjalu-w-szkolnictwie-wyzszym"
-      ]
-    },
-    "country": "PL",
-    "details": {
-      "facts": {
-        "eligibility": [
-          "Działania i rezultaty projektów CBHE muszą być ukierunkowane na korzyści dla uprawnionych państw trzecich niestowarzyszonych z programem, ich instytucji szkolnictwa wyższego i systemów szkolnictwa wyższego."
-        ],
-        "application": [
-          "Aby wziąć udział w webinarium, należy wypełnić formularz zgłoszeniowy:",
-          "Zarejestruj się",
-          "[...] kilka dni przed wydarzeniem na adres e-mailowy podany podczas rejestracji."
-        ]
-      },
-      "links": [
-        "https://erasmusplus.org.pl/budowanie-potencjalu-w-szkolnictwie-wyzszym",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia",
-        "https://www.webankieta.pl/survey/1776951/webinarium-akcja-budowanie-potencjalu-szkolnictwa-wyzszego-w-okreslonych-krajach-niestowarzyszonych-z-programem-cbhe-capacity-building-in-higher-education-18-listopada-2026-r.html"
-      ],
-      "material_sha256": "8b03c1c6e4bbab2944c1a2f916d6407dcdad64ca5d0446cda88f16a3085127d4",
-      "fields": [
-        {
-          "label": "Gdzie?",
-          "facts": {}
-        },
-        {
-          "label": "Kiedy?",
-          "facts": {}
-        }
-      ],
-      "supporting": []
-    },
-    "limitations": [
-      "HTML-reported conditions; linked programme rules can supersede overview text.",
-      "PDF-only eligibility, funding and deadlines are not verified by this adapter.",
-      "Residence and institutional affiliation are not nationality eligibility."
-    ],
-    "application_dates": [],
-    "application_closed": false
-  },
-  {
     "id": "db8659fd5d858673dfb72571",
     "title": "Happy Birthday Erasmus+! Życzenia na 40. urodziny Erasmus+",
     "url": "https://erasmusplus.org.pl/konkursy-40-lat-erasmus#zyczenia-urodzinowe",
@@ -6234,8 +5613,8 @@
     "created_at": "2026-10-14T08:22:34.804Z",
     "updated_at": "2026-10-14T21:06:36.598Z",
     "first_seen_at": "2026-10-14T08:22:34.804Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "open",
     "classification": {
       "method": "publisher-html",
@@ -6303,6 +5682,110 @@
     "application_closed": false
   },
   {
+    "id": "dda548e3429eb264bd1fc0cd",
+    "title": "Konkurs: Nasz projekt eTwinning 2027",
+    "url": "https://www.frse.org.pl/aktualnosci/konkurs%C2%A0nasz-projekt-etwinning-2027",
+    "source": "pl-frse",
+    "source_url": "https://www.frse.org.pl/",
+    "published_at": null,
+    "summary": "FRSE; competitions. Termin zgłoszeń: 2027-01-15. Warunki udziału i szczegóły: oficjalna strona organizatora.",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-01-15",
+    "language": "pl",
+    "category": "competitions",
+    "categories": [
+      "competitions"
+    ],
+    "kind": "opportunity",
+    "host_countries": [],
+    "eligible_countries": [],
+    "publisher_country": "PL",
+    "created_at": "2026-10-10T17:35:54.352Z",
+    "updated_at": "2026-12-01T08:18:06.858Z",
+    "first_seen_at": "2026-10-10T17:35:54.352Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
+    "status": "open",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Fundacja Rozwoju Systemu Edukacji (FRSE), https://www.frse.org.pl/; official Erasmus+, European Solidarity Corps and named FRSE programmes",
+        "https://www.frse.org.pl/aktualnosci/konkurs%C2%A0nasz-projekt-etwinning-2027"
+      ]
+    },
+    "country": "PL",
+    "details": {
+      "facts": {
+        "eligibility": [
+          "Konkurs skierowany jest do nauczycieli wszystkich przedmiotów, dyrektorów, bibliotekarzy i innych pracowników pedagogicznych z przedszkoli, szkół podstawowych i szkół ponadpodstawowych uprawnionych do udziału w programie.",
+          "[...] projektów eTwinning zrealizowanych z udziałem polskich nauczycieli w roku szkolnym 2025/2026 i/lub 2026/2027.",
+          "Projekty mogą być zgłaszane w następujących kategoriach wiekowych uczniów:",
+          "projekt dla uczniów w wieku 3-6 lat",
+          "projekt dla uczniów w wieku 7-10 lat",
+          "projekt dla uczniów w wieku 11-15 lat",
+          "projekt dla uczniów w wieku 16-19 lat",
+          "[...] sztukę ( a rts) i matematykę ( m athematics), rozwijając u uczniów krytyczne myślenie, kreatywność i umiejętność rozwiązywania problemów poprzez praktyczne doświadczenia i pracę projektową.",
+          "Ambasador eTwinning – dla nauczycieli realizujących zgłaszany projekt w trakcie pełnienia funkcji ambasadora eTwinning.",
+          "Debiut – pierwszy projekt eTwinning nauczyciela i szkoły.",
+          "Nauczyciel zgłaszający projekt musi mieć przyznaną Krajową Odznakę Jakości za jego realizację.",
+          "[...] zgłoszeniowy jest aktywny tylko przez 30 minut, dlatego informacje wymagane w zgłoszeniu radzimy przygotować wcześniej w pliku tekstowym."
+        ],
+        "application": [
+          "Termin nadsyłania zgłoszeń upływa 15 stycznia 2027 r.",
+          "Projekty mogą być zgłaszane w następujących kategoriach wiekowych uczniów:",
+          "Ambasador eTwinning – dla nauczycieli realizujących zgłaszany projekt w trakcie pełnienia funkcji ambasadora eTwinning.",
+          "Nauczyciel zgłaszający projekt musi mieć przyznaną Krajową Odznakę Jakości za jego realizację.",
+          "Zgłoszenia do konkursu przyjmowane są wyłącznie w formie elektronicznej poprzez poniższy:",
+          "Formularz zgłoszeniowy",
+          "Ważne: elektroniczny formularz zgłoszeniowy jest aktywny tylko przez 30 minut, dlatego informacje wymagane w zgłoszeniu radzimy przygotować wcześniej w pliku tekstowym.",
+          "Termin nadsyłania zgłoszeń upływa w dniu 15 stycznia 2027 r. (o godz. 23:59)."
+        ],
+        "duration": [
+          "Ważne: elektroniczny formularz zgłoszeniowy jest aktywny tylko przez 30 minut, dlatego informacje wymagane w zgłoszeniu radzimy przygotować wcześniej w pliku tekstowym."
+        ]
+      },
+      "links": [
+        "https://etwinning.pl/brepo/panel_repo_files/2026/09/26/slsxob/regulamin-konkursu-nasz-projekt-etwinning.pdf",
+        "https://etwinning.pl/konkursy/odznaka-jakosci",
+        "https://forms.cloud.microsoft/e/EVvnmLEjbN"
+      ],
+      "material_sha256": "d343f1fe7edb0c489bda2cc9b50ed5fc87f701d20e8444fe658223f8561b4fb4",
+      "fields": [],
+      "supporting": [
+        {
+          "url": "https://etwinning.pl/konkursy/konkursy-polskie",
+          "facts": {
+            "eligibility": [
+              "Projekty mogą być zgłaszane do Konkursu w następujących kategoriach wiekowych uczniów:",
+              "– projekt dla uczniów w wieku 3-6 lat, – projekt dla uczniów w wieku 7-10 lat, – projekt dla uczniów w wieku 11-15 lat, – projekt dla uczniów w wieku 16-19 lat,",
+              "[...] (projekty łączące elementy programów eTwinning i Erasmus+), – dla nauczycieli realizujących zgłaszany projekt w trakcie pełnienia funkcji ambasadora eTwinning, – debiut – pierwszy projekt eTwinning nauczyciela i szkoły. – [...]"
+            ],
+            "application": [
+              "Projekty mogą być zgłaszane do Konkursu w następujących kategoriach wiekowych uczniów:",
+              "[...] programów eTwinning i Erasmus+), – dla nauczycieli realizujących zgłaszany projekt w trakcie pełnienia funkcji ambasadora eTwinning, – debiut – pierwszy projekt eTwinning nauczyciela i szkoły. – oraz dwóch kategoriach [...]"
+            ]
+          },
+          "links": [],
+          "material_sha256": "0ff318e52a4e544d6bf99c52c1f556516ec7c4795affb83c4e6f315a2d8dc9fe"
+        }
+      ]
+    },
+    "limitations": [
+      "HTML-reported conditions; linked programme rules can supersede overview text.",
+      "PDF-only eligibility, funding and deadlines are not verified by this adapter.",
+      "Residence and institutional affiliation are not nationality eligibility."
+    ],
+    "application_dates": [
+      {
+        "date": "2027-01-15",
+        "evidence": "nadsyłania zgłoszeń upływa 15 stycznia 2027"
+      }
+    ],
+    "application_closed": false
+  },
+  {
     "id": "de4ebf968e5b68f8732b6796",
     "title": "Budowanie potencjału w szkolnictwie wyższym",
     "url": "https://www.frse.org.pl/finansowanie-projektow/budowanie-potencjalu-w-szkolnictwie-wyzszym",
@@ -6325,8 +5808,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -6455,159 +5938,6 @@
     "application_closed": false
   },
   {
-    "id": "e0810ad2597591fbacef5fd1",
-    "title": "Erasmus+ Edukacja dorosłych: spotkanie informacyjne dla nowych organizacji",
-    "url": "https://www.frse.org.pl/wydarzenia-i-szkolenia/erasmus-edukacja-doroslych-spotkanie-informacyjne-dla-nowych-organizacji-li8X",
-    "source": "pl-frse",
-    "source_url": "https://www.frse.org.pl/",
-    "published_at": null,
-    "summary": "FRSE; training. Brak jednoznacznego terminu zgłoszeń. Warunki udziału i szczegóły: oficjalna strona organizatora.",
-    "tags": [],
-    "location": "Warszawa",
-    "deadline": null,
-    "language": "pl",
-    "category": "training",
-    "categories": [
-      "training"
-    ],
-    "kind": "opportunity",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "PL",
-    "created_at": "2026-11-17T13:38:39.723Z",
-    "updated_at": "2026-11-17T13:38:39.723Z",
-    "first_seen_at": "2026-11-17T13:38:39.723Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
-    "status": "unknown",
-    "classification": {
-      "method": "publisher-html",
-      "status": "classified",
-      "evidence": [
-        "Fundacja Rozwoju Systemu Edukacji (FRSE), https://www.frse.org.pl/; official Erasmus+, European Solidarity Corps and named FRSE programmes",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia/erasmus-edukacja-doroslych-spotkanie-informacyjne-dla-nowych-organizacji-li8X"
-      ]
-    },
-    "country": "PL",
-    "details": {
-      "facts": {
-        "eligibility": [
-          "[...] przekażemy osobom zakwalifikowanym do udziału w spotkaniu) Dla kogo?",
-          "W przypadku większej liczby dostępnych miejsc niż zakwalifikowanych uczestników możliwość udziału otrzymają również doświadczeni beneficjenci oraz dodatkowi przedstawiciele organizacji."
-        ],
-        "funding": [
-          "Dowiesz się o zasadach składania wniosków o dofinansowanie projektów na mniejszą skalę zarówno w Akcji 1 (Krótkoterminowe projekty mobilności), jak i w Akcji 2 (Partnerstwa na małą skalę)."
-        ],
-        "application": [
-          "W pierwszej kolejności do rejestracji zachęcamy nowe organizacje – bez doświadczenia w programie Erasmus+, sektor Edukacja dorosłych (po 1 osobie z organizacji).",
-          "Zachęcamy jednak do rejestracji wszystkie zainteresowane osoby.",
-          "Dowiesz się o zasadach składania wniosków o dofinansowanie projektów na mniejszą skalę zarówno w Akcji 1 (Krótkoterminowe projekty mobilności), jak i w Akcji 2 (Partnerstwa na małą skalę).",
-          "Zarejestruj się",
-          "Rejestracja zakończy się 18 listopada."
-        ]
-      },
-      "links": [
-        "https://spotkanieadu2026.webankieta.pl/",
-        "https://www.frse.org.pl/brepo/panel_repo_files/2026/11/04/8hbjv4/program-spotkania-adu.pdf",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia"
-      ],
-      "material_sha256": "afd4ad09ace050cbc81dc909adc8d0ee10a6cf5690b9004e31cc5553bcc77019",
-      "fields": [
-        {
-          "label": "Gdzie?",
-          "facts": {}
-        },
-        {
-          "label": "Kiedy?",
-          "facts": {}
-        }
-      ],
-      "supporting": []
-    },
-    "limitations": [
-      "HTML-reported conditions; linked programme rules can supersede overview text.",
-      "PDF-only eligibility, funding and deadlines are not verified by this adapter.",
-      "Residence and institutional affiliation are not nationality eligibility."
-    ],
-    "application_dates": [],
-    "application_closed": false
-  },
-  {
-    "id": "edb3ec8ba2a06e9f100f1428",
-    "title": "Otwarcie Erasmus+ InnHUB Rzeszów: konferencja inauguracyjna",
-    "url": "https://www.frse.org.pl/wydarzenia-i-szkolenia/otwarcie-erasmus-innhub-rzeszow-konferencja-inauguracyjna",
-    "source": "pl-frse",
-    "source_url": "https://www.frse.org.pl/",
-    "published_at": null,
-    "summary": "FRSE; training. Brak jednoznacznego terminu zgłoszeń. Warunki udziału i szczegóły: oficjalna strona organizatora.",
-    "tags": [],
-    "location": "Rzeszów",
-    "deadline": null,
-    "language": "pl",
-    "category": "training",
-    "categories": [
-      "training"
-    ],
-    "kind": "opportunity",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "PL",
-    "created_at": "2026-11-01T14:30:57.103Z",
-    "updated_at": "2026-11-01T14:30:57.103Z",
-    "first_seen_at": "2026-11-01T14:30:57.103Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
-    "status": "unknown",
-    "classification": {
-      "method": "publisher-html",
-      "status": "classified",
-      "evidence": [
-        "Fundacja Rozwoju Systemu Edukacji (FRSE), https://www.frse.org.pl/; official Erasmus+, European Solidarity Corps and named FRSE programmes",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia/otwarcie-erasmus-innhub-rzeszow-konferencja-inauguracyjna"
-      ]
-    },
-    "country": "PL",
-    "details": {
-      "facts": {
-        "eligibility": [
-          "Uczestnicy poznają również możliwości współpracy szkół w ramach programu eTwinning oraz realizacji Projektów wolontariatu w ramach Europejskiego Korpusu Solidarności.",
-          "Spotkanie skierowane jest przede wszystkim do koordynatorów programu Erasmus+ na uczelniach i wydziałach, nauczycieli akademickich oraz pracowników uczelni zainteresowanych realizacją projektów międzynarodowych, wdrażaniem nowych [...]",
-          "Uczestnicy pokrywają we własnym zakresie ewentualne koszty dojazdu i zakwaterowania."
-        ],
-        "funding": [
-          "Udział w spotkaniu jest bezpłatny.",
-          "Uczestnicy pokrywają we własnym zakresie ewentualne koszty dojazdu i zakwaterowania."
-        ],
-        "application": [
-          "Zarejestruj się"
-        ]
-      },
-      "links": [
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia",
-        "https://www.webankieta.pl/survey/1782564/otwarcie-centrum-innowacji-programu-erasmus-innhub-rzeszow-17112026-r.html"
-      ],
-      "material_sha256": "a3d41e9d735919421f34ed6eca7c1eb69f171e0ac3add1cb3d37230ecfb44c74",
-      "fields": [
-        {
-          "label": "Gdzie?",
-          "facts": {}
-        },
-        {
-          "label": "Kiedy?",
-          "facts": {}
-        }
-      ],
-      "supporting": []
-    },
-    "limitations": [
-      "HTML-reported conditions; linked programme rules can supersede overview text.",
-      "PDF-only eligibility, funding and deadlines are not verified by this adapter.",
-      "Residence and institutional affiliation are not nationality eligibility."
-    ],
-    "application_dates": [],
-    "application_closed": false
-  },
-  {
     "id": "f219bba7a0d4e4b08ec2c69d",
     "title": "Erasmus+ 2027: przewodnik po programie, informacje o naborach, kluczowe terminy",
     "url": "https://www.frse.org.pl/aktualnosci/erasmus-2027-przewodnik-po-programie-informacje-o-naborach-kluczowe-terminy",
@@ -6630,8 +5960,8 @@
     "created_at": "2026-11-18T16:43:09.254Z",
     "updated_at": "2026-11-18T16:43:09.254Z",
     "first_seen_at": "2026-11-18T16:43:09.254Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -6720,8 +6050,8 @@
     "created_at": "2026-11-27T09:49:33.781Z",
     "updated_at": "2026-11-27T09:49:33.781Z",
     "first_seen_at": "2026-11-27T09:49:33.781Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -6824,67 +6154,6 @@
     "application_closed": false
   },
   {
-    "id": "f9a0bbe66fa04e26ba120ff4",
-    "title": "Konferencja: Evidence-based approach in Erasmus+ and ESC 2026",
-    "url": "https://www.frse.org.pl/wydarzenia-i-szkolenia/konferencja-evidence-based-approach-in-erasmus-and-esc-2026",
-    "source": "pl-frse",
-    "source_url": "https://www.frse.org.pl/",
-    "published_at": null,
-    "summary": "FRSE; training. Brak jednoznacznego terminu zgłoszeń. Warunki udziału i szczegóły: oficjalna strona organizatora.",
-    "tags": [],
-    "location": "Warszawa",
-    "deadline": null,
-    "language": "pl",
-    "category": "training",
-    "categories": [
-      "training"
-    ],
-    "kind": "opportunity",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "PL",
-    "created_at": "2026-11-01T14:30:57.103Z",
-    "updated_at": "2026-11-01T14:30:57.103Z",
-    "first_seen_at": "2026-11-01T14:30:57.103Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
-    "status": "unknown",
-    "classification": {
-      "method": "publisher-html",
-      "status": "classified",
-      "evidence": [
-        "Fundacja Rozwoju Systemu Edukacji (FRSE), https://www.frse.org.pl/; official Erasmus+, European Solidarity Corps and named FRSE programmes",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia/konferencja-evidence-based-approach-in-erasmus-and-esc-2026"
-      ]
-    },
-    "country": "PL",
-    "details": {
-      "facts": {},
-      "links": [
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia"
-      ],
-      "material_sha256": "5ed138646ff1dee0f02edf4db311942271de2ee4301047bff5e584047c042a31",
-      "fields": [
-        {
-          "label": "Gdzie?",
-          "facts": {}
-        },
-        {
-          "label": "Kiedy?",
-          "facts": {}
-        }
-      ],
-      "supporting": []
-    },
-    "limitations": [
-      "HTML-reported conditions; linked programme rules can supersede overview text.",
-      "PDF-only eligibility, funding and deadlines are not verified by this adapter.",
-      "Residence and institutional affiliation are not nationality eligibility."
-    ],
-    "application_dates": [],
-    "application_closed": false
-  },
-  {
     "id": "fa587787d8a9e41d21e15c00",
     "title": "Webinaria eTwinning",
     "url": "https://www.frse.org.pl/wydarzenia-i-szkolenia/webinaria-etwinning",
@@ -6907,8 +6176,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-10-14T21:06:36.598Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -6993,8 +6262,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-10-14T21:06:36.598Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -7060,8 +6329,8 @@
     "created_at": "2026-10-14T08:22:34.804Z",
     "updated_at": "2026-10-14T21:06:36.598Z",
     "first_seen_at": "2026-10-14T08:22:34.804Z",
-    "last_seen_at": "2026-11-30T20:31:42.151Z",
-    "last_checked_at": "2026-11-30T21:03:17.308Z",
+    "last_seen_at": "2026-12-01T08:18:06.858Z",
+    "last_checked_at": "2026-12-01T08:46:35.257Z",
     "status": "open",
     "classification": {
       "method": "publisher-html",
