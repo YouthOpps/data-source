@@ -10,10 +10,10 @@
   "publisher_type": "company",
   "attribution": "Volkswagen AG — original factual summaries and direct official individual opportunity links.",
   "status": "success",
-  "last_attempt_at": "2026-12-01T15:58:32.053Z",
-  "last_success_at": "2026-12-01T15:58:32.053Z",
-  "last_checked_at": "2026-12-01T16:43:30.283Z",
-  "record_count": 135,
-  "message": "Validated refresh retains 135 Volkswagen AG individual opportunities",
+  "last_attempt_at": "2026-12-02T21:29:20.608Z",
+  "last_success_at": "2026-12-02T21:29:20.608Z",
+  "last_checked_at": "2026-12-02T22:10:12.734Z",
+  "record_count": 134,
+  "message": "Validated refresh retains 134 Volkswagen AG individual opportunities",
   "error": null
 }
