@@ -7,11 +7,11 @@
   "publisher_country": "DK",
   "publisher_type": "government",
   "status": "success",
-  "last_attempt_at": "2026-11-30T12:27:26.527Z",
-  "last_success_at": "2026-11-30T12:27:26.527Z",
-  "last_checked_at": "2026-11-30T12:34:02.810Z",
-  "record_count": 30,
-  "message": "Validated refresh retains 30 validated Fulbright Denmark funding and educational programmes",
+  "last_attempt_at": "2026-12-02T09:23:46.903Z",
+  "last_success_at": "2026-12-02T09:23:46.903Z",
+  "last_checked_at": "2026-12-02T09:30:21.479Z",
+  "record_count": 27,
+  "message": "Validated refresh retains 27 validated Fulbright Denmark funding and educational programmes",
   "error": null,
   "attribution": "Fulbright Denmark — Danish-American Fulbright Commission"
 }
