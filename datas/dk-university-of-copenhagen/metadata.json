@@ -7,11 +7,11 @@
   "publisher_country": "DK",
   "publisher_type": "university",
   "status": "success",
-  "last_attempt_at": "2026-11-30T19:42:19.802Z",
-  "last_success_at": "2026-11-30T19:42:19.802Z",
-  "last_checked_at": "2026-11-30T19:42:19.802Z",
-  "record_count": 23,
-  "message": "Validated refresh retains 23 records",
+  "last_attempt_at": "2026-12-02T03:30:03.269Z",
+  "last_success_at": "2026-12-02T03:30:03.269Z",
+  "last_checked_at": "2026-12-02T03:30:03.269Z",
+  "record_count": 21,
+  "message": "Validated refresh retains 21 records",
   "error": null,
   "attribution": "University of Copenhagen"
 }
