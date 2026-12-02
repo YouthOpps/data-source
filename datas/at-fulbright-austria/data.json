@@ -24,8 +24,8 @@
     "created_at": "2026-10-09T09:13:27.104Z",
     "updated_at": "2026-10-14T03:46:14.318Z",
     "first_seen_at": "2026-10-09T09:13:27.104Z",
-    "last_seen_at": "2026-11-30T21:31:20.027Z",
-    "last_checked_at": "2026-11-30T21:45:58.888Z",
+    "last_seen_at": "2026-12-02T05:55:17.009Z",
+    "last_checked_at": "2026-12-02T06:09:39.889Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -61,8 +61,8 @@
     "created_at": "2026-10-09T09:13:27.104Z",
     "updated_at": "2026-10-14T03:46:14.318Z",
     "first_seen_at": "2026-10-09T09:13:27.104Z",
-    "last_seen_at": "2026-11-30T21:31:20.027Z",
-    "last_checked_at": "2026-11-30T21:45:58.888Z",
+    "last_seen_at": "2026-12-02T05:55:17.009Z",
+    "last_checked_at": "2026-12-02T06:09:39.889Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -100,8 +100,8 @@
     "created_at": "2026-10-09T09:13:27.104Z",
     "updated_at": "2026-11-17T16:05:26.986Z",
     "first_seen_at": "2026-10-09T09:13:27.104Z",
-    "last_seen_at": "2026-11-30T21:31:20.027Z",
-    "last_checked_at": "2026-11-30T21:45:58.888Z",
+    "last_seen_at": "2026-12-02T05:55:17.009Z",
+    "last_checked_at": "2026-12-02T06:09:39.889Z",
     "status": "open",
     "classification": {
       "method": "publisher-html",
@@ -137,8 +137,8 @@
     "created_at": "2026-10-09T09:13:27.104Z",
     "updated_at": "2026-11-17T16:05:26.986Z",
     "first_seen_at": "2026-10-09T09:13:27.104Z",
-    "last_seen_at": "2026-11-30T21:31:20.027Z",
-    "last_checked_at": "2026-11-30T21:45:58.888Z",
+    "last_seen_at": "2026-12-02T05:55:17.009Z",
+    "last_checked_at": "2026-12-02T06:09:39.889Z",
     "status": "open",
     "classification": {
       "method": "publisher-html",
@@ -174,11 +174,11 @@
     ],
     "publisher_country": "AT",
     "created_at": "2026-10-09T09:13:27.104Z",
-    "updated_at": "2026-11-17T16:05:26.986Z",
+    "updated_at": "2026-12-02T05:55:17.009Z",
     "first_seen_at": "2026-10-09T09:13:27.104Z",
-    "last_seen_at": "2026-11-30T21:31:20.027Z",
-    "last_checked_at": "2026-11-30T21:45:58.888Z",
-    "status": "open",
+    "last_seen_at": "2026-12-02T05:55:17.009Z",
+    "last_checked_at": "2026-12-02T06:09:39.889Z",
+    "status": "expired",
     "classification": {
       "method": "publisher-html",
       "status": "classified",
@@ -213,11 +213,11 @@
     ],
     "publisher_country": "AT",
     "created_at": "2026-10-09T09:13:27.104Z",
-    "updated_at": "2026-11-17T16:05:26.986Z",
+    "updated_at": "2026-12-02T05:55:17.009Z",
     "first_seen_at": "2026-10-09T09:13:27.104Z",
-    "last_seen_at": "2026-11-30T21:31:20.027Z",
-    "last_checked_at": "2026-11-30T21:45:58.888Z",
-    "status": "open",
+    "last_seen_at": "2026-12-02T05:55:17.009Z",
+    "last_checked_at": "2026-12-02T06:09:39.889Z",
+    "status": "expired",
     "classification": {
       "method": "publisher-html",
       "status": "classified",
@@ -252,8 +252,8 @@
     "created_at": "2026-10-09T09:13:27.104Z",
     "updated_at": "2026-10-14T03:46:14.318Z",
     "first_seen_at": "2026-10-09T09:13:27.104Z",
-    "last_seen_at": "2026-11-30T21:31:20.027Z",
-    "last_checked_at": "2026-11-30T21:45:58.888Z",
+    "last_seen_at": "2026-12-02T05:55:17.009Z",
+    "last_checked_at": "2026-12-02T06:09:39.889Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -291,8 +291,8 @@
     "created_at": "2026-10-09T09:13:27.104Z",
     "updated_at": "2026-10-14T03:46:14.318Z",
     "first_seen_at": "2026-10-09T09:13:27.104Z",
-    "last_seen_at": "2026-11-30T21:31:20.027Z",
-    "last_checked_at": "2026-11-30T21:45:58.888Z",
+    "last_seen_at": "2026-12-02T05:55:17.009Z",
+    "last_checked_at": "2026-12-02T06:09:39.889Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -328,8 +328,8 @@
     "created_at": "2026-10-09T09:13:27.104Z",
     "updated_at": "2026-11-17T16:05:26.986Z",
     "first_seen_at": "2026-10-09T09:13:27.104Z",
-    "last_seen_at": "2026-11-30T21:31:20.027Z",
-    "last_checked_at": "2026-11-30T21:45:58.888Z",
+    "last_seen_at": "2026-12-02T05:55:17.009Z",
+    "last_checked_at": "2026-12-02T06:09:39.889Z",
     "status": "open",
     "classification": {
       "method": "publisher-html",
@@ -367,8 +367,8 @@
     "created_at": "2026-10-09T09:13:27.104Z",
     "updated_at": "2026-10-14T03:46:14.318Z",
     "first_seen_at": "2026-10-09T09:13:27.104Z",
-    "last_seen_at": "2026-11-30T21:31:20.027Z",
-    "last_checked_at": "2026-11-30T21:45:58.888Z",
+    "last_seen_at": "2026-12-02T05:55:17.009Z",
+    "last_checked_at": "2026-12-02T06:09:39.889Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -404,8 +404,8 @@
     "created_at": "2026-10-09T09:13:27.104Z",
     "updated_at": "2026-10-14T03:46:14.318Z",
     "first_seen_at": "2026-10-09T09:13:27.104Z",
-    "last_seen_at": "2026-11-30T21:31:20.027Z",
-    "last_checked_at": "2026-11-30T21:45:58.888Z",
+    "last_seen_at": "2026-12-02T05:55:17.009Z",
+    "last_checked_at": "2026-12-02T06:09:39.889Z",
     "status": "open",
     "classification": {
       "method": "publisher-html",
@@ -441,52 +441,17 @@
     ],
     "publisher_country": "AT",
     "created_at": "2026-10-09T09:13:27.104Z",
-    "updated_at": "2026-11-17T16:05:26.986Z",
+    "updated_at": "2026-12-02T05:55:17.009Z",
     "first_seen_at": "2026-10-09T09:13:27.104Z",
-    "last_seen_at": "2026-11-30T21:31:20.027Z",
-    "last_checked_at": "2026-11-30T21:45:58.888Z",
-    "status": "open",
+    "last_seen_at": "2026-12-02T05:55:17.009Z",
+    "last_checked_at": "2026-12-02T06:09:39.889Z",
+    "status": "expired",
     "classification": {
       "method": "publisher-html",
       "status": "classified",
       "evidence": [
         "Fulbright Austria — Austrian-American Educational Commission",
         "https://www.fulbright.at/programs/in-the-usa/scholars/grant-details/fulbright-visiting-professor-at-the-university-of-minnesota-social-sciences-humanities-or-fine-arts"
-      ]
-    }
-  },
-  {
-    "id": "ecc02125b1bce2f789d06410",
-    "title": "Fulbright Schuman Program for EU citizens",
-    "url": "https://www.fulbright.at/programs/in-the-usa/scholars/grant-details/fulbright-schuman-program",
-    "source": "at-fulbright-austria",
-    "source_url": "https://www.fulbright.at/programs/in-austria/students/full-time-study-research-grants",
-    "published_at": null,
-    "summary": "Application period: 15 September–1 December 2026 (12:00 CET).",
-    "tags": [],
-    "location": null,
-    "deadline": "2026-12-01T11:00:00Z",
-    "language": "en",
-    "category": "scholarships",
-    "categories": [
-      "scholarships"
-    ],
-    "kind": "opportunity",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "AT",
-    "created_at": "2026-10-09T09:13:27.104Z",
-    "updated_at": "2026-10-14T03:46:14.318Z",
-    "first_seen_at": "2026-10-09T09:13:27.104Z",
-    "last_seen_at": "2026-11-30T21:31:20.027Z",
-    "last_checked_at": "2026-11-30T21:45:58.888Z",
-    "status": "open",
-    "classification": {
-      "method": "publisher-html",
-      "status": "classified",
-      "evidence": [
-        "Fulbright Austria — Austrian-American Educational Commission",
-        "https://www.fulbright.at/programs/in-the-usa/scholars/grant-details/fulbright-schuman-program"
       ]
     }
   }
