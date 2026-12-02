@@ -7,11 +7,11 @@
   "publisher_country": "AT",
   "publisher_type": "public-institution",
   "status": "success",
-  "last_attempt_at": "2026-12-01T08:46:45.521Z",
-  "last_success_at": "2026-12-01T08:46:45.521Z",
-  "last_checked_at": "2026-12-01T08:46:45.521Z",
-  "record_count": 1,
-  "message": "Validated refresh retains 1 records",
+  "last_attempt_at": "2026-12-02T15:22:10.175Z",
+  "last_success_at": "2026-12-02T15:22:10.175Z",
+  "last_checked_at": "2026-12-02T15:22:10.175Z",
+  "record_count": 0,
+  "message": "Validated refresh retains 0 records",
   "error": null,
   "attribution": "© OeAD"
 }
