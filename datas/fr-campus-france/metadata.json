@@ -8,11 +8,11 @@
   "publisher_country": "FR",
   "publisher_type": "public-institution",
   "status": "success",
-  "last_attempt_at": "2026-12-01T04:57:45.805Z",
-  "last_success_at": "2026-12-01T04:57:45.805Z",
-  "last_checked_at": "2026-12-01T05:00:34.735Z",
-  "record_count": 378,
-  "message": "Validated refresh retains 378 CampusBourses financial-support programme records",
+  "last_attempt_at": "2026-12-03T08:17:22.404Z",
+  "last_success_at": "2026-12-03T08:17:22.404Z",
+  "last_checked_at": "2026-12-03T08:20:09.993Z",
+  "record_count": 379,
+  "message": "Validated refresh retains 379 CampusBourses financial-support programme records",
   "error": null,
   "attribution": "Source: CampusBourses / Campus France"
 }
