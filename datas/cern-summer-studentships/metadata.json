@@ -7,12 +7,12 @@
   "publisher_type": "organization",
   "publisher_country": "CH",
   "attribution": "CERN Careers",
-  "status": "fail",
+  "status": "success",
   "record_count": 2,
-  "last_attempt_at": "2026-12-03T10:37:42.100Z",
-  "last_success_at": "2026-12-02T06:11:11.016Z",
-  "last_checked_at": "2026-12-02T06:11:11.016Z",
-  "message": "Collection failed. The last successful dataset is retained.",
-  "failure_stage": "collection",
-  "error": "Source could not produce a validated programme announcement"
+  "last_attempt_at": "2026-12-03T19:58:55.740Z",
+  "last_success_at": "2026-12-03T20:02:09.330Z",
+  "last_checked_at": "2026-12-03T20:02:09.330Z",
+  "message": "Collected and checked the official CERN summer studentship calls",
+  "failure_stage": null,
+  "error": null
 }
