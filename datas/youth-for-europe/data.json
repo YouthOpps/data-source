@@ -25,8 +25,8 @@
     "created_at": "2026-11-17T23:40:29.555Z",
     "updated_at": "2026-11-17T23:40:29.555Z",
     "first_seen_at": "2026-11-17T23:40:29.555Z",
-    "last_seen_at": "2026-12-03T05:36:38.115Z",
-    "last_checked_at": "2026-12-03T05:36:38.115Z",
+    "last_seen_at": "2026-12-03T18:53:48.756Z",
+    "last_checked_at": "2026-12-03T18:53:48.756Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-native-listing-type",
@@ -92,8 +92,8 @@
     "created_at": "2026-10-14T20:54:48.167Z",
     "updated_at": "2026-11-24T16:21:14.087Z",
     "first_seen_at": "2026-10-14T20:54:48.167Z",
-    "last_seen_at": "2026-12-03T05:36:38.115Z",
-    "last_checked_at": "2026-12-03T05:36:38.115Z",
+    "last_seen_at": "2026-12-03T18:53:48.756Z",
+    "last_checked_at": "2026-12-03T18:53:48.756Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-native-listing-type",
@@ -103,43 +103,6 @@
         "Publisher detail: https://youthforeurope.eu/project/indonesia-volunteering-teaching-english-and-culture-exchange/",
         "Application Closing Date (day/month/year): 17/12/2026",
         "Volunteer Profile explicitly requires EU Citizen (EU-27)"
-      ]
-    }
-  },
-  {
-    "id": "youth-for-europe-97980",
-    "title": "Remote Unpaid Internship / Traineeship Journalist and Content Creator",
-    "url": "https://youthforeurope.eu/project/remote-unpaid-internship-traineeship-journalist-and-content-creator/",
-    "source": "youth-for-europe",
-    "source_url": "https://youthforeurope.eu/explore/?type=general&sort=latest",
-    "published_at": "2026-09-02T17:35:28+00:00",
-    "summary": "",
-    "attribution": "Youth for Europe / Associazione Joint",
-    "tags": [],
-    "location": "Manchester, Greater Manchester, England, United Kingdom",
-    "deadline": "2026-12-02",
-    "language": "en",
-    "category": "internships",
-    "categories": [
-      "internships"
-    ],
-    "kind": "opportunity",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": null,
-    "created_at": "2026-10-14T20:54:48.167Z",
-    "updated_at": "2026-10-14T20:54:48.167Z",
-    "first_seen_at": "2026-10-14T20:54:48.167Z",
-    "last_seen_at": "2026-12-03T05:36:38.115Z",
-    "last_checked_at": "2026-12-03T05:36:38.115Z",
-    "status": "unknown",
-    "classification": {
-      "method": "publisher-native-listing-type",
-      "status": "classified",
-      "evidence": [
-        "Native listing type: stage",
-        "Publisher detail: https://youthforeurope.eu/project/remote-unpaid-internship-traineeship-journalist-and-content-creator/",
-        "Application Closing Date (day/month/year): 02/12/2026"
       ]
     }
   },
@@ -169,8 +132,8 @@
     "created_at": "2026-11-25T16:00:35.264Z",
     "updated_at": "2026-11-25T16:00:35.264Z",
     "first_seen_at": "2026-11-25T16:00:35.264Z",
-    "last_seen_at": "2026-12-03T05:36:38.115Z",
-    "last_checked_at": "2026-12-03T05:36:38.115Z",
+    "last_seen_at": "2026-12-03T18:53:48.756Z",
+    "last_checked_at": "2026-12-03T18:53:48.756Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-native-listing-type",
@@ -208,8 +171,8 @@
     "created_at": "2026-11-25T16:00:35.264Z",
     "updated_at": "2026-11-25T16:00:35.264Z",
     "first_seen_at": "2026-11-25T16:00:35.264Z",
-    "last_seen_at": "2026-12-03T05:36:38.115Z",
-    "last_checked_at": "2026-12-03T05:36:38.115Z",
+    "last_seen_at": "2026-12-03T18:53:48.756Z",
+    "last_checked_at": "2026-12-03T18:53:48.756Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-native-listing-type",
