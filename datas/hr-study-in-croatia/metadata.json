@@ -8,12 +8,11 @@
   "publisher_country": "HR",
   "publisher_type": "national-education-agency",
   "attribution": "Study in Croatia https://www.studyincroatia.hr/; Agency for Mobility and EU Programmes and the named programme administrators",
-  "status": "fail",
-  "last_attempt_at": "2026-12-03T18:29:20.531Z",
-  "last_success_at": "2026-12-02T14:08:40.862Z",
-  "last_checked_at": "2026-12-02T14:15:49.080Z",
+  "status": "success",
+  "last_attempt_at": "2026-12-03T20:08:16.845Z",
+  "last_success_at": "2026-12-03T20:08:16.845Z",
+  "last_checked_at": "2026-12-03T20:15:31.354Z",
   "record_count": 9,
-  "message": "Collection failed; last-good data preserved",
-  "error": "Unreviewed news article: /news/study-in-croatia-initiative-holds-its-first-national-meeting/",
-  "failure_stage": "parse"
+  "message": "Validated refresh retains 9 reviewed Study in Croatia opportunities",
+  "error": null
 }
