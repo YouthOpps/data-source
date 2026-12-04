@@ -7,11 +7,11 @@
   "publisher_country": "DE",
   "publisher_type": "youth-information-service",
   "status": "success",
-  "last_attempt_at": "2026-12-03T20:04:05.696Z",
-  "last_success_at": "2026-12-03T20:04:05.696Z",
-  "last_checked_at": "2026-12-03T20:04:05.696Z",
-  "record_count": 467,
-  "message": "Validated refresh retains 467 records",
+  "last_attempt_at": "2026-12-04T22:07:32.563Z",
+  "last_success_at": "2026-12-04T22:07:32.563Z",
+  "last_checked_at": "2026-12-04T22:07:32.563Z",
+  "record_count": 465,
+  "message": "Validated refresh retains 465 records",
   "error": null,
   "attribution": "rausvonzuhaus.de / Eurodesk Deutschland (IJAB)"
 }
