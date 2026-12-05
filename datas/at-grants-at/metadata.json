@@ -8,11 +8,11 @@
   "publisher_country": "AT",
   "publisher_type": "public-institution",
   "status": "success",
-  "last_attempt_at": "2026-12-04T02:05:41.413Z",
-  "last_success_at": "2026-12-04T02:05:41.413Z",
-  "last_checked_at": "2026-12-04T02:13:16.950Z",
-  "record_count": 1127,
-  "message": "Validated refresh retains 1127 validated grants.at funding programme records",
+  "last_attempt_at": "2026-12-05T09:15:53.469Z",
+  "last_success_at": "2026-12-05T09:15:53.469Z",
+  "last_checked_at": "2026-12-05T09:23:26.836Z",
+  "record_count": 1134,
+  "message": "Validated refresh retains 1134 validated grants.at funding programme records",
   "error": null,
   "attribution": "Source: grants.at / OeAD (© OeAD)"
 }
