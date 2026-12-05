@@ -1,0 +1,15 @@
+{
+  "source": "cisco",
+  "display_name": "Cisco US early-career vacancies",
+  "source_url": "https://careers.cisco.com/global/en/sitemap_index.xml",
+  "website_url": "https://careers.cisco.com/global/en/entry-level-careers",
+  "publisher_country": "US",
+  "attribution": "Cisco official early-career job listings",
+  "status": "success",
+  "last_attempt_at": "2026-12-05T22:11:07.723Z",
+  "last_success_at": "2026-12-05T22:11:07.723Z",
+  "last_checked_at": "2026-12-05T22:11:07.723Z",
+  "record_count": 2,
+  "message": "Validated complete US early-career inventory retains 2 vacancies",
+  "error": null
+}
