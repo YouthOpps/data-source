@@ -7,12 +7,12 @@
   "publisher_country": null,
   "publisher_type": "aggregator",
   "status": "success",
-  "last_attempt_at": "2026-12-04T06:22:12.445Z",
-  "last_success_at": "2026-12-04T06:22:12.445Z",
-  "last_checked_at": "2026-12-04T06:22:12.445Z",
-  "record_count": 4,
+  "last_attempt_at": "2026-12-05T14:42:31.705Z",
+  "last_success_at": "2026-12-05T14:42:31.705Z",
+  "last_checked_at": "2026-12-05T14:42:31.705Z",
+  "record_count": 3,
   "inventory_scope": "complete-publisher-browse-opportunities",
-  "message": "Validated refresh retains 4 records",
+  "message": "Validated refresh retains 3 records",
   "error": null,
   "attribution": "Youth for Europe / Associazione Joint"
 }
