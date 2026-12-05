@@ -1,0 +1,15 @@
+{
+  "source": "general-motors",
+  "display_name": "General Motors US early-career vacancies",
+  "source_url": "https://search-careers.gm.com/en/early-careers/",
+  "website_url": "https://search-careers.gm.com/en/early-careers/",
+  "publisher_country": "US",
+  "attribution": "General Motors official featured early-career vacancies",
+  "status": "success",
+  "last_attempt_at": "2026-12-05T23:30:53.468Z",
+  "last_success_at": "2026-12-05T23:30:53.468Z",
+  "last_checked_at": "2026-12-05T23:30:53.468Z",
+  "record_count": 2,
+  "message": "Validated complete US early-career inventory retains 2 vacancies",
+  "error": null
+}
