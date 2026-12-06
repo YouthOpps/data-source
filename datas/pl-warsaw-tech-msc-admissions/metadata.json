@@ -7,12 +7,12 @@
   "publisher_country": "PL",
   "publisher_type": "university",
   "attribution": "Warsaw University of Technology International Students Office",
-  "status": "success",
-  "last_attempt_at": "2026-12-05T02:04:06.571491Z",
+  "status": "fail",
+  "last_attempt_at": "2026-12-06T01:13:33.085509Z",
   "last_success_at": "2026-12-05T02:04:06.571491Z",
   "last_checked_at": "2026-12-05T02:06:03.730664Z",
   "record_count": 1,
-  "message": "Collected and validated 1 current Warsaw Tech intake records",
-  "failure_stage": null,
-  "error": null
+  "message": "Collection failed; retained the last successful dataset",
+  "failure_stage": "collection",
+  "error": "The source could not produce a validated current intake"
 }
