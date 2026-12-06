@@ -1,0 +1,15 @@
+{
+  "source": "abb",
+  "display_name": "ABB US Discovery",
+  "source_url": "https://careers.abb/us/en/sitemap_index.xml",
+  "website_url": "https://careers.abb/us/en/abb-discovery",
+  "publisher_country": "US",
+  "attribution": "ABB official early-career listings",
+  "status": "success",
+  "last_attempt_at": "2026-12-06T00:44:36.875Z",
+  "last_success_at": "2026-12-06T00:44:36.875Z",
+  "last_checked_at": "2026-12-06T00:44:36.875Z",
+  "record_count": 1,
+  "message": "Validated complete ABB US Discovery inventory retains 1 opportunities",
+  "error": null
+}
