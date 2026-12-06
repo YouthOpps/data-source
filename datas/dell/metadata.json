@@ -1,0 +1,15 @@
+{
+  "source": "dell",
+  "display_name": "Dell US early-career vacancies",
+  "source_url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers",
+  "website_url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers",
+  "publisher_country": "US",
+  "attribution": "Dell Technologies official early-career job listings",
+  "status": "success",
+  "last_attempt_at": "2026-12-06T01:28:40.907Z",
+  "last_success_at": "2026-12-06T01:28:40.907Z",
+  "last_checked_at": "2026-12-06T01:28:40.907Z",
+  "record_count": 1,
+  "message": "Validated complete US early-career inventory retains 1 vacancies",
+  "error": null
+}
