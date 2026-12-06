@@ -1,0 +1,15 @@
+{
+  "source": "cloudflare",
+  "display_name": "Cloudflare US early-career vacancies",
+  "source_url": "https://www.cloudflare.com/careers/jobs/",
+  "website_url": "https://www.cloudflare.com/careers/jobs/",
+  "publisher_country": "US",
+  "attribution": "Cloudflare official early-career job listings",
+  "status": "success",
+  "last_attempt_at": "2026-12-06T00:34:50.379Z",
+  "last_success_at": "2026-12-06T00:34:50.379Z",
+  "last_checked_at": "2026-12-06T00:34:50.379Z",
+  "record_count": 2,
+  "message": "Validated complete US early-career inventory retains 2 vacancies",
+  "error": null
+}
