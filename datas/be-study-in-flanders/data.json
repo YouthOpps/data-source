@@ -24,8 +24,8 @@
     "created_at": "2026-10-10T07:00:04.383Z",
     "updated_at": "2026-10-10T07:00:04.383Z",
     "first_seen_at": "2026-10-10T07:00:04.383Z",
-    "last_seen_at": "2026-12-06T18:46:27.174Z",
-    "last_checked_at": "2026-12-06T18:50:18.963Z",
+    "last_seen_at": "2026-12-07T23:52:43.724Z",
+    "last_checked_at": "2026-12-07T23:57:01.009Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-evidence",
@@ -63,8 +63,8 @@
     "created_at": "2026-10-10T07:00:04.383Z",
     "updated_at": "2026-10-10T07:00:04.383Z",
     "first_seen_at": "2026-10-10T07:00:04.383Z",
-    "last_seen_at": "2026-12-06T18:46:27.174Z",
-    "last_checked_at": "2026-12-06T18:50:18.963Z",
+    "last_seen_at": "2026-12-07T23:52:43.724Z",
+    "last_checked_at": "2026-12-07T23:57:01.009Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-evidence",
@@ -102,8 +102,8 @@
     "created_at": "2026-10-10T07:00:04.383Z",
     "updated_at": "2026-10-10T07:00:04.383Z",
     "first_seen_at": "2026-10-10T07:00:04.383Z",
-    "last_seen_at": "2026-12-06T18:46:27.174Z",
-    "last_checked_at": "2026-12-06T18:50:18.963Z",
+    "last_seen_at": "2026-12-07T23:52:43.724Z",
+    "last_checked_at": "2026-12-07T23:57:01.009Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-evidence",
@@ -139,8 +139,8 @@
     "created_at": "2026-10-10T07:00:04.383Z",
     "updated_at": "2026-10-10T07:00:04.383Z",
     "first_seen_at": "2026-10-10T07:00:04.383Z",
-    "last_seen_at": "2026-12-06T18:46:27.174Z",
-    "last_checked_at": "2026-12-06T18:50:18.963Z",
+    "last_seen_at": "2026-12-07T23:52:43.724Z",
+    "last_checked_at": "2026-12-07T23:57:01.009Z",
     "status": "expired",
     "classification": {
       "method": "publisher-evidence",
