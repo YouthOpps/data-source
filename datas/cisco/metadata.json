@@ -5,12 +5,11 @@
   "website_url": "https://careers.cisco.com/global/en/entry-level-careers",
   "publisher_country": "US",
   "attribution": "Cisco official early-career job listings",
-  "status": "fail",
-  "last_attempt_at": "2026-12-06T22:05:57.028Z",
-  "last_success_at": "2026-12-06T01:26:28.350Z",
-  "last_checked_at": "2026-12-06T01:26:28.350Z",
-  "record_count": 2,
-  "message": "Collection failed; last-good data preserved",
-  "error": "Duplicate Cisco sitemap entry across partitions",
-  "failure_stage": "parse"
+  "status": "success",
+  "last_attempt_at": "2026-12-08T03:50:32.705Z",
+  "last_success_at": "2026-12-08T03:50:32.705Z",
+  "last_checked_at": "2026-12-08T03:50:32.705Z",
+  "record_count": 1,
+  "message": "Validated complete US early-career inventory retains 1 vacancies",
+  "error": null
 }
