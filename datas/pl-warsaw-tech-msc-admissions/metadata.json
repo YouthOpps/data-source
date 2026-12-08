@@ -8,11 +8,11 @@
   "publisher_type": "university",
   "attribution": "Warsaw University of Technology International Students Office",
   "status": "success",
-  "last_attempt_at": "2026-12-07T01:29:08.664874Z",
-  "last_success_at": "2026-12-07T01:29:08.664874Z",
-  "last_checked_at": "2026-12-07T01:30:56.416783Z",
-  "record_count": 1,
-  "message": "Collected and validated 1 current Warsaw Tech intake records",
+  "last_attempt_at": "2026-12-08T06:33:02.982661Z",
+  "last_success_at": "2026-12-08T06:33:02.982661Z",
+  "last_checked_at": "2026-12-08T06:34:59.230660Z",
+  "record_count": 0,
+  "message": "Collected and validated 0 current Warsaw Tech intake records",
   "failure_stage": null,
   "error": null
 }
