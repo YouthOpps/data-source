@@ -1,5 +1,63 @@
 [
   {
+    "id": "general-motors-jr-202618529",
+    "source": "general-motors",
+    "source_url": "https://search-careers.gm.com/en/early-careers/",
+    "title": "Software Engineer, AV Data Collection - Early Career",
+    "url": "https://search-careers.gm.com/en/jobs/jr-202618529/software-engineer-av-data-collection-early-career/",
+    "category": "other",
+    "summary": "A US opportunity featured by General Motors for students and recent graduates. Review the official vacancy for enrollment, work authorization and application requirements.",
+    "status": "open",
+    "deadline": null,
+    "published_at": "2026-12-07T08:00:00Z",
+    "host_countries": [
+      "US"
+    ],
+    "eligible_countries": [],
+    "location": "Sunnyvale, California",
+    "employer": "General Motors",
+    "publisher_country": "US",
+    "attribution": "General Motors official featured early-career vacancies",
+    "source_documents": [
+      "https://search-careers.gm.com/en/early-careers/",
+      "https://search-careers.gm.com/en/jobs/jr-202618529/software-engineer-av-data-collection-early-career/"
+    ],
+    "created_at": "2026-12-08T06:36:22.902000Z",
+    "updated_at": "2026-12-08T06:36:22.902000Z",
+    "first_seen_at": "2026-12-08T06:36:22.902000Z",
+    "last_seen_at": "2026-12-08T06:36:22.902000Z",
+    "last_checked_at": "2026-12-08T06:36:22.902000Z"
+  },
+  {
+    "id": "general-motors-jr-202619939",
+    "source": "general-motors",
+    "source_url": "https://search-careers.gm.com/en/early-careers/",
+    "title": "Software Systems Engineer, Data Labeling Engineering - Early Career",
+    "url": "https://search-careers.gm.com/en/jobs/jr-202619939/software-systems-engineer-data-labeling-engineering-early-career/",
+    "category": "other",
+    "summary": "A US opportunity featured by General Motors for students and recent graduates. Review the official vacancy for enrollment, work authorization and application requirements.",
+    "status": "open",
+    "deadline": null,
+    "published_at": "2026-12-07T08:00:00Z",
+    "host_countries": [
+      "US"
+    ],
+    "eligible_countries": [],
+    "location": "Seattle, Washington; Sunnyvale, California",
+    "employer": "General Motors",
+    "publisher_country": "US",
+    "attribution": "General Motors official featured early-career vacancies",
+    "source_documents": [
+      "https://search-careers.gm.com/en/early-careers/",
+      "https://search-careers.gm.com/en/jobs/jr-202619939/software-systems-engineer-data-labeling-engineering-early-career/"
+    ],
+    "created_at": "2026-12-08T06:36:35.217000Z",
+    "updated_at": "2026-12-08T06:36:35.217000Z",
+    "first_seen_at": "2026-12-08T06:36:35.217000Z",
+    "last_seen_at": "2026-12-08T06:36:35.217000Z",
+    "last_checked_at": "2026-12-08T06:36:35.217000Z"
+  },
+  {
     "id": "general-motors-jr-202625048",
     "source": "general-motors",
     "source_url": "https://search-careers.gm.com/en/early-careers/",
@@ -25,36 +83,7 @@
     "created_at": "2026-12-05T23:32:31.343000Z",
     "updated_at": "2026-12-05T23:32:31.343000Z",
     "first_seen_at": "2026-12-05T23:32:31.343000Z",
-    "last_seen_at": "2026-12-07T01:31:59.784000Z",
-    "last_checked_at": "2026-12-07T01:31:59.784000Z"
-  },
-  {
-    "id": "general-motors-jr-202625139",
-    "source": "general-motors",
-    "source_url": "https://search-careers.gm.com/en/early-careers/",
-    "title": "Software Engineer AV HIL Platform and Services (Early Career)",
-    "url": "https://search-careers.gm.com/en/jobs/jr-202625139/software-engineer-av-hil-platform-and-services-early-career/",
-    "category": "other",
-    "summary": "A US opportunity featured by General Motors for students and recent graduates. Review the official vacancy for enrollment, work authorization and application requirements.",
-    "status": "open",
-    "deadline": null,
-    "published_at": "2026-12-04T08:00:00Z",
-    "host_countries": [
-      "US"
-    ],
-    "eligible_countries": [],
-    "location": "Sunnyvale, California",
-    "employer": "General Motors",
-    "publisher_country": "US",
-    "attribution": "General Motors official featured early-career vacancies",
-    "source_documents": [
-      "https://search-careers.gm.com/en/early-careers/",
-      "https://search-careers.gm.com/en/jobs/jr-202625139/software-engineer-av-hil-platform-and-services-early-career/"
-    ],
-    "created_at": "2026-12-05T23:32:43.672000Z",
-    "updated_at": "2026-12-05T23:32:43.672000Z",
-    "first_seen_at": "2026-12-05T23:32:43.672000Z",
-    "last_seen_at": "2026-12-07T01:32:12.075000Z",
-    "last_checked_at": "2026-12-07T01:32:12.075000Z"
+    "last_seen_at": "2026-12-08T06:36:59.836000Z",
+    "last_checked_at": "2026-12-08T06:36:59.836000Z"
   }
 ]
