@@ -21,11 +21,69 @@
     "created_at": "2026-12-06T01:35:01.013Z",
     "updated_at": "2026-12-06T01:35:01.013Z",
     "first_seen_at": "2026-12-06T01:35:01.013Z",
-    "last_seen_at": "2026-12-06T01:35:01.013Z",
-    "last_checked_at": "2026-12-06T01:35:01.013Z",
+    "last_seen_at": "2026-12-08T19:55:48.968Z",
+    "last_checked_at": "2026-12-08T19:55:48.968Z",
     "source_documents": [
       "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers",
       "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/298595"
+    ]
+  },
+  {
+    "id": "dell-298994",
+    "source": "dell",
+    "source_url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers",
+    "title": "OEM Solutions Sales Engineering Undergraduate Intern",
+    "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/298994",
+    "category": "internships",
+    "summary": "Dell lists this US early-career vacancy. See the original listing for qualifications, application details and work-authorization requirements.",
+    "status": "unknown",
+    "deadline": null,
+    "published_at": "2026-12-07",
+    "host_countries": [
+      "US"
+    ],
+    "eligible_countries": [],
+    "location": "TX, United States",
+    "employer": "Dell",
+    "publisher_country": "US",
+    "attribution": "Dell Technologies official early-career job listings",
+    "created_at": "2026-12-08T19:55:48.968Z",
+    "updated_at": "2026-12-08T19:55:48.968Z",
+    "first_seen_at": "2026-12-08T19:55:48.968Z",
+    "last_seen_at": "2026-12-08T19:55:48.968Z",
+    "last_checked_at": "2026-12-08T19:55:48.968Z",
+    "source_documents": [
+      "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers",
+      "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/298994"
+    ]
+  },
+  {
+    "id": "dell-299300",
+    "source": "dell",
+    "source_url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers",
+    "title": "Global Operations Procurement Supply Chain Co-op Intern",
+    "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/299300",
+    "category": "internships",
+    "summary": "Dell lists this US early-career vacancy. See the original listing for qualifications, application details and work-authorization requirements.",
+    "status": "unknown",
+    "deadline": null,
+    "published_at": "2026-12-07",
+    "host_countries": [
+      "US"
+    ],
+    "eligible_countries": [],
+    "location": "Franklin, MA, United States",
+    "employer": "Dell",
+    "publisher_country": "US",
+    "attribution": "Dell Technologies official early-career job listings",
+    "created_at": "2026-12-08T19:55:48.968Z",
+    "updated_at": "2026-12-08T19:55:48.968Z",
+    "first_seen_at": "2026-12-08T19:55:48.968Z",
+    "last_seen_at": "2026-12-08T19:55:48.968Z",
+    "last_checked_at": "2026-12-08T19:55:48.968Z",
+    "source_documents": [
+      "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers",
+      "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/299300"
     ]
   }
 ]
