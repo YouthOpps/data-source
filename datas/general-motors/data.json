@@ -25,8 +25,37 @@
     "created_at": "2026-12-08T06:36:22.902000Z",
     "updated_at": "2026-12-08T06:36:22.902000Z",
     "first_seen_at": "2026-12-08T06:36:22.902000Z",
-    "last_seen_at": "2026-12-08T06:36:22.902000Z",
-    "last_checked_at": "2026-12-08T06:36:22.902000Z"
+    "last_seen_at": "2026-12-09T04:22:47.943000Z",
+    "last_checked_at": "2026-12-09T04:22:47.943000Z"
+  },
+  {
+    "id": "general-motors-jr-202619204",
+    "source": "general-motors",
+    "source_url": "https://search-careers.gm.com/en/early-careers/",
+    "title": "2027 Summer Intern - Environmental Engineer",
+    "url": "https://search-careers.gm.com/en/jobs/jr-202619204/2027-summer-intern-environmental-engineer/",
+    "category": "internships",
+    "summary": "A US opportunity featured by General Motors for students and recent graduates. Review the official vacancy for enrollment, work authorization and application requirements.",
+    "status": "open",
+    "deadline": null,
+    "published_at": "2026-12-08T08:00:00Z",
+    "host_countries": [
+      "US"
+    ],
+    "eligible_countries": [],
+    "location": "Warren, Michigan",
+    "employer": "General Motors",
+    "publisher_country": "US",
+    "attribution": "General Motors official featured early-career vacancies",
+    "source_documents": [
+      "https://search-careers.gm.com/en/early-careers/",
+      "https://search-careers.gm.com/en/jobs/jr-202619204/2027-summer-intern-environmental-engineer/"
+    ],
+    "created_at": "2026-12-09T04:23:00.241000Z",
+    "updated_at": "2026-12-09T04:23:00.241000Z",
+    "first_seen_at": "2026-12-09T04:23:00.241000Z",
+    "last_seen_at": "2026-12-09T04:23:00.241000Z",
+    "last_checked_at": "2026-12-09T04:23:00.241000Z"
   },
   {
     "id": "general-motors-jr-202619939",
@@ -54,20 +83,20 @@
     "created_at": "2026-12-08T06:36:35.217000Z",
     "updated_at": "2026-12-08T06:36:35.217000Z",
     "first_seen_at": "2026-12-08T06:36:35.217000Z",
-    "last_seen_at": "2026-12-08T06:36:35.217000Z",
-    "last_checked_at": "2026-12-08T06:36:35.217000Z"
+    "last_seen_at": "2026-12-09T04:23:12.541000Z",
+    "last_checked_at": "2026-12-09T04:23:12.541000Z"
   },
   {
-    "id": "general-motors-jr-202625048",
+    "id": "general-motors-jr-202621736",
     "source": "general-motors",
     "source_url": "https://search-careers.gm.com/en/early-careers/",
-    "title": "2027 Summer Intern - AI Acceleration Engineering",
-    "url": "https://search-careers.gm.com/en/jobs/jr-202625048/2027-summer-intern-ai-acceleration-engineering/",
+    "title": "2027 Summer Intern - Research and Development - System Safety",
+    "url": "https://search-careers.gm.com/en/jobs/jr-202621736/2027-summer-intern-research-and-development-system-safety/",
     "category": "internships",
     "summary": "A US opportunity featured by General Motors for students and recent graduates. Review the official vacancy for enrollment, work authorization and application requirements.",
     "status": "open",
     "deadline": null,
-    "published_at": "2026-12-04T08:00:00Z",
+    "published_at": "2026-12-08T08:00:00Z",
     "host_countries": [
       "US"
     ],
@@ -78,12 +107,12 @@
     "attribution": "General Motors official featured early-career vacancies",
     "source_documents": [
       "https://search-careers.gm.com/en/early-careers/",
-      "https://search-careers.gm.com/en/jobs/jr-202625048/2027-summer-intern-ai-acceleration-engineering/"
+      "https://search-careers.gm.com/en/jobs/jr-202621736/2027-summer-intern-research-and-development-system-safety/"
     ],
-    "created_at": "2026-12-05T23:32:31.343000Z",
-    "updated_at": "2026-12-05T23:32:31.343000Z",
-    "first_seen_at": "2026-12-05T23:32:31.343000Z",
-    "last_seen_at": "2026-12-08T06:36:59.836000Z",
-    "last_checked_at": "2026-12-08T06:36:59.836000Z"
+    "created_at": "2026-12-09T04:23:24.828000Z",
+    "updated_at": "2026-12-09T04:23:24.828000Z",
+    "first_seen_at": "2026-12-09T04:23:24.828000Z",
+    "last_seen_at": "2026-12-09T04:23:24.828000Z",
+    "last_checked_at": "2026-12-09T04:23:24.828000Z"
   }
 ]
