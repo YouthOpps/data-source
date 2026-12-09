@@ -7,12 +7,12 @@
   "publisher_type": "university",
   "publisher_country": "FR",
   "attribution": "Source: Université de Strasbourg, Faculty of Mathematics and Computer Science",
-  "status": "success",
+  "status": "fail",
   "record_count": 3,
-  "last_attempt_at": "2026-12-08T19:37:37.271Z",
+  "last_attempt_at": "2026-12-09T22:35:30.787Z",
   "last_success_at": "2026-12-08T19:39:40.704Z",
   "last_checked_at": "2026-12-08T19:39:40.704Z",
-  "message": "Collected and checked the official first-year master’s admissions scope",
-  "failure_stage": null,
-  "error": null
+  "message": "Collection failed; retained the last successful dataset",
+  "failure_stage": "collection",
+  "error": "Source could not produce a validated programme announcement"
 }
