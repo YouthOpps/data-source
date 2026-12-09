@@ -7,12 +7,12 @@
   "publisher_country": "DE",
   "publisher_type": "youth-information-service",
   "status": "fail",
-  "last_attempt_at": "2026-12-08T03:43:20.777Z",
+  "last_attempt_at": "2026-12-09T00:55:29.800Z",
   "last_success_at": "2026-12-06T22:01:35.884Z",
   "last_checked_at": "2026-12-06T22:01:35.884Z",
   "record_count": 450,
   "message": "Collection failed; last-good data preserved",
-  "error": "Unknown publisher host country: China",
+  "error": "Unknown publisher host country: Hongkong",
   "attribution": "rausvonzuhaus.de / Eurodesk Deutschland (IJAB)",
   "failure_stage": "parse"
 }
