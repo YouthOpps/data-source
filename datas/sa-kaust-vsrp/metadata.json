@@ -8,11 +8,11 @@
   "publisher_type": "university",
   "attribution": "King Abdullah University of Science and Technology",
   "status": "success",
-  "last_attempt_at": "2026-12-09T00:52:11.161852Z",
-  "last_success_at": "2026-12-09T00:52:11.161852Z",
-  "last_checked_at": "2026-12-09T00:53:50.077574Z",
-  "record_count": 125,
-  "message": "Collected and validated 125 current KAUST internship project records",
+  "last_attempt_at": "2026-12-10T05:07:21.577466Z",
+  "last_success_at": "2026-12-10T05:07:21.577466Z",
+  "last_checked_at": "2026-12-10T05:09:02.778417Z",
+  "record_count": 126,
+  "message": "Collected and validated 126 current KAUST internship project records",
   "failure_stage": null,
   "error": null
 }
