@@ -1,44 +1,102 @@
 [
   {
-    "id": "general-motors-jr-202618529",
+    "id": "general-motors-jr-202618863",
     "source": "general-motors",
     "source_url": "https://search-careers.gm.com/en/early-careers/",
-    "title": "Software Engineer, AV Data Collection - Early Career",
-    "url": "https://search-careers.gm.com/en/jobs/jr-202618529/software-engineer-av-data-collection-early-career/",
-    "category": "other",
+    "title": "2027 Co-Op – Manufacturing Controls Engineer",
+    "url": "https://search-careers.gm.com/en/jobs/jr-202618863/2027-co-op-manufacturing-controls-engineer/",
+    "category": "internships",
     "summary": "A US opportunity featured by General Motors for students and recent graduates. Review the official vacancy for enrollment, work authorization and application requirements.",
     "status": "open",
     "deadline": null,
-    "published_at": "2026-12-07T08:00:00Z",
+    "published_at": "2026-12-09T08:00:00Z",
     "host_countries": [
       "US"
     ],
     "eligible_countries": [],
-    "location": "Sunnyvale, California",
+    "location": "Buffalo, New York",
     "employer": "General Motors",
     "publisher_country": "US",
     "attribution": "General Motors official featured early-career vacancies",
     "source_documents": [
       "https://search-careers.gm.com/en/early-careers/",
-      "https://search-careers.gm.com/en/jobs/jr-202618529/software-engineer-av-data-collection-early-career/"
+      "https://search-careers.gm.com/en/jobs/jr-202618863/2027-co-op-manufacturing-controls-engineer/"
     ],
-    "created_at": "2026-12-08T06:36:22.902000Z",
-    "updated_at": "2026-12-08T06:36:22.902000Z",
-    "first_seen_at": "2026-12-08T06:36:22.902000Z",
-    "last_seen_at": "2026-12-09T04:22:47.943000Z",
-    "last_checked_at": "2026-12-09T04:22:47.943000Z"
+    "created_at": "2026-12-10T08:38:13.382000Z",
+    "updated_at": "2026-12-10T08:38:13.382000Z",
+    "first_seen_at": "2026-12-10T08:38:13.382000Z",
+    "last_seen_at": "2026-12-10T08:38:13.382000Z",
+    "last_checked_at": "2026-12-10T08:38:13.382000Z"
   },
   {
-    "id": "general-motors-jr-202619204",
+    "id": "general-motors-jr-202619290",
     "source": "general-motors",
     "source_url": "https://search-careers.gm.com/en/early-careers/",
-    "title": "2027 Summer Intern - Environmental Engineer",
-    "url": "https://search-careers.gm.com/en/jobs/jr-202619204/2027-summer-intern-environmental-engineer/",
+    "title": "2027 Co-op – Mechanical Engineer",
+    "url": "https://search-careers.gm.com/en/jobs/jr-202619290/2027-co-op-mechanical-engineer/",
     "category": "internships",
     "summary": "A US opportunity featured by General Motors for students and recent graduates. Review the official vacancy for enrollment, work authorization and application requirements.",
     "status": "open",
     "deadline": null,
-    "published_at": "2026-12-08T08:00:00Z",
+    "published_at": "2026-12-09T08:00:00Z",
+    "host_countries": [
+      "US"
+    ],
+    "eligible_countries": [],
+    "location": "Buffalo, New York; Rochester, New York",
+    "employer": "General Motors",
+    "publisher_country": "US",
+    "attribution": "General Motors official featured early-career vacancies",
+    "source_documents": [
+      "https://search-careers.gm.com/en/early-careers/",
+      "https://search-careers.gm.com/en/jobs/jr-202619290/2027-co-op-mechanical-engineer/"
+    ],
+    "created_at": "2026-12-10T08:38:25.713000Z",
+    "updated_at": "2026-12-10T08:38:25.713000Z",
+    "first_seen_at": "2026-12-10T08:38:25.713000Z",
+    "last_seen_at": "2026-12-10T08:38:25.713000Z",
+    "last_checked_at": "2026-12-10T08:38:25.713000Z"
+  },
+  {
+    "id": "general-motors-jr-202619309",
+    "source": "general-motors",
+    "source_url": "https://search-careers.gm.com/en/early-careers/",
+    "title": "2027 Co-Op Student – Manufacturing Quality Engineer",
+    "url": "https://search-careers.gm.com/en/jobs/jr-202619309/2027-co-op-student-manufacturing-quality-engineer/",
+    "category": "internships",
+    "summary": "A US opportunity featured by General Motors for students and recent graduates. Review the official vacancy for enrollment, work authorization and application requirements.",
+    "status": "open",
+    "deadline": null,
+    "published_at": "2026-12-09T08:00:00Z",
+    "host_countries": [
+      "US"
+    ],
+    "eligible_countries": [],
+    "location": "Rochester, New York",
+    "employer": "General Motors",
+    "publisher_country": "US",
+    "attribution": "General Motors official featured early-career vacancies",
+    "source_documents": [
+      "https://search-careers.gm.com/en/early-careers/",
+      "https://search-careers.gm.com/en/jobs/jr-202619309/2027-co-op-student-manufacturing-quality-engineer/"
+    ],
+    "created_at": "2026-12-10T08:38:38.057000Z",
+    "updated_at": "2026-12-10T08:38:38.057000Z",
+    "first_seen_at": "2026-12-10T08:38:38.057000Z",
+    "last_seen_at": "2026-12-10T08:38:38.057000Z",
+    "last_checked_at": "2026-12-10T08:38:38.057000Z"
+  },
+  {
+    "id": "general-motors-jr-202621642",
+    "source": "general-motors",
+    "source_url": "https://search-careers.gm.com/en/early-careers/",
+    "title": "2027 Summer Intern - Research and Development - Computational Materials Science: Continuum Scales and Materials Discovery",
+    "url": "https://search-careers.gm.com/en/jobs/jr-202621642/2027-summer-intern-research-and-development-computational-materials-science-continuum-scales-and-materials-discovery/",
+    "category": "internships",
+    "summary": "A US opportunity featured by General Motors for students and recent graduates. Review the official vacancy for enrollment, work authorization and application requirements.",
+    "status": "open",
+    "deadline": null,
+    "published_at": "2026-12-09T08:00:00Z",
     "host_countries": [
       "US"
     ],
@@ -49,54 +107,25 @@
     "attribution": "General Motors official featured early-career vacancies",
     "source_documents": [
       "https://search-careers.gm.com/en/early-careers/",
-      "https://search-careers.gm.com/en/jobs/jr-202619204/2027-summer-intern-environmental-engineer/"
+      "https://search-careers.gm.com/en/jobs/jr-202621642/2027-summer-intern-research-and-development-computational-materials-science-continuum-scales-and-materials-discovery/"
     ],
-    "created_at": "2026-12-09T04:23:00.241000Z",
-    "updated_at": "2026-12-09T04:23:00.241000Z",
-    "first_seen_at": "2026-12-09T04:23:00.241000Z",
-    "last_seen_at": "2026-12-09T04:23:00.241000Z",
-    "last_checked_at": "2026-12-09T04:23:00.241000Z"
+    "created_at": "2026-12-10T08:38:50.594000Z",
+    "updated_at": "2026-12-10T08:38:50.594000Z",
+    "first_seen_at": "2026-12-10T08:38:50.594000Z",
+    "last_seen_at": "2026-12-10T08:38:50.594000Z",
+    "last_checked_at": "2026-12-10T08:38:50.594000Z"
   },
   {
-    "id": "general-motors-jr-202619939",
+    "id": "general-motors-jr-202624575",
     "source": "general-motors",
     "source_url": "https://search-careers.gm.com/en/early-careers/",
-    "title": "Software Systems Engineer, Data Labeling Engineering - Early Career",
-    "url": "https://search-careers.gm.com/en/jobs/jr-202619939/software-systems-engineer-data-labeling-engineering-early-career/",
-    "category": "other",
-    "summary": "A US opportunity featured by General Motors for students and recent graduates. Review the official vacancy for enrollment, work authorization and application requirements.",
-    "status": "open",
-    "deadline": null,
-    "published_at": "2026-12-07T08:00:00Z",
-    "host_countries": [
-      "US"
-    ],
-    "eligible_countries": [],
-    "location": "Seattle, Washington; Sunnyvale, California",
-    "employer": "General Motors",
-    "publisher_country": "US",
-    "attribution": "General Motors official featured early-career vacancies",
-    "source_documents": [
-      "https://search-careers.gm.com/en/early-careers/",
-      "https://search-careers.gm.com/en/jobs/jr-202619939/software-systems-engineer-data-labeling-engineering-early-career/"
-    ],
-    "created_at": "2026-12-08T06:36:35.217000Z",
-    "updated_at": "2026-12-08T06:36:35.217000Z",
-    "first_seen_at": "2026-12-08T06:36:35.217000Z",
-    "last_seen_at": "2026-12-09T04:23:12.541000Z",
-    "last_checked_at": "2026-12-09T04:23:12.541000Z"
-  },
-  {
-    "id": "general-motors-jr-202621736",
-    "source": "general-motors",
-    "source_url": "https://search-careers.gm.com/en/early-careers/",
-    "title": "2027 Summer Intern - Research and Development - System Safety",
-    "url": "https://search-careers.gm.com/en/jobs/jr-202621736/2027-summer-intern-research-and-development-system-safety/",
+    "title": "2027 Summer Intern - Research and Development - Connected Experience and Agentic Systems Research",
+    "url": "https://search-careers.gm.com/en/jobs/jr-202624575/2027-summer-intern-research-and-development-connected-experience-and-agentic-systems-research/",
     "category": "internships",
     "summary": "A US opportunity featured by General Motors for students and recent graduates. Review the official vacancy for enrollment, work authorization and application requirements.",
     "status": "open",
     "deadline": null,
-    "published_at": "2026-12-08T08:00:00Z",
+    "published_at": "2026-12-09T08:00:00Z",
     "host_countries": [
       "US"
     ],
@@ -107,12 +136,12 @@
     "attribution": "General Motors official featured early-career vacancies",
     "source_documents": [
       "https://search-careers.gm.com/en/early-careers/",
-      "https://search-careers.gm.com/en/jobs/jr-202621736/2027-summer-intern-research-and-development-system-safety/"
+      "https://search-careers.gm.com/en/jobs/jr-202624575/2027-summer-intern-research-and-development-connected-experience-and-agentic-systems-research/"
     ],
-    "created_at": "2026-12-09T04:23:24.828000Z",
-    "updated_at": "2026-12-09T04:23:24.828000Z",
-    "first_seen_at": "2026-12-09T04:23:24.828000Z",
-    "last_seen_at": "2026-12-09T04:23:24.828000Z",
-    "last_checked_at": "2026-12-09T04:23:24.828000Z"
+    "created_at": "2026-12-10T08:39:02.934000Z",
+    "updated_at": "2026-12-10T08:39:02.934000Z",
+    "first_seen_at": "2026-12-10T08:39:02.934000Z",
+    "last_seen_at": "2026-12-10T08:39:02.934000Z",
+    "last_checked_at": "2026-12-10T08:39:02.934000Z"
   }
 ]
