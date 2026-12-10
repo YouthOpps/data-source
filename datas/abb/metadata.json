@@ -5,12 +5,11 @@
   "website_url": "https://careers.abb/us/en/abb-discovery",
   "publisher_country": "US",
   "attribution": "ABB official early-career listings",
-  "status": "fail",
-  "last_attempt_at": "2026-12-09T02:11:25.919Z",
-  "last_success_at": "2026-12-08T05:29:36.797Z",
-  "last_checked_at": "2026-12-08T05:29:36.797Z",
-  "record_count": 1,
-  "message": "Collection failed; last-good data preserved",
-  "error": "GitHub infrastructure returned HTTP 502",
-  "failure_stage": "access"
+  "status": "success",
+  "last_attempt_at": "2026-12-10T06:28:46.724Z",
+  "last_success_at": "2026-12-10T06:28:46.724Z",
+  "last_checked_at": "2026-12-10T06:28:46.724Z",
+  "record_count": 2,
+  "message": "Validated complete ABB US Discovery inventory retains 2 opportunities",
+  "error": null
 }
