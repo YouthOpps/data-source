@@ -8,11 +8,12 @@
   "publisher_country": "CY",
   "publisher_type": "government",
   "attribution": "Youth Board of Cyprus (ONEK), https://youthfunds.onek.org.cy/en/; original factual summaries with canonical publisher links",
-  "status": "success",
-  "last_attempt_at": "2026-12-09T04:59:58.425Z",
+  "status": "fail",
+  "last_attempt_at": "2026-12-10T08:59:46.997Z",
   "last_success_at": "2026-12-09T04:59:58.425Z",
   "last_checked_at": "2026-12-09T05:08:15.044Z",
   "record_count": 5,
-  "message": "Validated refresh retains 5 ONEK opportunities",
-  "error": null
+  "message": "Collection failed; last-good data preserved",
+  "error": "Call has no parseable closing date: https://youthfunds.onek.org.cy/en/2nd-call-for-2027-of-the-youth-initiatives-programme-published/",
+  "failure_stage": "parse"
 }
