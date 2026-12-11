@@ -1,5 +1,81 @@
 [
   {
+    "id": "youth-for-europe-98873",
+    "title": "2027 Intensive Spanish Language Courses in Buenos Aires, Argentina",
+    "url": "https://youthforeurope.eu/project/2027-intensive-spanish-language-courses-in-buenos-aires-argentina/",
+    "source": "youth-for-europe",
+    "source_url": "https://youthforeurope.eu/explore/?type=general&sort=latest",
+    "published_at": "2026-12-06T23:50:58+00:00",
+    "summary": "",
+    "attribution": "Youth for Europe / Associazione Joint",
+    "tags": [],
+    "location": "Buenos Aires, Ciudad Autónoma de Buenos Aires, Argentina",
+    "deadline": "2027-08-02",
+    "language": "en",
+    "category": "training",
+    "categories": [
+      "training"
+    ],
+    "kind": "opportunity",
+    "host_countries": [],
+    "eligible_countries": [],
+    "publisher_country": null,
+    "created_at": "2026-12-11T22:25:17.947Z",
+    "updated_at": "2026-12-11T22:25:17.947Z",
+    "first_seen_at": "2026-12-11T22:25:17.947Z",
+    "last_seen_at": "2026-12-11T22:25:17.947Z",
+    "last_checked_at": "2026-12-11T22:25:17.947Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-native-listing-type",
+      "status": "classified",
+      "evidence": [
+        "Native listing type: training-course",
+        "Publisher detail: https://youthforeurope.eu/project/2027-intensive-spanish-language-courses-in-buenos-aires-argentina/",
+        "Application Closing Date (day/month/year): 02/08/2027"
+      ]
+    }
+  },
+  {
+    "id": "youth-for-europe-98911",
+    "title": "International Volunteering for Community Development in India",
+    "url": "https://youthforeurope.eu/project/international-volunteering-for-community-development-in-india-3/",
+    "source": "youth-for-europe",
+    "source_url": "https://youthforeurope.eu/explore/?type=general&sort=latest",
+    "published_at": "2026-12-02T05:14:39+00:00",
+    "summary": "",
+    "attribution": "Youth for Europe / Associazione Joint",
+    "tags": [],
+    "location": "Gurgaon, Haryana, India; Rishikesh, Uttarakhand, India",
+    "deadline": "2027-06-01",
+    "language": "en",
+    "category": "volunteering",
+    "categories": [
+      "volunteering"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "IN"
+    ],
+    "eligible_countries": [],
+    "publisher_country": null,
+    "created_at": "2026-12-11T22:25:17.947Z",
+    "updated_at": "2026-12-11T22:25:17.947Z",
+    "first_seen_at": "2026-12-11T22:25:17.947Z",
+    "last_seen_at": "2026-12-11T22:25:17.947Z",
+    "last_checked_at": "2026-12-11T22:25:17.947Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-native-listing-type",
+      "status": "classified",
+      "evidence": [
+        "Native listing type: volunteering-try",
+        "Publisher detail: https://youthforeurope.eu/project/international-volunteering-for-community-development-in-india-3/",
+        "Application Closing Date (day/month/year): 01/06/2027"
+      ]
+    }
+  },
+  {
     "id": "youth-for-europe-98622",
     "title": "Public Health & Hygiene Awareness",
     "url": "https://youthforeurope.eu/project/public-health-hygiene-awareness-3/",
@@ -25,8 +101,8 @@
     "created_at": "2026-11-17T23:40:29.555Z",
     "updated_at": "2026-11-17T23:40:29.555Z",
     "first_seen_at": "2026-11-17T23:40:29.555Z",
-    "last_seen_at": "2026-12-10T21:21:16.290Z",
-    "last_checked_at": "2026-12-10T21:21:16.290Z",
+    "last_seen_at": "2026-12-11T22:25:17.947Z",
+    "last_checked_at": "2026-12-11T22:25:17.947Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-native-listing-type",
@@ -35,6 +111,43 @@
         "Native listing type: volunteering-try",
         "Publisher detail: https://youthforeurope.eu/project/public-health-hygiene-awareness-3/",
         "Application Closing Date (day/month/year): 30/06/2027"
+      ]
+    }
+  },
+  {
+    "id": "youth-for-europe-98444",
+    "title": "English Teaching Professional Internship in Buenos Aires, Argentina",
+    "url": "https://youthforeurope.eu/project/english-teaching-professional-internship-in-buenos-aires-argentina/",
+    "source": "youth-for-europe",
+    "source_url": "https://youthforeurope.eu/explore/?type=general&sort=latest",
+    "published_at": "2026-10-18T01:24:53+00:00",
+    "summary": "",
+    "attribution": "Youth for Europe / Associazione Joint",
+    "tags": [],
+    "location": "Buenos Aires, Argentina",
+    "deadline": "2029-11-30",
+    "language": "en",
+    "category": "volunteering",
+    "categories": [
+      "volunteering"
+    ],
+    "kind": "opportunity",
+    "host_countries": [],
+    "eligible_countries": [],
+    "publisher_country": null,
+    "created_at": "2026-12-11T22:25:17.947Z",
+    "updated_at": "2026-12-11T22:25:17.947Z",
+    "first_seen_at": "2026-12-11T22:25:17.947Z",
+    "last_seen_at": "2026-12-11T22:25:17.947Z",
+    "last_checked_at": "2026-12-11T22:25:17.947Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-native-listing-type",
+      "status": "classified",
+      "evidence": [
+        "Native listing type: volunteering-try",
+        "Publisher detail: https://youthforeurope.eu/project/english-teaching-professional-internship-in-buenos-aires-argentina/",
+        "Application Closing Date (day/month/year): 30/11/2029"
       ]
     }
   },
@@ -92,8 +205,8 @@
     "created_at": "2026-10-14T20:54:48.167Z",
     "updated_at": "2026-11-24T16:21:14.087Z",
     "first_seen_at": "2026-10-14T20:54:48.167Z",
-    "last_seen_at": "2026-12-10T21:21:16.290Z",
-    "last_checked_at": "2026-12-10T21:21:16.290Z",
+    "last_seen_at": "2026-12-11T22:25:17.947Z",
+    "last_checked_at": "2026-12-11T22:25:17.947Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-native-listing-type",
@@ -132,8 +245,8 @@
     "created_at": "2026-11-25T16:00:35.264Z",
     "updated_at": "2026-11-25T16:00:35.264Z",
     "first_seen_at": "2026-11-25T16:00:35.264Z",
-    "last_seen_at": "2026-12-10T21:21:16.290Z",
-    "last_checked_at": "2026-12-10T21:21:16.290Z",
+    "last_seen_at": "2026-12-11T22:25:17.947Z",
+    "last_checked_at": "2026-12-11T22:25:17.947Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-native-listing-type",
