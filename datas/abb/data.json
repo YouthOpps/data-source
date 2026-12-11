@@ -21,8 +21,8 @@
     "created_at": "2026-12-06T00:49:32.996Z",
     "updated_at": "2026-12-06T00:49:32.996Z",
     "first_seen_at": "2026-12-06T00:49:32.996Z",
-    "last_seen_at": "2026-12-10T06:34:03.906Z",
-    "last_checked_at": "2026-12-10T06:34:03.906Z",
+    "last_seen_at": "2026-12-11T08:21:19.771Z",
+    "last_checked_at": "2026-12-11T08:21:19.771Z",
     "source_documents": [
       "https://careers.abb/us/en/sitemap_index.xml",
       "https://careers.abb/us/en/job/JR00049421/2027-Discovery-Health-Safety-and-Environment-HSE-Rotational-Program"
@@ -50,11 +50,40 @@
     "created_at": "2026-12-10T06:33:09.629Z",
     "updated_at": "2026-12-10T06:33:09.629Z",
     "first_seen_at": "2026-12-10T06:33:09.629Z",
-    "last_seen_at": "2026-12-10T06:33:09.629Z",
-    "last_checked_at": "2026-12-10T06:33:09.629Z",
+    "last_seen_at": "2026-12-11T08:20:25.976Z",
+    "last_checked_at": "2026-12-11T08:20:25.976Z",
     "source_documents": [
       "https://careers.abb/us/en/sitemap_index.xml",
       "https://careers.abb/us/en/job/JR00050513/Discovery-Information-Systems-Track-2027"
+    ]
+  },
+  {
+    "id": "abb-JR00054682",
+    "source": "abb",
+    "source_url": "https://careers.abb/us/en/sitemap_index.xml",
+    "title": "2027 Discovery Business Excellence Rotational Program",
+    "url": "https://careers.abb/us/en/job/JR00054682/2027-Discovery-Business-Excellence-Rotational-Program",
+    "category": "jobs",
+    "summary": "ABB lists this US Discovery graduate rotational opportunity. Valid US work authorization is required. ABB excludes applicants needing its visa sponsorship, including CPT or OPT, now or in the future. Expected graduation: December 2026 to June 2027.",
+    "status": "unknown",
+    "deadline": null,
+    "published_at": "2026-12-10",
+    "host_countries": [
+      "US"
+    ],
+    "eligible_countries": [],
+    "location": "Mebane, North Carolina, United States",
+    "employer": "ABB",
+    "publisher_country": "US",
+    "attribution": "ABB official early-career listings",
+    "created_at": "2026-12-11T08:20:12.664Z",
+    "updated_at": "2026-12-11T08:20:12.664Z",
+    "first_seen_at": "2026-12-11T08:20:12.664Z",
+    "last_seen_at": "2026-12-11T08:20:12.664Z",
+    "last_checked_at": "2026-12-11T08:20:12.664Z",
+    "source_documents": [
+      "https://careers.abb/us/en/sitemap_index.xml",
+      "https://careers.abb/us/en/job/JR00054682/2027-Discovery-Business-Excellence-Rotational-Program"
     ]
   }
 ]
