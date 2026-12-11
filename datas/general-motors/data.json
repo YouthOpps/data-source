@@ -25,8 +25,8 @@
     "created_at": "2026-12-10T08:38:13.382000Z",
     "updated_at": "2026-12-10T08:38:13.382000Z",
     "first_seen_at": "2026-12-10T08:38:13.382000Z",
-    "last_seen_at": "2026-12-10T08:38:13.382000Z",
-    "last_checked_at": "2026-12-10T08:38:13.382000Z"
+    "last_seen_at": "2026-12-11T09:55:01.409000Z",
+    "last_checked_at": "2026-12-11T09:55:01.409000Z"
   },
   {
     "id": "general-motors-jr-202619290",
@@ -54,66 +54,37 @@
     "created_at": "2026-12-10T08:38:25.713000Z",
     "updated_at": "2026-12-10T08:38:25.713000Z",
     "first_seen_at": "2026-12-10T08:38:25.713000Z",
-    "last_seen_at": "2026-12-10T08:38:25.713000Z",
-    "last_checked_at": "2026-12-10T08:38:25.713000Z"
+    "last_seen_at": "2026-12-11T09:55:13.864000Z",
+    "last_checked_at": "2026-12-11T09:55:13.864000Z"
   },
   {
-    "id": "general-motors-jr-202619309",
+    "id": "general-motors-jr-202619666",
     "source": "general-motors",
     "source_url": "https://search-careers.gm.com/en/early-careers/",
-    "title": "2027 Co-Op Student – Manufacturing Quality Engineer",
-    "url": "https://search-careers.gm.com/en/jobs/jr-202619309/2027-co-op-student-manufacturing-quality-engineer/",
+    "title": "2027 Summer Intern - Field Sales Operations Internship – District Manager, Parts & Service",
+    "url": "https://search-careers.gm.com/en/jobs/jr-202619666/2027-summer-intern-field-sales-operations-internship-district-manager-parts-service/",
     "category": "internships",
     "summary": "A US opportunity featured by General Motors for students and recent graduates. Review the official vacancy for enrollment, work authorization and application requirements.",
     "status": "open",
     "deadline": null,
-    "published_at": "2026-12-09T08:00:00Z",
+    "published_at": "2026-12-10T08:00:00Z",
     "host_countries": [
       "US"
     ],
     "eligible_countries": [],
-    "location": "Rochester, New York",
+    "location": "Alpharetta, Georgia; Coppell, Texas; Danbury, Connecticut; Warren, Michigan; Westlake Village, California",
     "employer": "General Motors",
     "publisher_country": "US",
     "attribution": "General Motors official featured early-career vacancies",
     "source_documents": [
       "https://search-careers.gm.com/en/early-careers/",
-      "https://search-careers.gm.com/en/jobs/jr-202619309/2027-co-op-student-manufacturing-quality-engineer/"
+      "https://search-careers.gm.com/en/jobs/jr-202619666/2027-summer-intern-field-sales-operations-internship-district-manager-parts-service/"
     ],
-    "created_at": "2026-12-10T08:38:38.057000Z",
-    "updated_at": "2026-12-10T08:38:38.057000Z",
-    "first_seen_at": "2026-12-10T08:38:38.057000Z",
-    "last_seen_at": "2026-12-10T08:38:38.057000Z",
-    "last_checked_at": "2026-12-10T08:38:38.057000Z"
-  },
-  {
-    "id": "general-motors-jr-202621642",
-    "source": "general-motors",
-    "source_url": "https://search-careers.gm.com/en/early-careers/",
-    "title": "2027 Summer Intern - Research and Development - Computational Materials Science: Continuum Scales and Materials Discovery",
-    "url": "https://search-careers.gm.com/en/jobs/jr-202621642/2027-summer-intern-research-and-development-computational-materials-science-continuum-scales-and-materials-discovery/",
-    "category": "internships",
-    "summary": "A US opportunity featured by General Motors for students and recent graduates. Review the official vacancy for enrollment, work authorization and application requirements.",
-    "status": "open",
-    "deadline": null,
-    "published_at": "2026-12-09T08:00:00Z",
-    "host_countries": [
-      "US"
-    ],
-    "eligible_countries": [],
-    "location": "Warren, Michigan",
-    "employer": "General Motors",
-    "publisher_country": "US",
-    "attribution": "General Motors official featured early-career vacancies",
-    "source_documents": [
-      "https://search-careers.gm.com/en/early-careers/",
-      "https://search-careers.gm.com/en/jobs/jr-202621642/2027-summer-intern-research-and-development-computational-materials-science-continuum-scales-and-materials-discovery/"
-    ],
-    "created_at": "2026-12-10T08:38:50.594000Z",
-    "updated_at": "2026-12-10T08:38:50.594000Z",
-    "first_seen_at": "2026-12-10T08:38:50.594000Z",
-    "last_seen_at": "2026-12-10T08:38:50.594000Z",
-    "last_checked_at": "2026-12-10T08:38:50.594000Z"
+    "created_at": "2026-12-11T09:55:26.127000Z",
+    "updated_at": "2026-12-11T09:55:26.127000Z",
+    "first_seen_at": "2026-12-11T09:55:26.127000Z",
+    "last_seen_at": "2026-12-11T09:55:26.127000Z",
+    "last_checked_at": "2026-12-11T09:55:26.127000Z"
   },
   {
     "id": "general-motors-jr-202624575",
@@ -141,7 +112,7 @@
     "created_at": "2026-12-10T08:39:02.934000Z",
     "updated_at": "2026-12-10T08:39:02.934000Z",
     "first_seen_at": "2026-12-10T08:39:02.934000Z",
-    "last_seen_at": "2026-12-10T08:39:02.934000Z",
-    "last_checked_at": "2026-12-10T08:39:02.934000Z"
+    "last_seen_at": "2026-12-11T09:55:50.807000Z",
+    "last_checked_at": "2026-12-11T09:55:50.807000Z"
   }
 ]
