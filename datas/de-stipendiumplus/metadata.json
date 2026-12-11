@@ -6,12 +6,13 @@
   "language": "de",
   "publisher_country": "DE",
   "publisher_type": "nonprofit",
-  "status": "success",
-  "last_attempt_at": "2026-12-10T11:36:16.656Z",
+  "status": "fail",
+  "last_attempt_at": "2026-12-11T12:21:37.242Z",
   "last_success_at": "2026-12-10T11:36:16.656Z",
   "last_checked_at": "2026-12-10T11:42:35.662Z",
   "record_count": 8,
-  "message": "Collected 8 validated StipendiumPlus funding frameworks and training editions",
-  "error": null,
-  "attribution": "StipendiumPlus — Arbeitsgemeinschaft der Begabtenförderungswerke der Bundesrepublik Deutschland"
+  "message": "Collection failed; last-good data preserved",
+  "error": "Source facts/inventory changed: schools",
+  "attribution": "StipendiumPlus — Arbeitsgemeinschaft der Begabtenförderungswerke der Bundesrepublik Deutschland",
+  "failure_stage": "parse"
 }
