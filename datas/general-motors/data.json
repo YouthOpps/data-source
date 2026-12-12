@@ -14,7 +14,7 @@
       "US"
     ],
     "eligible_countries": [],
-    "location": "Buffalo, New York",
+    "location": "Buffalo, New York; Rochester, New York",
     "employer": "General Motors",
     "publisher_country": "US",
     "attribution": "General Motors official featured early-career vacancies",
@@ -23,10 +23,10 @@
       "https://search-careers.gm.com/en/jobs/jr-202618863/2027-co-op-manufacturing-controls-engineer/"
     ],
     "created_at": "2026-12-10T08:38:13.382000Z",
-    "updated_at": "2026-12-10T08:38:13.382000Z",
+    "updated_at": "2026-12-12T10:21:46.104000Z",
     "first_seen_at": "2026-12-10T08:38:13.382000Z",
-    "last_seen_at": "2026-12-11T09:55:01.409000Z",
-    "last_checked_at": "2026-12-11T09:55:01.409000Z"
+    "last_seen_at": "2026-12-12T10:21:46.104000Z",
+    "last_checked_at": "2026-12-12T10:21:46.104000Z"
   },
   {
     "id": "general-motors-jr-202619290",
@@ -54,8 +54,8 @@
     "created_at": "2026-12-10T08:38:25.713000Z",
     "updated_at": "2026-12-10T08:38:25.713000Z",
     "first_seen_at": "2026-12-10T08:38:25.713000Z",
-    "last_seen_at": "2026-12-11T09:55:13.864000Z",
-    "last_checked_at": "2026-12-11T09:55:13.864000Z"
+    "last_seen_at": "2026-12-12T10:21:58.422000Z",
+    "last_checked_at": "2026-12-12T10:21:58.422000Z"
   },
   {
     "id": "general-motors-jr-202619666",
@@ -83,36 +83,7 @@
     "created_at": "2026-12-11T09:55:26.127000Z",
     "updated_at": "2026-12-11T09:55:26.127000Z",
     "first_seen_at": "2026-12-11T09:55:26.127000Z",
-    "last_seen_at": "2026-12-11T09:55:26.127000Z",
-    "last_checked_at": "2026-12-11T09:55:26.127000Z"
-  },
-  {
-    "id": "general-motors-jr-202624575",
-    "source": "general-motors",
-    "source_url": "https://search-careers.gm.com/en/early-careers/",
-    "title": "2027 Summer Intern - Research and Development - Connected Experience and Agentic Systems Research",
-    "url": "https://search-careers.gm.com/en/jobs/jr-202624575/2027-summer-intern-research-and-development-connected-experience-and-agentic-systems-research/",
-    "category": "internships",
-    "summary": "A US opportunity featured by General Motors for students and recent graduates. Review the official vacancy for enrollment, work authorization and application requirements.",
-    "status": "open",
-    "deadline": null,
-    "published_at": "2026-12-09T08:00:00Z",
-    "host_countries": [
-      "US"
-    ],
-    "eligible_countries": [],
-    "location": "Warren, Michigan",
-    "employer": "General Motors",
-    "publisher_country": "US",
-    "attribution": "General Motors official featured early-career vacancies",
-    "source_documents": [
-      "https://search-careers.gm.com/en/early-careers/",
-      "https://search-careers.gm.com/en/jobs/jr-202624575/2027-summer-intern-research-and-development-connected-experience-and-agentic-systems-research/"
-    ],
-    "created_at": "2026-12-10T08:39:02.934000Z",
-    "updated_at": "2026-12-10T08:39:02.934000Z",
-    "first_seen_at": "2026-12-10T08:39:02.934000Z",
-    "last_seen_at": "2026-12-11T09:55:50.807000Z",
-    "last_checked_at": "2026-12-11T09:55:50.807000Z"
+    "last_seen_at": "2026-12-12T10:22:10.760000Z",
+    "last_checked_at": "2026-12-12T10:22:10.760000Z"
   }
 ]
