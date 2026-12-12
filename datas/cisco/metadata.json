@@ -6,11 +6,11 @@
   "publisher_country": "US",
   "attribution": "Cisco official early-career job listings",
   "status": "fail",
-  "last_attempt_at": "2026-12-11T07:21:25.292Z",
+  "last_attempt_at": "2026-12-12T07:17:13.974Z",
   "last_success_at": "2026-12-10T05:19:10.513Z",
   "last_checked_at": "2026-12-10T05:19:10.513Z",
   "record_count": 1,
   "message": "Collection failed; last-good data preserved",
-  "error": "Duplicate Cisco sitemap entry across partitions",
+  "error": "Cisco application action missing or identity changed",
   "failure_stage": "parse"
 }
