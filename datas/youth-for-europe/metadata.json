@@ -7,13 +7,13 @@
   "publisher_country": null,
   "publisher_type": "aggregator",
   "status": "fail",
-  "last_attempt_at": "2026-12-12T21:03:00.113Z",
+  "last_attempt_at": "2026-12-13T20:21:54.089Z",
   "last_success_at": "2026-12-11T22:25:17.947Z",
   "last_checked_at": "2026-12-11T22:25:17.947Z",
   "record_count": 6,
   "inventory_scope": "complete-publisher-browse-opportunities",
   "message": "Collection failed; last-good data preserved",
-  "error": "Expected one native inventory configuration; found 0 on general page 1 (decoded HTML SHA-256 434fda3d04ef9da7c684fae03eb66d032878d4c472f4c806283a24f07554c4ae)",
+  "error": "Expected one native inventory configuration; found 0 on general page 1 (decoded HTML SHA-256 56c9ea056c96249c471686320c2c7cec848b6bee9a7a8798c335a220e45d8cb5)",
   "attribution": "Youth for Europe / Associazione Joint",
   "failure_stage": "parse"
 }
