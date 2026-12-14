@@ -25,8 +25,8 @@
     "created_at": "2026-12-10T08:38:25.713000Z",
     "updated_at": "2026-12-10T08:38:25.713000Z",
     "first_seen_at": "2026-12-10T08:38:25.713000Z",
-    "last_seen_at": "2026-12-13T08:15:25.607000Z",
-    "last_checked_at": "2026-12-13T08:15:25.607000Z"
+    "last_seen_at": "2026-12-14T08:49:06.984000Z",
+    "last_checked_at": "2026-12-14T08:49:06.984000Z"
   },
   {
     "id": "general-motors-jr-202619666",
@@ -54,8 +54,8 @@
     "created_at": "2026-12-11T09:55:26.127000Z",
     "updated_at": "2026-12-11T09:55:26.127000Z",
     "first_seen_at": "2026-12-11T09:55:26.127000Z",
-    "last_seen_at": "2026-12-13T08:15:37.890000Z",
-    "last_checked_at": "2026-12-13T08:15:37.890000Z"
+    "last_seen_at": "2026-12-14T08:49:19.340000Z",
+    "last_checked_at": "2026-12-14T08:49:19.340000Z"
   },
   {
     "id": "general-motors-jr-202619684",
@@ -83,7 +83,36 @@
     "created_at": "2026-12-13T08:15:50.179000Z",
     "updated_at": "2026-12-13T08:15:50.179000Z",
     "first_seen_at": "2026-12-13T08:15:50.179000Z",
-    "last_seen_at": "2026-12-13T08:15:50.179000Z",
-    "last_checked_at": "2026-12-13T08:15:50.179000Z"
+    "last_seen_at": "2026-12-14T08:49:31.735000Z",
+    "last_checked_at": "2026-12-14T08:49:31.735000Z"
+  },
+  {
+    "id": "general-motors-jr-202621696",
+    "source": "general-motors",
+    "source_url": "https://search-careers.gm.com/en/early-careers/",
+    "title": "2027 Summer Intern – Software Engineer, AV/AI Platform",
+    "url": "https://search-careers.gm.com/en/jobs/jr-202621696/2027-summer-intern-software-engineer-av-ai-platform/",
+    "category": "internships",
+    "summary": "A US opportunity featured by General Motors for students and recent graduates. Review the official vacancy for enrollment, work authorization and application requirements.",
+    "status": "open",
+    "deadline": null,
+    "published_at": "2026-12-13T08:00:00Z",
+    "host_countries": [
+      "US"
+    ],
+    "eligible_countries": [],
+    "location": "Sunnyvale, California; Milford, Michigan; Warren, Michigan",
+    "employer": "General Motors",
+    "publisher_country": "US",
+    "attribution": "General Motors official featured early-career vacancies",
+    "source_documents": [
+      "https://search-careers.gm.com/en/early-careers/",
+      "https://search-careers.gm.com/en/jobs/jr-202621696/2027-summer-intern-software-engineer-av-ai-platform/"
+    ],
+    "created_at": "2026-12-14T08:49:44.088000Z",
+    "updated_at": "2026-12-14T08:49:44.088000Z",
+    "first_seen_at": "2026-12-14T08:49:44.088000Z",
+    "last_seen_at": "2026-12-14T08:49:44.088000Z",
+    "last_checked_at": "2026-12-14T08:49:44.088000Z"
   }
 ]
