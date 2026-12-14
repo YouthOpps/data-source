@@ -7,12 +7,12 @@
   "publisher_country": "CH",
   "publisher_type": "university",
   "attribution": "ETH Zürich",
-  "status": "success",
-  "last_attempt_at": "2026-12-13T07:45:32.626716Z",
+  "status": "fail",
+  "last_attempt_at": "2026-12-14T08:17:37.612373Z",
   "last_success_at": "2026-12-13T07:45:32.626716Z",
   "last_checked_at": "2026-12-13T07:47:10.256900Z",
   "record_count": 1,
-  "message": "Collected and validated 1 current ETH summer research fellowship records",
-  "failure_stage": null,
-  "error": null
+  "message": "Collection failed; retained the last successful dataset",
+  "failure_stage": "collection",
+  "error": "The source could not produce a validated current fellowship cohort"
 }
