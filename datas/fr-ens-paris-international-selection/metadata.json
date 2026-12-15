@@ -8,11 +8,11 @@
   "publisher_type": "university",
   "attribution": "ENS Paris",
   "status": "success",
-  "last_attempt_at": "2026-12-14T08:26:12.172649Z",
-  "last_success_at": "2026-12-14T08:26:12.172649Z",
-  "last_checked_at": "2026-12-14T08:27:58.771691Z",
-  "record_count": 2,
-  "message": "Collected and validated 2 current ENS Paris selection records",
+  "last_attempt_at": "2026-12-15T14:32:32.583136Z",
+  "last_success_at": "2026-12-15T14:32:32.583136Z",
+  "last_checked_at": "2026-12-15T14:34:41.125852Z",
+  "record_count": 0,
+  "message": "Collected and validated 0 current ENS Paris selection records",
   "failure_stage": null,
   "error": null
 }
