@@ -7,11 +7,11 @@
   "publisher_country": "BE",
   "publisher_type": "government",
   "status": "success",
-  "last_attempt_at": "2026-12-13T22:50:27.782Z",
-  "last_success_at": "2026-12-13T22:50:27.782Z",
-  "last_checked_at": "2026-12-13T22:57:20.353Z",
-  "record_count": 24,
-  "message": "Collected 24 validated WBI funded opportunities",
+  "last_attempt_at": "2026-12-15T03:35:09.282Z",
+  "last_success_at": "2026-12-15T03:35:09.282Z",
+  "last_checked_at": "2026-12-15T03:41:37.364Z",
+  "record_count": 23,
+  "message": "Collected 23 validated WBI funded opportunities",
   "error": null,
   "attribution": "Wallonie-Bruxelles International (WBI) – www.wbi.be"
 }
