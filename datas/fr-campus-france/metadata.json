@@ -7,12 +7,13 @@
   "language": "und",
   "publisher_country": "FR",
   "publisher_type": "public-institution",
-  "status": "success",
-  "last_attempt_at": "2026-12-14T05:18:13.476Z",
+  "status": "fail",
+  "last_attempt_at": "2026-12-15T11:40:23.280Z",
   "last_success_at": "2026-12-14T05:18:13.476Z",
   "last_checked_at": "2026-12-14T05:21:02.581Z",
   "record_count": 379,
-  "message": "Validated refresh retains 379 CampusBourses financial-support programme records",
-  "error": null,
-  "attribution": "Source: CampusBourses / Campus France"
+  "message": "Collection failed; last-good data preserved",
+  "error": "Reviewed public application changed",
+  "attribution": "Source: CampusBourses / Campus France",
+  "failure_stage": "access"
 }
