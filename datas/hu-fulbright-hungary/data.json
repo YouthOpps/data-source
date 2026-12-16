@@ -26,8 +26,8 @@
     "created_at": "2026-10-08T17:41:38.476Z",
     "updated_at": "2026-10-08T17:41:38.476Z",
     "first_seen_at": "2026-10-08T17:41:38.476Z",
-    "last_seen_at": "2026-12-15T13:17:30.984Z",
-    "last_checked_at": "2026-12-15T13:17:30.984Z",
+    "last_seen_at": "2026-12-16T23:25:28.645Z",
+    "last_checked_at": "2026-12-16T23:25:28.645Z",
     "status": "open",
     "classification": {
       "method": "publisher-call-html",
@@ -64,8 +64,80 @@
     "created_at": "2026-10-08T17:41:38.476Z",
     "updated_at": "2026-10-08T17:41:38.476Z",
     "first_seen_at": "2026-10-08T17:41:38.476Z",
-    "last_seen_at": "2026-12-15T13:17:30.984Z",
-    "last_checked_at": "2026-12-15T13:17:30.984Z",
+    "last_seen_at": "2026-12-16T23:25:28.645Z",
+    "last_checked_at": "2026-12-16T23:25:28.645Z",
+    "status": "open",
+    "classification": {
+      "method": "publisher-call-html",
+      "status": "classified",
+      "evidence": [
+        "https://fulbright.hu/special-short-term-grants/"
+      ]
+    }
+  },
+  {
+    "id": "527f1b3c7ff1f6a990ea1cfc",
+    "title": "STUDY OF THE U.S. INSTITUTES FOR SECONDARY EDUCATORS (SUSI)",
+    "url": "https://hu.usembassy.gov/susi-secondary-educators/",
+    "source": "hu-fulbright-hungary",
+    "source_url": "https://fulbright.hu/",
+    "published_at": null,
+    "summary": "5 hetes, nyári, intenzív, poszt-graduális program 30-50 éves középiskolai tanároknak és oktatási szakembereknek . A program célja, hogy elmélyítse a résztvevők tudását az USA társadalmáról, kultúrájáról, értékrendjéről és intézményeiről, mindezek kialakulásáról és ezáltal segítse az USA-val kapcsolatos tananyag kialakítását és az oktatás minőségének fejlesztését.",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-01-11",
+    "language": "hu/en",
+    "category": "grants",
+    "categories": [
+      "grants"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "US"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "HU",
+    "created_at": "2026-12-16T23:25:28.645Z",
+    "updated_at": "2026-12-16T23:25:28.645Z",
+    "first_seen_at": "2026-12-16T23:25:28.645Z",
+    "last_seen_at": "2026-12-16T23:25:28.645Z",
+    "last_checked_at": "2026-12-16T23:25:28.645Z",
+    "status": "open",
+    "classification": {
+      "method": "publisher-call-html",
+      "status": "classified",
+      "evidence": [
+        "https://fulbright.hu/special-short-term-grants/"
+      ]
+    }
+  },
+  {
+    "id": "a7b113f53b9804062bad27a8",
+    "title": "STUDY OF THE U.S. INSTITUTES FOR SCHOLARS (SUSI)",
+    "url": "https://hu.usembassy.gov/susi-scholars/",
+    "source": "hu-fulbright-hungary",
+    "source_url": "https://fulbright.hu/",
+    "published_at": null,
+    "summary": "6 hetes, nyári, intenzív, posztgraduális program egyetemi oktatóknak, kutatóknak . A program célja, hogy elmélyítse a résztvevők tudását az USA társadalmáról, kultúrájáról, értékrendjéről és intézményeiről, mindezek kialakulásáról és ezáltal segítse az USA-val kapcsolatos tananyag kialakítását és az oktatás minőségének fejlesztését. Az alábbi témakörökben várjuk a pályázatokat:",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-01-11",
+    "language": "hu/en",
+    "category": "grants",
+    "categories": [
+      "grants"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "US"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "HU",
+    "created_at": "2026-12-16T23:25:28.645Z",
+    "updated_at": "2026-12-16T23:25:28.645Z",
+    "first_seen_at": "2026-12-16T23:25:28.645Z",
+    "last_seen_at": "2026-12-16T23:25:28.645Z",
+    "last_checked_at": "2026-12-16T23:25:28.645Z",
     "status": "open",
     "classification": {
       "method": "publisher-call-html",
@@ -102,8 +174,8 @@
     "created_at": "2026-10-08T17:41:38.476Z",
     "updated_at": "2026-10-08T17:41:38.476Z",
     "first_seen_at": "2026-10-08T17:41:38.476Z",
-    "last_seen_at": "2026-12-15T13:17:30.984Z",
-    "last_checked_at": "2026-12-15T13:17:30.984Z",
+    "last_seen_at": "2026-12-16T23:25:28.645Z",
+    "last_checked_at": "2026-12-16T23:25:28.645Z",
     "status": "open",
     "classification": {
       "method": "publisher-call-html",
@@ -140,8 +212,8 @@
     "created_at": "2026-10-08T17:41:38.476Z",
     "updated_at": "2026-10-08T17:41:38.476Z",
     "first_seen_at": "2026-10-08T17:41:38.476Z",
-    "last_seen_at": "2026-12-15T13:17:30.984Z",
-    "last_checked_at": "2026-12-15T13:17:30.984Z",
+    "last_seen_at": "2026-12-16T23:25:28.645Z",
+    "last_checked_at": "2026-12-16T23:25:28.645Z",
     "status": "open",
     "classification": {
       "method": "publisher-call-html",
