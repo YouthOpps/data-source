@@ -21,8 +21,8 @@
     "created_at": "2026-12-12T00:01:06.729Z",
     "updated_at": "2026-12-12T00:01:06.729Z",
     "first_seen_at": "2026-12-12T00:01:06.729Z",
-    "last_seen_at": "2026-12-15T02:55:35.743Z",
-    "last_checked_at": "2026-12-15T02:55:35.743Z",
+    "last_seen_at": "2026-12-16T02:43:39.789Z",
+    "last_checked_at": "2026-12-16T02:43:39.789Z",
     "source_documents": [
       "https://careers.amd.com/students/",
       "https://careers.amd.com/jobs/104706?lang=en-us"
@@ -50,8 +50,8 @@
     "created_at": "2026-12-05T23:10:30.145Z",
     "updated_at": "2026-12-05T23:10:30.145Z",
     "first_seen_at": "2026-12-05T23:10:30.145Z",
-    "last_seen_at": "2026-12-15T02:55:35.760Z",
-    "last_checked_at": "2026-12-15T02:55:35.760Z",
+    "last_seen_at": "2026-12-16T02:43:39.803Z",
+    "last_checked_at": "2026-12-16T02:43:39.803Z",
     "source_documents": [
       "https://careers.amd.com/students/",
       "https://careers.amd.com/jobs/86514?lang=en-us"
@@ -79,8 +79,8 @@
     "created_at": "2026-12-05T23:10:30.142Z",
     "updated_at": "2026-12-05T23:10:30.142Z",
     "first_seen_at": "2026-12-05T23:10:30.142Z",
-    "last_seen_at": "2026-12-15T02:55:35.758Z",
-    "last_checked_at": "2026-12-15T02:55:35.758Z",
+    "last_seen_at": "2026-12-16T02:43:39.801Z",
+    "last_checked_at": "2026-12-16T02:43:39.801Z",
     "source_documents": [
       "https://careers.amd.com/students/",
       "https://careers.amd.com/jobs/92487?lang=en-us"
@@ -108,8 +108,8 @@
     "created_at": "2026-12-05T23:10:30.139Z",
     "updated_at": "2026-12-05T23:10:30.139Z",
     "first_seen_at": "2026-12-05T23:10:30.139Z",
-    "last_seen_at": "2026-12-15T02:55:35.755Z",
-    "last_checked_at": "2026-12-15T02:55:35.755Z",
+    "last_seen_at": "2026-12-16T02:43:39.799Z",
+    "last_checked_at": "2026-12-16T02:43:39.799Z",
     "source_documents": [
       "https://careers.amd.com/students/",
       "https://careers.amd.com/jobs/92488?lang=en-us"
@@ -137,8 +137,8 @@
     "created_at": "2026-12-05T23:10:30.136Z",
     "updated_at": "2026-12-05T23:10:30.136Z",
     "first_seen_at": "2026-12-05T23:10:30.136Z",
-    "last_seen_at": "2026-12-15T02:55:35.753Z",
-    "last_checked_at": "2026-12-15T02:55:35.753Z",
+    "last_seen_at": "2026-12-16T02:43:39.796Z",
+    "last_checked_at": "2026-12-16T02:43:39.796Z",
     "source_documents": [
       "https://careers.amd.com/students/",
       "https://careers.amd.com/jobs/93676?lang=en-us"
@@ -166,8 +166,8 @@
     "created_at": "2026-12-05T23:10:30.124Z",
     "updated_at": "2026-12-05T23:10:30.124Z",
     "first_seen_at": "2026-12-05T23:10:30.124Z",
-    "last_seen_at": "2026-12-15T02:55:35.745Z",
-    "last_checked_at": "2026-12-15T02:55:35.745Z",
+    "last_seen_at": "2026-12-16T02:43:39.791Z",
+    "last_checked_at": "2026-12-16T02:43:39.791Z",
     "source_documents": [
       "https://careers.amd.com/students/",
       "https://careers.amd.com/jobs/93707?lang=en-us"
@@ -195,8 +195,8 @@
     "created_at": "2026-12-05T23:10:30.133Z",
     "updated_at": "2026-12-05T23:10:30.133Z",
     "first_seen_at": "2026-12-05T23:10:30.133Z",
-    "last_seen_at": "2026-12-15T02:55:35.751Z",
-    "last_checked_at": "2026-12-15T02:55:35.751Z",
+    "last_seen_at": "2026-12-16T02:43:39.794Z",
+    "last_checked_at": "2026-12-16T02:43:39.794Z",
     "source_documents": [
       "https://careers.amd.com/students/",
       "https://careers.amd.com/jobs/94443?lang=en-us"
@@ -224,40 +224,11 @@
     "created_at": "2026-12-05T23:10:30.127Z",
     "updated_at": "2026-12-05T23:10:30.127Z",
     "first_seen_at": "2026-12-05T23:10:30.127Z",
-    "last_seen_at": "2026-12-15T02:55:35.747Z",
-    "last_checked_at": "2026-12-15T02:55:35.747Z",
+    "last_seen_at": "2026-12-16T02:43:39.793Z",
+    "last_checked_at": "2026-12-16T02:43:39.793Z",
     "source_documents": [
       "https://careers.amd.com/students/",
       "https://careers.amd.com/jobs/94683?lang=en-us"
-    ]
-  },
-  {
-    "id": "amd-97349",
-    "source": "amd",
-    "source_url": "https://careers.amd.com/students/",
-    "title": "CPU Design Performance Engineer",
-    "url": "https://careers.amd.com/jobs/97349?lang=en-us",
-    "category": "jobs",
-    "summary": "AMD lists this US vacancy in its student/internship or new-graduate inventory. Check the original listing for qualifications and work-authorization requirements.",
-    "status": "open",
-    "deadline": null,
-    "published_at": "2026-11-10T20:10:00Z",
-    "host_countries": [
-      "US"
-    ],
-    "eligible_countries": [],
-    "location": "Santa Clara, California, United States",
-    "employer": "AMD",
-    "publisher_country": "US",
-    "attribution": "AMD official early-career job listings",
-    "created_at": "2026-12-05T23:10:30.129Z",
-    "updated_at": "2026-12-05T23:10:30.129Z",
-    "first_seen_at": "2026-12-05T23:10:30.129Z",
-    "last_seen_at": "2026-12-15T02:55:35.749Z",
-    "last_checked_at": "2026-12-15T02:55:35.749Z",
-    "source_documents": [
-      "https://careers.amd.com/students/",
-      "https://careers.amd.com/jobs/97349?lang=en-us"
     ]
   }
 ]
