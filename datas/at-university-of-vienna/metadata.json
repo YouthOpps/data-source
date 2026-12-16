@@ -7,11 +7,11 @@
   "publisher_country": "AT",
   "publisher_type": "university",
   "status": "success",
-  "last_attempt_at": "2026-12-16T07:32:00.942Z",
-  "last_success_at": "2026-12-16T07:32:00.942Z",
-  "last_checked_at": "2026-12-16T07:32:00.942Z",
-  "record_count": 5,
-  "message": "Validated refresh retains 5 records",
+  "last_attempt_at": "2026-12-16T22:49:20.216Z",
+  "last_success_at": "2026-12-16T22:49:20.216Z",
+  "last_checked_at": "2026-12-16T22:49:20.216Z",
+  "record_count": 6,
+  "message": "Validated refresh retains 6 records",
   "error": null,
   "attribution": "Source: University of Vienna"
 }
