@@ -8,11 +8,11 @@
   "publisher_country": "AT",
   "publisher_type": "non-profit",
   "status": "success",
-  "last_attempt_at": "2026-12-16T03:49:17.151Z",
-  "last_success_at": "2026-12-16T03:49:17.151Z",
-  "last_checked_at": "2026-12-16T04:03:35.350Z",
-  "record_count": 9,
-  "message": "Validated refresh retains 9 validated Fulbright Austria awards and teaching positions",
+  "last_attempt_at": "2026-12-16T19:00:45.634Z",
+  "last_success_at": "2026-12-16T19:00:45.634Z",
+  "last_checked_at": "2026-12-16T19:15:03.929Z",
+  "record_count": 35,
+  "message": "Validated refresh retains 35 validated Fulbright Austria awards and teaching positions",
   "error": null,
   "attribution": "Fulbright Austria — Austrian-American Educational Commission"
 }

@@ -1,5 +1,44 @@
 [
   {
+    "id": "07f8c548872001b3acef1568",
+    "title": "Fulbright Austria-Graz University of Technology Visiting Professor",
+    "url": "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-graz-university-of-technology-visiting-professor",
+    "source": "at-fulbright-austria",
+    "source_url": "https://www.fulbright.at/programs/in-austria/students/full-time-study-research-grants",
+    "published_at": null,
+    "summary": "Application period: No applications accepted for 2028–29. Funding: €5,000 per month (approx. $5,500; exchange rates may fluctuate) for four months Travel and relocation allowance of €1,000 (approx. $1,100; exchange rates... Eligibility: This award is open to academics and professionals with appropriate terminal degrees, teaching experience, and relevant expertise. All applicants must have... Programme: This award is comprised of a flexible combination of teaching and research activities that entails teaching a minimum of two courses (classes meet once a...",
+    "tags": [],
+    "location": null,
+    "deadline": null,
+    "language": "en",
+    "category": "scholarships",
+    "categories": [
+      "scholarships"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "AT"
+    ],
+    "eligible_countries": [
+      "US"
+    ],
+    "publisher_country": "AT",
+    "created_at": "2026-12-16T19:00:45.634Z",
+    "updated_at": "2026-12-16T19:00:45.634Z",
+    "first_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Fulbright Austria — Austrian-American Educational Commission",
+        "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-graz-university-of-technology-visiting-professor"
+      ]
+    }
+  },
+  {
     "id": "0c7eb3cabca585cf507cba6f",
     "title": "Austrian Fulbright Student Program",
     "url": "https://www.fulbright.at/programs/in-the-usa/students/grant-details/austrian-fulbright-student-program",
@@ -24,8 +63,8 @@
     "created_at": "2026-10-09T09:13:27.104Z",
     "updated_at": "2026-10-14T03:46:14.318Z",
     "first_seen_at": "2026-10-09T09:13:27.104Z",
-    "last_seen_at": "2026-12-16T03:49:17.151Z",
-    "last_checked_at": "2026-12-16T04:03:35.350Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -33,6 +72,45 @@
       "evidence": [
         "Fulbright Austria — Austrian-American Educational Commission",
         "https://www.fulbright.at/programs/in-the-usa/students/grant-details/austrian-fulbright-student-program"
+      ]
+    }
+  },
+  {
+    "id": "118fbd6cee804911a4bb3984",
+    "title": "Fulbright Austria-University of Salzburg Visiting Professor",
+    "url": "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-university-of-salzburg-visiting-professor",
+    "source": "at-fulbright-austria",
+    "source_url": "https://www.fulbright.at/programs/in-austria/students/full-time-study-research-grants",
+    "published_at": null,
+    "summary": "Application period: 15 February–15 September 2027. Funding: €5,000 per month (approx. $5,500; exchange rates may fluctuate) for four months Travel and relocation allowance of €1,000 (approx. $1,100; exchange rates... Eligibility: This teaching and research grant is open to faculty of all academic ranks with a PhD, appropriate teaching experience, and relevant expertise. All... Programme: The University of Salzburg is seeking scholars with interdisciplinary interests and approaches. This award is a flexible combination of teaching and...",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-09-15",
+    "language": "en",
+    "category": "scholarships",
+    "categories": [
+      "scholarships"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "AT"
+    ],
+    "eligible_countries": [
+      "US"
+    ],
+    "publisher_country": "AT",
+    "created_at": "2026-12-16T19:00:45.634Z",
+    "updated_at": "2026-12-16T19:00:45.634Z",
+    "first_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Fulbright Austria — Austrian-American Educational Commission",
+        "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-university-of-salzburg-visiting-professor"
       ]
     }
   },
@@ -61,8 +139,8 @@
     "created_at": "2026-10-09T09:13:27.104Z",
     "updated_at": "2026-10-14T03:46:14.318Z",
     "first_seen_at": "2026-10-09T09:13:27.104Z",
-    "last_seen_at": "2026-12-16T03:49:17.151Z",
-    "last_checked_at": "2026-12-16T04:03:35.350Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -70,6 +148,123 @@
       "evidence": [
         "Fulbright Austria — Austrian-American Educational Commission",
         "https://www.fulbright.at/programs/in-austria/scholars/grant-details/intercountry-lecture-program"
+      ]
+    }
+  },
+  {
+    "id": "19ca9a8adda76c82f4eb790e",
+    "title": "Fulbright Austria-Diplomatic Academy Visiting Professor of International Studies",
+    "url": "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-diplomatic-academy-visiting-professor-of-international-studies",
+    "source": "at-fulbright-austria",
+    "source_url": "https://www.fulbright.at/programs/in-austria/students/full-time-study-research-grants",
+    "published_at": null,
+    "summary": "Application period: 15 February–15 September 2027. Funding: €3,300 per month (approx. $3,600; exchange rates may fluctuate) for five to six months Travel and relocation allowance of €1,000 (approx. $1,100; exchange... Eligibility: This teaching and research grant is open to faculty of all academic ranks with a PhD, appropriate teaching experience, and relevant expertise. All... Programme: This award is a flexible combination of teaching and research activities that entails teaching two classes (a total of nine sessions, 90 minutes for each...",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-09-15",
+    "language": "en",
+    "category": "scholarships",
+    "categories": [
+      "scholarships"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "AT"
+    ],
+    "eligible_countries": [
+      "US"
+    ],
+    "publisher_country": "AT",
+    "created_at": "2026-12-16T19:00:45.634Z",
+    "updated_at": "2026-12-16T19:00:45.634Z",
+    "first_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Fulbright Austria — Austrian-American Educational Commission",
+        "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-diplomatic-academy-visiting-professor-of-international-studies"
+      ]
+    }
+  },
+  {
+    "id": "1c01043276dc188a0c91aed7",
+    "title": "Fulbright Austria-Freud Visiting Lecturer of Psychoanalysis",
+    "url": "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-freud-visiting-lecturer-of-psychoanalysis",
+    "source": "at-fulbright-austria",
+    "source_url": "https://www.fulbright.at/programs/in-austria/students/full-time-study-research-grants",
+    "published_at": null,
+    "summary": "Application period: 15 February–15 September 2027. Funding: €5,000 per month (approx. $5,500; exchange rates may fluctuate) for four months Travel and relocation allowance of €1,000 (approx. $1,100; exchange rates... Eligibility: This teaching and research grant is open to associate and full professors. Applicants should have several years of teaching/lecturing or professional... Programme: Recipients of this award conduct research at the Sigmund Freud Museum in Vienna and teach one course or seminar on a topic related to the research project...",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-09-15",
+    "language": "en",
+    "category": "scholarships",
+    "categories": [
+      "scholarships"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "AT"
+    ],
+    "eligible_countries": [
+      "US"
+    ],
+    "publisher_country": "AT",
+    "created_at": "2026-12-16T19:00:45.634Z",
+    "updated_at": "2026-12-16T19:00:45.634Z",
+    "first_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Fulbright Austria — Austrian-American Educational Commission",
+        "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-freud-visiting-lecturer-of-psychoanalysis"
+      ]
+    }
+  },
+  {
+    "id": "2290dc676348d8eb4cdaada1",
+    "title": "Fulbright Austria-USTP – University of Applied Sciences St. Pölten Visiting Professor",
+    "url": "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-ustp-university-of-applied-sciences-st-poelten-visiting-professor",
+    "source": "at-fulbright-austria",
+    "source_url": "https://www.fulbright.at/programs/in-austria/students/full-time-study-research-grants",
+    "published_at": null,
+    "summary": "Application period: 15 February–15 September 2027. Funding: €5,000 per month (approx. $5,500, exchange rates may fluctuate) for four months Travel and relocation allowance of €1,000 (approx. $1,100; exchange rates... Eligibility: This teaching and research grant is open to faculty of all academic ranks with a PhD or equivalent, appropriate teaching experience, and relevant expertise.... Programme: This award is a flexible combination of teaching and research activities that entails teaching a minimum of two courses (classes meet once a week for 90...",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-09-15",
+    "language": "en",
+    "category": "scholarships",
+    "categories": [
+      "scholarships"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "AT"
+    ],
+    "eligible_countries": [
+      "US"
+    ],
+    "publisher_country": "AT",
+    "created_at": "2026-12-16T19:00:45.634Z",
+    "updated_at": "2026-12-16T19:00:45.634Z",
+    "first_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Fulbright Austria — Austrian-American Educational Commission",
+        "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-ustp-university-of-applied-sciences-st-poelten-visiting-professor"
       ]
     }
   },
@@ -100,8 +295,8 @@
     "created_at": "2026-10-09T09:13:27.104Z",
     "updated_at": "2026-11-17T16:05:26.986Z",
     "first_seen_at": "2026-10-09T09:13:27.104Z",
-    "last_seen_at": "2026-12-16T03:49:17.151Z",
-    "last_checked_at": "2026-12-16T04:03:35.350Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
     "status": "open",
     "classification": {
       "method": "publisher-html",
@@ -109,6 +304,123 @@
       "evidence": [
         "Fulbright Austria — Austrian-American Educational Commission",
         "https://www.fulbright.at/programs/in-the-usa/scholars/grant-details/fulbright-austria-expert-award"
+      ]
+    }
+  },
+  {
+    "id": "29f6bb17de35df546c612afa",
+    "title": "Fulbright Austria-Paracelsus Medical University Visiting Professor",
+    "url": "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-paracelsus-medical-university-visiting-professor",
+    "source": "at-fulbright-austria",
+    "source_url": "https://www.fulbright.at/programs/in-austria/students/full-time-study-research-grants",
+    "published_at": null,
+    "summary": "Application period: 15 February–15 September 2027. Funding: €5,000 per month (approx. $5,500; exchange rates may fluctuate) for four months Travel and relocation allowance of €1,000 (approx. $1,100; exchange rates... Eligibility: This teaching and research grant is open to faculty of all academic ranks with a PhD, appropriate teaching experience, and relevant expertise. Professionals... Programme: This award at Paracelsus Medical Private University (PMU) offers a flexible combination of teaching and research activities that entails teaching at least...",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-09-15",
+    "language": "en",
+    "category": "scholarships",
+    "categories": [
+      "scholarships"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "AT"
+    ],
+    "eligible_countries": [
+      "US"
+    ],
+    "publisher_country": "AT",
+    "created_at": "2026-12-16T19:00:45.634Z",
+    "updated_at": "2026-12-16T19:00:45.634Z",
+    "first_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Fulbright Austria — Austrian-American Educational Commission",
+        "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-paracelsus-medical-university-visiting-professor"
+      ]
+    }
+  },
+  {
+    "id": "2c5aa8089a63406ac7cba549",
+    "title": "Fulbright Austria-IMC Krems Visiting Professor",
+    "url": "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-imc-krems-visiting-professor",
+    "source": "at-fulbright-austria",
+    "source_url": "https://www.fulbright.at/programs/in-austria/students/full-time-study-research-grants",
+    "published_at": null,
+    "summary": "Application period: 15 February–15 September 2027. Funding: €5,000 per month (approx. $5,500; exchange rates may fluctuate) for four months Travel and relocation allowance of €1,000 (approx. $1,100; exchange rates... Eligibility: This teaching and research grant is open to faculty of all academic ranks with a PhD or equivalent, appropriate teaching experience, and relevant expertise.... Programme: This grant offers a flexible combination of teaching and research activities that entail teaching three class sessions (90 minutes each) per week in one of...",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-09-15",
+    "language": "en",
+    "category": "scholarships",
+    "categories": [
+      "scholarships"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "AT"
+    ],
+    "eligible_countries": [
+      "US"
+    ],
+    "publisher_country": "AT",
+    "created_at": "2026-12-16T19:00:45.634Z",
+    "updated_at": "2026-12-16T19:00:45.634Z",
+    "first_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Fulbright Austria — Austrian-American Educational Commission",
+        "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-imc-krems-visiting-professor"
+      ]
+    }
+  },
+  {
+    "id": "3274aeae60c1f40597409c6c",
+    "title": "Fulbright Austria-Botstiber Visiting Professor of Austrian-American Studies in Austria",
+    "url": "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-botstiber-visiting-professor-of-austrian-american-studies-in-austria",
+    "source": "at-fulbright-austria",
+    "source_url": "https://www.fulbright.at/programs/in-austria/students/full-time-study-research-grants",
+    "published_at": null,
+    "summary": "Application period: 15 February–15 September 2027. Funding: $5,000 per month for four months Travel and relocation allowance of €1,000 (approx. $1,100; exchange rates may fluctuate) Eligibility: This teaching and research grant is open to faculty of all academic ranks with a PhD, appropriate teaching experience, and relevant expertise. All... Programme: The purpose of the Fulbright-Botstiber Award in Austrian-American Studies is to promote the understanding of the historical relationship between Austria and...",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-09-15",
+    "language": "en",
+    "category": "scholarships",
+    "categories": [
+      "scholarships"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "AT"
+    ],
+    "eligible_countries": [
+      "US"
+    ],
+    "publisher_country": "AT",
+    "created_at": "2026-12-16T19:00:45.634Z",
+    "updated_at": "2026-12-16T19:00:45.634Z",
+    "first_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Fulbright Austria — Austrian-American Educational Commission",
+        "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-botstiber-visiting-professor-of-austrian-american-studies-in-austria"
       ]
     }
   },
@@ -137,8 +449,8 @@
     "created_at": "2026-10-09T09:13:27.104Z",
     "updated_at": "2026-11-17T16:05:26.986Z",
     "first_seen_at": "2026-10-09T09:13:27.104Z",
-    "last_seen_at": "2026-12-16T03:49:17.151Z",
-    "last_checked_at": "2026-12-16T04:03:35.350Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
     "status": "open",
     "classification": {
       "method": "publisher-html",
@@ -146,6 +458,396 @@
       "evidence": [
         "Fulbright Austria — Austrian-American Educational Commission",
         "https://www.fulbright.at/programs/in-austria/teaching-assistants/grant-details/us-teaching-assistant-program"
+      ]
+    }
+  },
+  {
+    "id": "393b42d3d647ae684820faf2",
+    "title": "Fulbright Austria-Salzburg University of Applied Sciences Visiting Professor",
+    "url": "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-salzburg-university-of-applied-sciences-visiting-professor",
+    "source": "at-fulbright-austria",
+    "source_url": "https://www.fulbright.at/programs/in-austria/students/full-time-study-research-grants",
+    "published_at": null,
+    "summary": "Application period: 15 February–15 September 2027. Funding: €5,000 per month (approx. $5,500; exchange rates may fluctuate) for four months Travel and relocation allowance of €1,000 (approx. $1,100; exchange rates... Eligibility: This teaching and research grant is open to faculty of all academic ranks with a PhD, appropriate teaching experience, and relevant expertise. All... Programme: This award is a flexible combination of teaching and research activities that entails teaching a minimum of two courses (classes meet once a week for 90...",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-09-15",
+    "language": "en",
+    "category": "scholarships",
+    "categories": [
+      "scholarships"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "AT"
+    ],
+    "eligible_countries": [
+      "US"
+    ],
+    "publisher_country": "AT",
+    "created_at": "2026-12-16T19:00:45.634Z",
+    "updated_at": "2026-12-16T19:00:45.634Z",
+    "first_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Fulbright Austria — Austrian-American Educational Commission",
+        "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-salzburg-university-of-applied-sciences-visiting-professor"
+      ]
+    }
+  },
+  {
+    "id": "3e7da52a872eddcbb134d6ed",
+    "title": "Fulbright-Botstiber Visiting Professor of Austrian-American Studies in the United States",
+    "url": "https://www.fulbright.at/programs/in-the-usa/scholars/grant-details/fulbright-botstiber-visiting-professor-of-austrian-american-studies-in-the-united-states",
+    "source": "at-fulbright-austria",
+    "source_url": "https://www.fulbright.at/programs/in-austria/students/full-time-study-research-grants",
+    "published_at": null,
+    "summary": "Application period: 15 February–30 October 2027. Funding: $5,000 per month for 4 months Travel and relocation allowance of €1,500 J-1 visa for exchange visitors (please note that J-1 visa holders in the... Eligibility: This award is open to faculty of all academic ranks with a PhD or equivalent, appropriate teaching experience, and relevant expertise. All applicants must... Programme: The purpose of the Fulbright-Botstiber Award in Austrian-American Studies in the United States is to promote the understanding of the historical...",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-10-30",
+    "language": "en",
+    "category": "scholarships",
+    "categories": [
+      "scholarships"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "US"
+    ],
+    "eligible_countries": [
+      "AT"
+    ],
+    "publisher_country": "AT",
+    "created_at": "2026-12-16T19:00:45.634Z",
+    "updated_at": "2026-12-16T19:00:45.634Z",
+    "first_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Fulbright Austria — Austrian-American Educational Commission",
+        "https://www.fulbright.at/programs/in-the-usa/scholars/grant-details/fulbright-botstiber-visiting-professor-of-austrian-american-studies-in-the-united-states"
+      ]
+    }
+  },
+  {
+    "id": "45b207c4197e8a19180455f1",
+    "title": "Fulbright Austria-MCI | The Entrepreneurial School® Visiting Professor",
+    "url": "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-mci-the-entrepreneurial-schoolr-visiting-professor",
+    "source": "at-fulbright-austria",
+    "source_url": "https://www.fulbright.at/programs/in-austria/students/full-time-study-research-grants",
+    "published_at": null,
+    "summary": "Application period: 15 February–15 September 2027. Funding: €5,000 per month (approx. $5,500; exchange rates may fluctuate) for four months Travel and relocation allowance of €1,000 (approx. $1,100; exchange rates... Eligibility: This teaching and research grant is open to faculty of all academic ranks with a PhD, appropriate teaching experience, and relevant expertise. All... Programme: MCI | The Entrepreneurial School® is interested in establishing ongoing collaborations with the scholar's US institution and anticipates that the visiting...",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-09-15",
+    "language": "en",
+    "category": "scholarships",
+    "categories": [
+      "scholarships"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "AT"
+    ],
+    "eligible_countries": [
+      "US"
+    ],
+    "publisher_country": "AT",
+    "created_at": "2026-12-16T19:00:45.634Z",
+    "updated_at": "2026-12-16T19:00:45.634Z",
+    "first_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Fulbright Austria — Austrian-American Educational Commission",
+        "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-mci-the-entrepreneurial-schoolr-visiting-professor"
+      ]
+    }
+  },
+  {
+    "id": "4c60a12d70e930423ba4a04a",
+    "title": "Fulbright Austria-TU Wien Visiting Professor",
+    "url": "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-tu-wien-visiting-professor",
+    "source": "at-fulbright-austria",
+    "source_url": "https://www.fulbright.at/programs/in-austria/students/full-time-study-research-grants",
+    "published_at": null,
+    "summary": "Application period: 15 February–15 September 2027. Funding: €5,000 per month (approx. $5,500; exchange rates may fluctuate) for four months Travel and relocation allowance of €1,000 (approx. $1,100; exchange rates... Eligibility: This teaching and research grant is open to faculty of all academic ranks with a PhD, appropriate teaching experience, and relevant expertise. Professionals... Programme: This award at TU Wien offers a flexible combination of teaching and research activities that entails teaching a minimum of two class sessions (90 minutes...",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-09-15",
+    "language": "en",
+    "category": "scholarships",
+    "categories": [
+      "scholarships"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "AT"
+    ],
+    "eligible_countries": [
+      "US"
+    ],
+    "publisher_country": "AT",
+    "created_at": "2026-12-16T19:00:45.634Z",
+    "updated_at": "2026-12-16T19:00:45.634Z",
+    "first_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Fulbright Austria — Austrian-American Educational Commission",
+        "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-tu-wien-visiting-professor"
+      ]
+    }
+  },
+  {
+    "id": "50097eb320d5d87d75ef1e87",
+    "title": "Fulbright Austria-FH Joanneum University of Applied Sciences Graz Visiting Professor",
+    "url": "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-fh-joanneum-university-of-applied-sciences-graz-visiting-professor",
+    "source": "at-fulbright-austria",
+    "source_url": "https://www.fulbright.at/programs/in-austria/students/full-time-study-research-grants",
+    "published_at": null,
+    "summary": "Application period: 15 February–15 September 2027. Funding: €5,000 per month (approx. $5,500; exchange rates may fluctuate) for four months Travel and relocation allowance of €1,000 (approx. $1,100; exchange rates... Eligibility: This teaching and research grant is open to faculty of all academic ranks with a PhD, appropriate teaching experience, and relevant expertise. All... Programme: This award is a flexible combination of teaching and research activities that entails teaching a minimum of two courses (classes meet once a week for 90...",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-09-15",
+    "language": "en",
+    "category": "scholarships",
+    "categories": [
+      "scholarships"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "AT"
+    ],
+    "eligible_countries": [
+      "US"
+    ],
+    "publisher_country": "AT",
+    "created_at": "2026-12-16T19:00:45.634Z",
+    "updated_at": "2026-12-16T19:00:45.634Z",
+    "first_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Fulbright Austria — Austrian-American Educational Commission",
+        "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-fh-joanneum-university-of-applied-sciences-graz-visiting-professor"
+      ]
+    }
+  },
+  {
+    "id": "6fc66add8b4e8e9e8e46ca48",
+    "title": "Fulbright Grants for Teaching, Research, Career Development, or Institutional Collaboration",
+    "url": "https://www.fulbright.at/programs/in-the-usa/scholars/grant-details/fulbright-grants-for-teaching-research-career-development-or-institutional-collaboration",
+    "source": "at-fulbright-austria",
+    "source_url": "https://www.fulbright.at/programs/in-austria/students/full-time-study-research-grants",
+    "published_at": null,
+    "summary": "Application period: 15 February–30 October 2027. Funding: $4,000 per month for 3–4 months Travel and relocation allowance of €1,500 J-1 visa for exchange visitors (please note that J-1 visa holders in the... Eligibility: This award is open to faculty of all academic ranks with a PhD or equivalent, appropriate teaching experience, and relevant expertise. All applicants must... Programme: The Fulbright Grants for Teaching, Research, Career Development, or Institutional Collaboration grants allow highly qualified Austrian academics to visit US...",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-10-30",
+    "language": "en",
+    "category": "scholarships",
+    "categories": [
+      "scholarships"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "US"
+    ],
+    "eligible_countries": [
+      "AT"
+    ],
+    "publisher_country": "AT",
+    "created_at": "2026-12-16T19:00:45.634Z",
+    "updated_at": "2026-12-16T19:00:45.634Z",
+    "first_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Fulbright Austria — Austrian-American Educational Commission",
+        "https://www.fulbright.at/programs/in-the-usa/scholars/grant-details/fulbright-grants-for-teaching-research-career-development-or-institutional-collaboration"
+      ]
+    }
+  },
+  {
+    "id": "722d1c5220ce7dc04db123dc",
+    "title": "Fulbright Austria-ifk Senior Fellow in Cultural Studies",
+    "url": "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-ifk-senior-fellow-in-cultural-studies",
+    "source": "at-fulbright-austria",
+    "source_url": "https://www.fulbright.at/programs/in-austria/students/full-time-study-research-grants",
+    "published_at": null,
+    "summary": "Application period: 15 February–15 September 2027. Funding: €5,000 (approx. $5,500; exchange rates may fluctuate) for four months Travel and relocation allowance of €1,000 (approx. $1,100; exchange rates may fluctuate) Eligibility: This research grant is open to faculty of all academic ranks with a PhD, appropriate teaching experience, and relevant expertise. All applicants must have... Programme: Recipients of this grant conduct research at the International Research Center for Cultural Studies (University of Art and Design-Linz in Vienna, or ifk)....",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-09-15",
+    "language": "en",
+    "category": "scholarships",
+    "categories": [
+      "scholarships"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "AT"
+    ],
+    "eligible_countries": [
+      "US"
+    ],
+    "publisher_country": "AT",
+    "created_at": "2026-12-16T19:00:45.634Z",
+    "updated_at": "2026-12-16T19:00:45.634Z",
+    "first_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Fulbright Austria — Austrian-American Educational Commission",
+        "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-ifk-senior-fellow-in-cultural-studies"
+      ]
+    }
+  },
+  {
+    "id": "7d5c291e496373b81ab729d4",
+    "title": "Fulbright Austria-University of Klagenfurt Visiting Professor",
+    "url": "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-university-of-klagenfurt-visiting-professor",
+    "source": "at-fulbright-austria",
+    "source_url": "https://www.fulbright.at/programs/in-austria/students/full-time-study-research-grants",
+    "published_at": null,
+    "summary": "Application period: 15 February–15 September 2027. Funding: €5,000 per month (approx. $5,500; exchange rates may fluctuate) for four months Travel and relocation allowance of €1,000 (approx. $1,100; exchange rates... Eligibility: This award is open to faculty of all academic ranks with a PhD, appropriate teaching experience, and relevant expertise. All applicants must have US... Programme: The University of Klagenfurt (Alpen-Adria-Universität Klagenfurt) is interested in scholars who seek to contribute to the university-wide priority research...",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-09-15",
+    "language": "en",
+    "category": "scholarships",
+    "categories": [
+      "scholarships"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "AT"
+    ],
+    "eligible_countries": [
+      "US"
+    ],
+    "publisher_country": "AT",
+    "created_at": "2026-12-16T19:00:45.634Z",
+    "updated_at": "2026-12-16T19:00:45.634Z",
+    "first_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Fulbright Austria — Austrian-American Educational Commission",
+        "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-university-of-klagenfurt-visiting-professor"
+      ]
+    }
+  },
+  {
+    "id": "81c668fc5fb2eac7d36f5793",
+    "title": "Fulbright Austria-University of Innsbruck Visiting Professor",
+    "url": "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-university-of-innsbruck-visiting-professor",
+    "source": "at-fulbright-austria",
+    "source_url": "https://www.fulbright.at/programs/in-austria/students/full-time-study-research-grants",
+    "published_at": null,
+    "summary": "Application period: 15 February–15 September 2027. Funding: €5,000 per month (approx. $5,500; exchange rates may fluctuate) for four months Travel and relocation allowance of €1,000 (approx. $1,100; exchange rates... Eligibility: This teaching and research grant is open to faculty of all academic ranks with a PhD, appropriate teaching experience and relevant expertise. Professionals... Programme: This award at the University of Innsbruck offers a flexible combination of teaching and research activities that entails teaching at least two courses...",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-09-15",
+    "language": "en",
+    "category": "scholarships",
+    "categories": [
+      "scholarships"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "AT"
+    ],
+    "eligible_countries": [
+      "US"
+    ],
+    "publisher_country": "AT",
+    "created_at": "2026-12-16T19:00:45.634Z",
+    "updated_at": "2026-12-16T19:00:45.634Z",
+    "first_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Fulbright Austria — Austrian-American Educational Commission",
+        "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-university-of-innsbruck-visiting-professor"
+      ]
+    }
+  },
+  {
+    "id": "89f1a6819da058739ebc017e",
+    "title": "Fulbright Austria-University of Applied Sciences Burgenland Visiting Professor",
+    "url": "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-university-of-applied-sciences-burgenland-visiting-professor",
+    "source": "at-fulbright-austria",
+    "source_url": "https://www.fulbright.at/programs/in-austria/students/full-time-study-research-grants",
+    "published_at": null,
+    "summary": "Application period: 15 February–15 September 2027. Funding: €5,000 per month (approx. $5,500; exchange rates may fluctuate) for four months Travel and relocation allowance of €1,000 (approx. $1,100; exchange rates... Eligibility: This teaching and research grant is open to faculty of all academic ranks with a PhD, appropriate teaching experience, and relevant expertise. All... Programme: This award is a flexible combination of teaching and research activities that entails teaching a minimum of two class sessions (90 minutes each) per week in...",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-09-15",
+    "language": "en",
+    "category": "scholarships",
+    "categories": [
+      "scholarships"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "AT"
+    ],
+    "eligible_countries": [
+      "US"
+    ],
+    "publisher_country": "AT",
+    "created_at": "2026-12-16T19:00:45.634Z",
+    "updated_at": "2026-12-16T19:00:45.634Z",
+    "first_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Fulbright Austria — Austrian-American Educational Commission",
+        "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-university-of-applied-sciences-burgenland-visiting-professor"
       ]
     }
   },
@@ -174,8 +876,8 @@
     "created_at": "2026-10-09T09:13:27.104Z",
     "updated_at": "2026-10-14T03:46:14.318Z",
     "first_seen_at": "2026-10-09T09:13:27.104Z",
-    "last_seen_at": "2026-12-16T03:49:17.151Z",
-    "last_checked_at": "2026-12-16T04:03:35.350Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -183,45 +885,6 @@
       "evidence": [
         "Fulbright Austria — Austrian-American Educational Commission",
         "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-specialist-program"
-      ]
-    }
-  },
-  {
-    "id": "9a22040bd7d9dd69901b4ee8",
-    "title": "Fulbright-St. Pölten University of Applied Sciences Visiting Professor",
-    "url": "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-st-poelten-university-of-applied-sciences-visiting-professor",
-    "source": "at-fulbright-austria",
-    "source_url": "https://www.fulbright.at/programs/in-austria/students/full-time-study-research-grants",
-    "published_at": null,
-    "summary": "Application period: No applications accepted for 2027–28. Funding: €5,000 per month (approx. $5,500, exchange rates may fluctuate) for four months Travel and relocation allowance of €1,000 (approx. $1,100; exchange rates... Eligibility: This teaching and research grant is open to faculty of all academic ranks with a PhD or equivalent, appropriate teaching experience, and relevant expertise.... Programme: This award is a flexible combination of teaching and research activities that entails teaching a minimum of two courses (classes meet once a week for 90...",
-    "tags": [],
-    "location": null,
-    "deadline": null,
-    "language": "en",
-    "category": "scholarships",
-    "categories": [
-      "scholarships"
-    ],
-    "kind": "opportunity",
-    "host_countries": [
-      "AT"
-    ],
-    "eligible_countries": [
-      "US"
-    ],
-    "publisher_country": "AT",
-    "created_at": "2026-10-09T09:13:27.104Z",
-    "updated_at": "2026-10-14T03:46:14.318Z",
-    "first_seen_at": "2026-10-09T09:13:27.104Z",
-    "last_seen_at": "2026-12-16T03:49:17.151Z",
-    "last_checked_at": "2026-12-16T04:03:35.350Z",
-    "status": "unknown",
-    "classification": {
-      "method": "publisher-html",
-      "status": "classified",
-      "evidence": [
-        "Fulbright Austria — Austrian-American Educational Commission",
-        "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-st-poelten-university-of-applied-sciences-visiting-professor"
       ]
     }
   },
@@ -250,8 +913,8 @@
     "created_at": "2026-10-09T09:13:27.104Z",
     "updated_at": "2026-11-17T16:05:26.986Z",
     "first_seen_at": "2026-10-09T09:13:27.104Z",
-    "last_seen_at": "2026-12-16T03:49:17.151Z",
-    "last_checked_at": "2026-12-16T04:03:35.350Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
     "status": "open",
     "classification": {
       "method": "publisher-html",
@@ -263,13 +926,13 @@
     }
   },
   {
-    "id": "a59c00372926b2904f4b4712",
-    "title": "Fulbright-University of Graz Visiting Professor in Humanities",
-    "url": "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-university-of-graz-visiting-professor-in-humanities",
+    "id": "9ba2ed4fba287c697a77b679",
+    "title": "Fulbright Austria-University of Vienna Visiting Professor of Social Sciences",
+    "url": "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-university-of-vienna-visiting-professor-of-social-sciences",
     "source": "at-fulbright-austria",
     "source_url": "https://www.fulbright.at/programs/in-austria/students/full-time-study-research-grants",
     "published_at": null,
-    "summary": "Application period: No applications accepted for 2027–28. Funding: €5,000 per month (approx. $5,500; exchange rates may fluctuate) for four months Travel and relocation allowance of €1,000 (approx. $1,100; exchange rates... Eligibility: This teaching and research grant is open to faculty of all academic ranks with a PhD, appropriate teaching experience, and relevant expertise. All... Programme: The University of Graz Faculty of Humanities is interested in applicants with an interdisciplinary approach to cultural studies. This award offers a...",
+    "summary": "Application period: No applications accepted for 2028–29. Funding: €5,000 per month (approx. $5,500; exchange rates may fluctuate) for four months Travel and relocation allowance of €1,000 (approx. $1,100; exchange rates... Eligibility: This teaching and research grant is open to faculty of all academic ranks with a PhD, appropriate teaching experience, and relevant expertise. All... Programme: This Fulbright grant for the Faculty of Social Sciences at the University of Vienna is a flexible combination of teaching and research activities that...",
     "tags": [],
     "location": null,
     "deadline": null,
@@ -286,18 +949,18 @@
       "US"
     ],
     "publisher_country": "AT",
-    "created_at": "2026-10-09T09:13:27.104Z",
-    "updated_at": "2026-10-14T03:46:14.318Z",
-    "first_seen_at": "2026-10-09T09:13:27.104Z",
-    "last_seen_at": "2026-12-16T03:49:17.151Z",
-    "last_checked_at": "2026-12-16T04:03:35.350Z",
+    "created_at": "2026-12-16T19:00:45.634Z",
+    "updated_at": "2026-12-16T19:00:45.634Z",
+    "first_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
       "status": "classified",
       "evidence": [
         "Fulbright Austria — Austrian-American Educational Commission",
-        "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-university-of-graz-visiting-professor-in-humanities"
+        "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-university-of-vienna-visiting-professor-of-social-sciences"
       ]
     }
   },
@@ -326,8 +989,8 @@
     "created_at": "2026-10-09T09:13:27.104Z",
     "updated_at": "2026-10-14T03:46:14.318Z",
     "first_seen_at": "2026-10-09T09:13:27.104Z",
-    "last_seen_at": "2026-12-16T03:49:17.151Z",
-    "last_checked_at": "2026-12-16T04:03:35.350Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
     "status": "open",
     "classification": {
       "method": "publisher-html",
@@ -335,6 +998,357 @@
       "evidence": [
         "Fulbright Austria — Austrian-American Educational Commission",
         "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-specialist-program"
+      ]
+    }
+  },
+  {
+    "id": "b2428b0e22d0792bb3db7770",
+    "title": "Fulbright Austria-University of Graz Visiting Professor in Humanities",
+    "url": "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-university-of-graz-visiting-professor-in-humanities",
+    "source": "at-fulbright-austria",
+    "source_url": "https://www.fulbright.at/programs/in-austria/students/full-time-study-research-grants",
+    "published_at": null,
+    "summary": "Application period: No applications accepted for 2028–29. Funding: €5,000 per month (approx. $5,500; exchange rates may fluctuate) for four months Travel and relocation allowance of €1,000 (approx. $1,100; exchange rates... Eligibility: This teaching and research grant is open to faculty of all academic ranks with a PhD, appropriate teaching experience, and relevant expertise. All... Programme: The University of Graz Faculty of Humanities is interested in applicants with an interdisciplinary approach to cultural studies. This award offers a...",
+    "tags": [],
+    "location": null,
+    "deadline": null,
+    "language": "en",
+    "category": "scholarships",
+    "categories": [
+      "scholarships"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "AT"
+    ],
+    "eligible_countries": [
+      "US"
+    ],
+    "publisher_country": "AT",
+    "created_at": "2026-12-16T19:00:45.634Z",
+    "updated_at": "2026-12-16T19:00:45.634Z",
+    "first_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Fulbright Austria — Austrian-American Educational Commission",
+        "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-university-of-graz-visiting-professor-in-humanities"
+      ]
+    }
+  },
+  {
+    "id": "b329d41179cc3e89694fc15e",
+    "title": "American Studies (Lecturing Award)",
+    "url": "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-visiting-lecturer-of-american-studies",
+    "source": "at-fulbright-austria",
+    "source_url": "https://www.fulbright.at/programs/in-austria/students/full-time-study-research-grants",
+    "published_at": null,
+    "summary": "Application period: 15 February–15 September 2027. Funding: €5,000 per month (approx. $5,500; exchange rates may fluctuate) for four months Travel and relocation allowance of €1,000 (approx. $1,100; exchange rates... Eligibility: This teaching and research grant is open to faculty of all academic ranks with a PhD, appropriate teaching experience, and relevant expertise. All... Programme: American studies—understood as the interdisciplinary study of American culture, history, and society—embraces different disciplines, methodologies, and...",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-09-15",
+    "language": "en",
+    "category": "scholarships",
+    "categories": [
+      "scholarships"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "AT"
+    ],
+    "eligible_countries": [
+      "US"
+    ],
+    "publisher_country": "AT",
+    "created_at": "2026-12-16T19:00:45.634Z",
+    "updated_at": "2026-12-16T19:00:45.634Z",
+    "first_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Fulbright Austria — Austrian-American Educational Commission",
+        "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-visiting-lecturer-of-american-studies"
+      ]
+    }
+  },
+  {
+    "id": "c40a675bafc2f924366d3968",
+    "title": "Fulbright Austria-BOKU University Visiting Professor",
+    "url": "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-boku-university-visiting-professor",
+    "source": "at-fulbright-austria",
+    "source_url": "https://www.fulbright.at/programs/in-austria/students/full-time-study-research-grants",
+    "published_at": null,
+    "summary": "Application period: 15 February–15 September 2027. Funding: €5,000 per month (approx. $5,500; exchange rates may fluctuate) for four months Travel and relocation allowance of €1,000 (approx. $1,100; exchange rates... Eligibility: This teaching and research grant is open to associate professors and full professors and to researchers with equivalent qualifications, appropriate teaching... Programme: BOKU University is seeking a visiting professor who will engage in coursework related to their field of specialization. This award is a flexible combination...",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-09-15",
+    "language": "en",
+    "category": "scholarships",
+    "categories": [
+      "scholarships"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "AT"
+    ],
+    "eligible_countries": [
+      "US"
+    ],
+    "publisher_country": "AT",
+    "created_at": "2026-12-16T19:00:45.634Z",
+    "updated_at": "2026-12-16T19:00:45.634Z",
+    "first_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Fulbright Austria — Austrian-American Educational Commission",
+        "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-boku-university-visiting-professor"
+      ]
+    }
+  },
+  {
+    "id": "ca73ef592a9b4ddcb9228049",
+    "title": "Fulbright Austria-WU (Vienna University of Economics and Business) Visiting Professor",
+    "url": "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-wu-vienna-university-of-economics-and-business-visiting-professor",
+    "source": "at-fulbright-austria",
+    "source_url": "https://www.fulbright.at/programs/in-austria/students/full-time-study-research-grants",
+    "published_at": null,
+    "summary": "Application period: 15 February–15 September 2027. Funding: €5,000 per month (approx. $5,500; exchange rates may fluctuate) for four months Travel and relocation allowance of €1,000 (approx. $1,100; exchange rates... Eligibility: This teaching and research grant is open to senior academics with a PhD, appropriate teaching experience, and relevant expertise. All applicants must have... Programme: The Vienna University of Economics and Business (WU) is seeking scholars with interdisciplinary interests and approaches. This grant entails a flexible...",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-09-15",
+    "language": "en",
+    "category": "scholarships",
+    "categories": [
+      "scholarships"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "AT"
+    ],
+    "eligible_countries": [
+      "US"
+    ],
+    "publisher_country": "AT",
+    "created_at": "2026-12-16T19:00:45.634Z",
+    "updated_at": "2026-12-16T19:00:45.634Z",
+    "first_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Fulbright Austria — Austrian-American Educational Commission",
+        "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-wu-vienna-university-of-economics-and-business-visiting-professor"
+      ]
+    }
+  },
+  {
+    "id": "cc88f75affe1ae97ce1cbef5",
+    "title": "Fulbright Austria-Medical University of Innsbruck Visiting Professor",
+    "url": "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-medical-university-of-innsbruck-visiting-professor",
+    "source": "at-fulbright-austria",
+    "source_url": "https://www.fulbright.at/programs/in-austria/students/full-time-study-research-grants",
+    "published_at": null,
+    "summary": "Application period: 15 February–15 September 2027. Funding: €5,000 per month (approx. $5,500; exchange rates may fluctuate) for four months Travel and relocation allowance of €1,000 (approx. $1,100; exchange rates... Eligibility: This teaching and research grant is open to faculty of all academic ranks with a PhD, appropriate teaching experience, and relevant expertise. Professionals... Programme: This award at the Medical University of Innsbruck offers a flexible combination of teaching and research activities that entails teaching at least two...",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-09-15",
+    "language": "en",
+    "category": "scholarships",
+    "categories": [
+      "scholarships"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "AT"
+    ],
+    "eligible_countries": [
+      "US"
+    ],
+    "publisher_country": "AT",
+    "created_at": "2026-12-16T19:00:45.634Z",
+    "updated_at": "2026-12-16T19:00:45.634Z",
+    "first_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Fulbright Austria — Austrian-American Educational Commission",
+        "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-medical-university-of-innsbruck-visiting-professor"
+      ]
+    }
+  },
+  {
+    "id": "d7eafadcf729d7dc27ab3058",
+    "title": "Fulbright Visiting Professor at the University of Minnesota (Social Sciences, Humanities, or Fine Arts)",
+    "url": "https://www.fulbright.at/programs/in-the-usa/scholars/grant-details/fulbright-visiting-professor-at-the-university-of-minnesota-social-sciences-humanities-or-fine-arts",
+    "source": "at-fulbright-austria",
+    "source_url": "https://www.fulbright.at/programs/in-austria/students/full-time-study-research-grants",
+    "published_at": null,
+    "summary": "Application period: 15 February–30 October 2027. Funding: $2,500 monthly maintenance grant for 3–4 months $10,000 gross salary from the University of Minnesota $5,000 (gross) university subsidy for housing and... Eligibility: This award is open to faculty of all academic ranks with a PhD or equivalent, appropriate teaching experience, and relevant expertise. All applicants must... Programme: The University of Minnesota welcomes applications for the Fulbright visiting professorship from Austrian scholars in the social sciences, humanities, and...",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-10-30",
+    "language": "en",
+    "category": "scholarships",
+    "categories": [
+      "scholarships"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "US"
+    ],
+    "eligible_countries": [
+      "AT"
+    ],
+    "publisher_country": "AT",
+    "created_at": "2026-12-16T19:00:45.634Z",
+    "updated_at": "2026-12-16T19:00:45.634Z",
+    "first_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Fulbright Austria — Austrian-American Educational Commission",
+        "https://www.fulbright.at/programs/in-the-usa/scholars/grant-details/fulbright-visiting-professor-at-the-university-of-minnesota-social-sciences-humanities-or-fine-arts"
+      ]
+    }
+  },
+  {
+    "id": "e10711c5daf734023f05b171",
+    "title": "Fulbright Austria-Academy of Fine Arts Vienna Visiting Professor",
+    "url": "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-academy-of-fine-arts-vienna-visiting-professor",
+    "source": "at-fulbright-austria",
+    "source_url": "https://www.fulbright.at/programs/in-austria/students/full-time-study-research-grants",
+    "published_at": null,
+    "summary": "Application period: 15 February–15 September 2027. Funding: €5,000 per month (approx. $5,500; exchange rates may fluctuate) for four months Travel and relocation allowance of €1,000 (approx. $1,100; exchange rates... Eligibility: This teaching and research grant is open to faculty of all academic ranks with a PhD, appropriate teaching experience, and relevant expertise. Professionals... Programme: This award is comprised of a flexible combination of teaching and research activities that entails teaching a minimum of two courses (classes meet once a...",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-09-15",
+    "language": "en",
+    "category": "scholarships",
+    "categories": [
+      "scholarships"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "AT"
+    ],
+    "eligible_countries": [
+      "US"
+    ],
+    "publisher_country": "AT",
+    "created_at": "2026-12-16T19:00:45.634Z",
+    "updated_at": "2026-12-16T19:00:45.634Z",
+    "first_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Fulbright Austria — Austrian-American Educational Commission",
+        "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-academy-of-fine-arts-vienna-visiting-professor"
+      ]
+    }
+  },
+  {
+    "id": "e54b50dacfd4eb014e4a83d2",
+    "title": "Fulbright Austria-Johannes Kepler University Linz Visiting Professor",
+    "url": "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-johannes-kepler-university-linz-visiting-professor",
+    "source": "at-fulbright-austria",
+    "source_url": "https://www.fulbright.at/programs/in-austria/students/full-time-study-research-grants",
+    "published_at": null,
+    "summary": "Application period: 15 February–15 September 2027. Funding: €5,000 per month (approx. $5,500; exchange rates may fluctuate) for four months Travel and relocation allowance of €1,000 (approx. $1,100; exchange rates... Eligibility: This award is open to faculty of all academic ranks with a PhD, appropriate teaching experience, and relevant expertise. All applicants must have US... Programme: This award is a flexible combination of teaching and research activities that entails at least two class sessions (90 minutes each) and may include advising...",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-09-15",
+    "language": "en",
+    "category": "scholarships",
+    "categories": [
+      "scholarships"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "AT"
+    ],
+    "eligible_countries": [
+      "US"
+    ],
+    "publisher_country": "AT",
+    "created_at": "2026-12-16T19:00:45.634Z",
+    "updated_at": "2026-12-16T19:00:45.634Z",
+    "first_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Fulbright Austria — Austrian-American Educational Commission",
+        "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-johannes-kepler-university-linz-visiting-professor"
+      ]
+    }
+  },
+  {
+    "id": "ecb68ffd8a07c2d8ada0d63b",
+    "title": "Fulbright Austria-NAWI Graz Visiting Professor",
+    "url": "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-nawi-graz-visiting-professor",
+    "source": "at-fulbright-austria",
+    "source_url": "https://www.fulbright.at/programs/in-austria/students/full-time-study-research-grants",
+    "published_at": null,
+    "summary": "Application period: 15 February–15 September 2027. Funding: €5,000 per month (approx. $5,500; exchange rates may fluctuate) for four months Travel and relocation allowance of €1,000 (approx. $1,100; exchange rates... Eligibility: This teaching and research grant is open to faculty of all academic ranks with a PhD, appropriate teaching experience, and relevant expertise. Professionals... Programme: This grant consists of a flexible combination of teaching, advising students, and collaborative research that entails teaching two courses (classes meet...",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-09-15",
+    "language": "en",
+    "category": "scholarships",
+    "categories": [
+      "scholarships"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "AT"
+    ],
+    "eligible_countries": [
+      "US"
+    ],
+    "publisher_country": "AT",
+    "created_at": "2026-12-16T19:00:45.634Z",
+    "updated_at": "2026-12-16T19:00:45.634Z",
+    "first_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_seen_at": "2026-12-16T19:00:45.634Z",
+    "last_checked_at": "2026-12-16T19:15:03.929Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Fulbright Austria — Austrian-American Educational Commission",
+        "https://www.fulbright.at/programs/in-austria/scholars/grant-details/fulbright-austria-nawi-graz-visiting-professor"
       ]
     }
   }
