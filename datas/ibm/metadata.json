@@ -9,9 +9,9 @@
   "publisher_type": "company",
   "attribution": "IBM https://www.ibm.com/ ; original factual programme summaries and direct official links",
   "status": "success",
-  "last_attempt_at": "2026-12-16T06:47:09.808Z",
-  "last_success_at": "2026-12-16T06:47:09.808Z",
-  "last_checked_at": "2026-12-16T06:52:05.948Z",
+  "last_attempt_at": "2026-12-16T21:54:56.087Z",
+  "last_success_at": "2026-12-16T21:54:56.087Z",
+  "last_checked_at": "2026-12-16T21:59:37.404Z",
   "record_count": 5,
   "message": "Validated refresh retains 5 IBM programme records",
   "error": null
