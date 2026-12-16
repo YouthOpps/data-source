@@ -23,8 +23,8 @@
     "created_at": "2026-12-11T22:25:17.947Z",
     "updated_at": "2026-12-11T22:25:17.947Z",
     "first_seen_at": "2026-12-11T22:25:17.947Z",
-    "last_seen_at": "2026-12-11T22:25:17.947Z",
-    "last_checked_at": "2026-12-11T22:25:17.947Z",
+    "last_seen_at": "2026-12-16T01:33:50.371Z",
+    "last_checked_at": "2026-12-16T01:33:50.371Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-native-listing-type",
@@ -62,8 +62,8 @@
     "created_at": "2026-12-11T22:25:17.947Z",
     "updated_at": "2026-12-11T22:25:17.947Z",
     "first_seen_at": "2026-12-11T22:25:17.947Z",
-    "last_seen_at": "2026-12-11T22:25:17.947Z",
-    "last_checked_at": "2026-12-11T22:25:17.947Z",
+    "last_seen_at": "2026-12-16T01:33:50.371Z",
+    "last_checked_at": "2026-12-16T01:33:50.371Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-native-listing-type",
@@ -72,45 +72,6 @@
         "Native listing type: volunteering-try",
         "Publisher detail: https://youthforeurope.eu/project/international-volunteering-for-community-development-in-india-3/",
         "Application Closing Date (day/month/year): 01/06/2027"
-      ]
-    }
-  },
-  {
-    "id": "youth-for-europe-98622",
-    "title": "Public Health & Hygiene Awareness",
-    "url": "https://youthforeurope.eu/project/public-health-hygiene-awareness-3/",
-    "source": "youth-for-europe",
-    "source_url": "https://youthforeurope.eu/explore/?type=general&sort=latest",
-    "published_at": "2026-11-12T07:37:27+00:00",
-    "summary": "",
-    "attribution": "Youth for Europe / Associazione Joint",
-    "tags": [],
-    "location": "Gurgaon, Haryana, India",
-    "deadline": "2027-06-30",
-    "language": "en",
-    "category": "volunteering",
-    "categories": [
-      "volunteering"
-    ],
-    "kind": "opportunity",
-    "host_countries": [
-      "IN"
-    ],
-    "eligible_countries": [],
-    "publisher_country": null,
-    "created_at": "2026-11-17T23:40:29.555Z",
-    "updated_at": "2026-11-17T23:40:29.555Z",
-    "first_seen_at": "2026-11-17T23:40:29.555Z",
-    "last_seen_at": "2026-12-11T22:25:17.947Z",
-    "last_checked_at": "2026-12-11T22:25:17.947Z",
-    "status": "unknown",
-    "classification": {
-      "method": "publisher-native-listing-type",
-      "status": "classified",
-      "evidence": [
-        "Native listing type: volunteering-try",
-        "Publisher detail: https://youthforeurope.eu/project/public-health-hygiene-awareness-3/",
-        "Application Closing Date (day/month/year): 30/06/2027"
       ]
     }
   },
@@ -138,8 +99,8 @@
     "created_at": "2026-12-11T22:25:17.947Z",
     "updated_at": "2026-12-11T22:25:17.947Z",
     "first_seen_at": "2026-12-11T22:25:17.947Z",
-    "last_seen_at": "2026-12-11T22:25:17.947Z",
-    "last_checked_at": "2026-12-11T22:25:17.947Z",
+    "last_seen_at": "2026-12-16T01:33:50.371Z",
+    "last_checked_at": "2026-12-16T01:33:50.371Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-native-listing-type",
@@ -205,8 +166,8 @@
     "created_at": "2026-10-14T20:54:48.167Z",
     "updated_at": "2026-11-24T16:21:14.087Z",
     "first_seen_at": "2026-10-14T20:54:48.167Z",
-    "last_seen_at": "2026-12-11T22:25:17.947Z",
-    "last_checked_at": "2026-12-11T22:25:17.947Z",
+    "last_seen_at": "2026-12-16T01:33:50.371Z",
+    "last_checked_at": "2026-12-16T01:33:50.371Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-native-listing-type",
@@ -216,45 +177,6 @@
         "Publisher detail: https://youthforeurope.eu/project/indonesia-volunteering-teaching-english-and-culture-exchange/",
         "Application Closing Date (day/month/year): 17/12/2026",
         "Volunteer Profile explicitly requires EU Citizen (EU-27)"
-      ]
-    }
-  },
-  {
-    "id": "youth-for-europe-81147",
-    "title": "Volunteer in Genova (Italy) for the Inclusion of Young People from Minorities",
-    "url": "https://youthforeurope.eu/project/volunteer-italy-genova-inclusion-young-people-from-minorities/",
-    "source": "youth-for-europe",
-    "source_url": "https://youthforeurope.eu/explore/?type=general&sort=latest",
-    "published_at": "2024-06-19T08:24:06+00:00",
-    "summary": "",
-    "attribution": "Youth for Europe / Associazione Joint",
-    "tags": [],
-    "location": "Genova, Metropolitan City of Genoa, Italy",
-    "deadline": "2026-12-12",
-    "language": "en",
-    "category": "volunteering",
-    "categories": [
-      "volunteering"
-    ],
-    "kind": "opportunity",
-    "host_countries": [
-      "IT"
-    ],
-    "eligible_countries": [],
-    "publisher_country": null,
-    "created_at": "2026-11-25T16:00:35.264Z",
-    "updated_at": "2026-11-25T16:00:35.264Z",
-    "first_seen_at": "2026-11-25T16:00:35.264Z",
-    "last_seen_at": "2026-12-11T22:25:17.947Z",
-    "last_checked_at": "2026-12-11T22:25:17.947Z",
-    "status": "unknown",
-    "classification": {
-      "method": "publisher-native-listing-type",
-      "status": "classified",
-      "evidence": [
-        "Native listing type: evs-project",
-        "Publisher detail: https://youthforeurope.eu/project/volunteer-italy-genova-inclusion-young-people-from-minorities/",
-        "Application Closing Date (day/month/year): 12/12/2026"
       ]
     }
   }
