@@ -7,11 +7,11 @@
   "publisher_country": "HU",
   "publisher_type": "foundation",
   "status": "success",
-  "last_attempt_at": "2026-12-16T23:25:28.645Z",
-  "last_success_at": "2026-12-16T23:25:28.645Z",
-  "last_checked_at": "2026-12-16T23:25:28.645Z",
-  "record_count": 6,
-  "message": "Validated refresh retains 6 records",
+  "last_attempt_at": "2026-12-17T21:09:50.374Z",
+  "last_success_at": "2026-12-17T21:09:50.374Z",
+  "last_checked_at": "2026-12-17T21:09:50.374Z",
+  "record_count": 2,
+  "message": "Validated refresh retains 2 records",
   "error": null,
   "attribution": "Hungarian-American Fulbright Commission"
 }
