@@ -5,12 +5,11 @@
   "website_url": "https://www.qualcomm.com/company/careers/internships-and-early-in-career-opportunities/americas",
   "publisher_country": "US",
   "attribution": "Qualcomm official early-career job listings",
-  "status": "fail",
-  "last_attempt_at": "2026-12-18T21:59:41.901Z",
-  "last_success_at": "2026-12-16T08:34:06.421Z",
-  "last_checked_at": "2026-12-16T08:34:06.421Z",
-  "record_count": 20,
-  "message": "Collection failed; last-good data preserved",
-  "error": "Missing or ambiguous job detail",
-  "failure_stage": "parse"
+  "status": "success",
+  "last_attempt_at": "2026-12-19T14:44:08.621Z",
+  "last_success_at": "2026-12-19T14:44:08.621Z",
+  "last_checked_at": "2026-12-19T14:44:08.621Z",
+  "record_count": 0,
+  "message": "Validated complete US early-career inventory retains 0 vacancies",
+  "error": null
 }
