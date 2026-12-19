@@ -6,13 +6,12 @@
   "language": "en",
   "publisher_country": "CZ",
   "publisher_type": "university",
-  "status": "fail",
-  "last_attempt_at": "2026-12-19T15:22:41.116Z",
-  "last_success_at": "2026-12-13T13:53:39.607Z",
-  "last_checked_at": "2026-12-13T13:53:39.607Z",
+  "status": "success",
+  "last_attempt_at": "2026-12-19T15:27:14.321Z",
+  "last_success_at": "2026-12-19T15:27:14.321Z",
+  "last_checked_at": "2026-12-19T15:27:14.321Z",
   "record_count": 48,
-  "message": "Collection failed; last-good data preserved",
-  "error": "Mobility Fund conditions changed; review section: completion",
-  "attribution": "Charles University",
-  "failure_stage": "parse"
+  "message": "Validated refresh retains 48 accessible records; UJOP excluded because its robots policy was unavailable",
+  "error": null,
+  "attribution": "Charles University"
 }
