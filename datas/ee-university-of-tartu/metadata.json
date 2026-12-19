@@ -7,12 +7,12 @@
   "publisher_country": "EE",
   "publisher_type": "university",
   "status": "fail",
-  "last_attempt_at": "2026-12-18T17:39:23.067Z",
+  "last_attempt_at": "2026-12-19T14:45:17.693Z",
   "last_success_at": "2026-12-06T20:21:22.044Z",
   "last_checked_at": "2026-12-06T20:21:22.044Z",
   "record_count": 10,
   "message": "Collection failed; last-good data preserved",
-  "error": "New current call requires source review",
+  "error": "Missing or repeated current call evidence",
   "attribution": "University of Tartu",
   "failure_stage": "parse"
 }
