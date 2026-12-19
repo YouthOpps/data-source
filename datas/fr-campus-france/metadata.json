@@ -8,12 +8,12 @@
   "publisher_country": "FR",
   "publisher_type": "public-institution",
   "status": "fail",
-  "last_attempt_at": "2026-12-19T15:26:53.780Z",
+  "last_attempt_at": "2026-12-19T16:21:46.874Z",
   "last_success_at": "2026-12-14T05:18:13.476Z",
   "last_checked_at": "2026-12-14T05:21:02.581Z",
   "record_count": 379,
   "message": "Collection failed; last-good data preserved",
-  "error": "Public client requires route review",
+  "error": "Unverified programme support types in current public client",
   "attribution": "Source: CampusBourses / Campus France",
   "failure_stage": "parse"
 }
