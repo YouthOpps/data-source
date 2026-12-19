@@ -7,13 +7,12 @@
   "language": "und",
   "publisher_country": "FR",
   "publisher_type": "public-institution",
-  "status": "fail",
-  "last_attempt_at": "2026-12-19T16:45:26.758Z",
-  "last_success_at": "2026-12-14T05:18:13.476Z",
-  "last_checked_at": "2026-12-14T05:21:02.581Z",
-  "record_count": 379,
-  "message": "Collection failed; last-good data preserved",
-  "error": "Published programme destination requires review",
-  "attribution": "Source: CampusBourses / Campus France",
-  "failure_stage": "parse"
+  "status": "success",
+  "last_attempt_at": "2026-12-19T16:50:53.272Z",
+  "last_success_at": "2026-12-19T16:50:53.272Z",
+  "last_checked_at": "2026-12-19T16:53:42.188Z",
+  "record_count": 378,
+  "message": "Validated refresh retains 378 CampusBourses financial-support programme records",
+  "error": null,
+  "attribution": "Source: CampusBourses / Campus France"
 }
