@@ -6,13 +6,12 @@
   "language": "de",
   "publisher_country": "DE",
   "publisher_type": "youth-information-service",
-  "status": "fail",
-  "last_attempt_at": "2026-12-18T19:11:22.002Z",
-  "last_success_at": "2026-12-06T22:01:35.884Z",
-  "last_checked_at": "2026-12-06T22:01:35.884Z",
-  "record_count": 450,
-  "message": "Collection failed; last-good data preserved",
-  "error": "Unknown publisher host country: China",
-  "attribution": "rausvonzuhaus.de / Eurodesk Deutschland (IJAB)",
-  "failure_stage": "parse"
+  "status": "success",
+  "last_attempt_at": "2026-12-19T14:17:08.158Z",
+  "last_success_at": "2026-12-19T14:17:08.158Z",
+  "last_checked_at": "2026-12-19T14:17:08.158Z",
+  "record_count": 468,
+  "message": "Validated refresh retains 468 records",
+  "error": null,
+  "attribution": "rausvonzuhaus.de / Eurodesk Deutschland (IJAB)"
 }
