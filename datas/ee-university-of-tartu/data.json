@@ -1,15 +1,15 @@
 [
   {
-    "id": "16c83d55bec876eb8b1bbe7d",
-    "title": "Upcoming exchange round: Tbilisi State University (Georgia)",
-    "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-b5ea22a8-1cc5-4ea4-b388-37b393882d67",
+    "id": "034848a55bc35b4333824b6b",
+    "title": "Exchange studies: Mayor University",
+    "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-0336477e-18f3-40c9-8bbc-ef47a81df682",
     "source": "ee-university-of-tartu",
     "source_url": "https://ut.ee/en/open-calls",
     "published_at": null,
-    "summary": "University of Tartu students only. Upcoming application round. Publisher application deadline or period: 14 January 2027. Target group: All study fields. Published support: Free accommodation and monthly scholarship (500 lari/~150 EUR). Current application opening is not confirmed.",
+    "summary": "University of Tartu students only. Programme: Inter-university cooperation agreement Study period: 1-2 semesters Target group: Bachelor's and Master's level students from all study levels and faculties; NB! only undergraduate level courses are offered. Requirements: - English proficiency: at least level B2 on CEFR scale - Spanish Language Level Certificate: at least level B2 Scholarship : free tuition at host institution More information about the university and courses: Universidad Mayor , Course information Application documents: - Statement of purpose (letter of motivation, in...",
     "tags": [
       "exchange",
-      "upcoming"
+      "tuition-waiver"
     ],
     "location": null,
     "deadline": "2027-01-14",
@@ -19,21 +19,23 @@
       "training"
     ],
     "kind": "opportunity",
-    "host_countries": [],
+    "host_countries": [
+      "CL"
+    ],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-11-30T12:14:10.733Z",
-    "updated_at": "2026-11-30T12:14:10.733Z",
-    "first_seen_at": "2026-11-30T12:14:10.733Z",
-    "last_seen_at": "2026-12-06T20:21:22.044Z",
-    "last_checked_at": "2026-12-06T20:21:22.044Z",
-    "status": "unknown",
+    "created_at": "2026-12-19T15:24:06.595Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_checked_at": "2026-12-19T15:24:06.595Z",
+    "status": "open",
     "classification": {
-      "method": "tartu-announced-application-round",
+      "method": "tartu-current-call-and-dated-partner",
       "status": "classified",
       "evidence": [
         "https://ut.ee/en/open-calls",
-        "https://ut.ee/en/competitions-ut-partner-universities#accordion-b5ea22a8-1cc5-4ea4-b388-37b393882d67"
+        "https://ut.ee/en/competitions-ut-partner-universities#accordion-0336477e-18f3-40c9-8bbc-ef47a81df682"
       ]
     }
   },
@@ -63,8 +65,8 @@
     "created_at": "2026-11-30T12:14:10.733Z",
     "updated_at": "2026-11-30T12:14:10.733Z",
     "first_seen_at": "2026-11-30T12:14:10.733Z",
-    "last_seen_at": "2026-12-06T20:21:22.044Z",
-    "last_checked_at": "2026-12-06T20:21:22.044Z",
+    "last_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_checked_at": "2026-12-19T15:24:06.595Z",
     "status": "unknown",
     "classification": {
       "method": "tartu-announced-application-round",
@@ -101,8 +103,8 @@
     "created_at": "2026-11-30T12:14:10.733Z",
     "updated_at": "2026-11-30T12:14:10.733Z",
     "first_seen_at": "2026-11-30T12:14:10.733Z",
-    "last_seen_at": "2026-12-06T20:21:22.044Z",
-    "last_checked_at": "2026-12-06T20:21:22.044Z",
+    "last_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_checked_at": "2026-12-19T15:24:06.595Z",
     "status": "unknown",
     "classification": {
       "method": "tartu-announced-application-round",
@@ -114,16 +116,255 @@
     }
   },
   {
+    "id": "3a09352c4c0c3b2f9cc1bb62",
+    "title": "Exchange studies: Chung-Ang University",
+    "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-f4ac1025-ccf7-42bb-9a36-f785d6749f8e",
+    "source": "ee-university-of-tartu",
+    "source_url": "https://ut.ee/en/open-calls",
+    "published_at": null,
+    "summary": "University of Tartu students only. CHUNG-ANG UNIVERSITY (CAU) Programme: Inter-university cooperation agreement Study period: 1-2 semesters (Sept-Dec and/or March-June) Target group: students from all study levels and faculties Restrictions: it is not possible to take courses from the following faculties: School of Medicine, School of Pharmacy, School of Nursing, School of Law, Graduate School except Graduate School of International Studies and MBA. Language of instruction: Korean and English ( Courses in Englis h) , it is also possible to study Korean Language requirements: - English...",
+    "tags": [
+      "exchange",
+      "tuition-waiver"
+    ],
+    "location": null,
+    "deadline": "2027-01-14",
+    "language": "en",
+    "category": "training",
+    "categories": [
+      "training"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "KR"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "EE",
+    "created_at": "2026-12-19T15:24:06.595Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_checked_at": "2026-12-19T15:24:06.595Z",
+    "status": "open",
+    "classification": {
+      "method": "tartu-current-call-and-dated-partner",
+      "status": "classified",
+      "evidence": [
+        "https://ut.ee/en/open-calls",
+        "https://ut.ee/en/competitions-ut-partner-universities#accordion-f4ac1025-ccf7-42bb-9a36-f785d6749f8e"
+      ]
+    }
+  },
+  {
+    "id": "3e7aa154f3d771d245fb807c",
+    "title": "Exchange studies: Salisbury University (SU)",
+    "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-22bc23df-6bc4-4db5-b41b-9217853f8c5c",
+    "source": "ee-university-of-tartu",
+    "source_url": "https://ut.ee/en/open-calls",
+    "published_at": null,
+    "summary": "University of Tartu students only. Programme: Inter-university cooperation agreement Study period: 1-2 semesters (academic year Aug-May) Target group: students from all study levels and faculties; students from Medicine have limited chances for applying. Check also the offered courses. Requirements: - English proficiency: TOEFL iBT: at least 79 p, IELTS: at least 6.5 p, test of UT College of Foreign Languages and Cultures: at least level B2. - Exchange students must take courses at Salisbury University for at least 12 US credit points (24 ECTS) per semester. More information about the...",
+    "tags": [
+      "exchange",
+      "tuition-waiver"
+    ],
+    "location": null,
+    "deadline": "2027-01-14",
+    "language": "en",
+    "category": "training",
+    "categories": [
+      "training"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "US"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "EE",
+    "created_at": "2026-12-19T15:24:06.595Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_checked_at": "2026-12-19T15:24:06.595Z",
+    "status": "open",
+    "classification": {
+      "method": "tartu-current-call-and-dated-partner",
+      "status": "classified",
+      "evidence": [
+        "https://ut.ee/en/open-calls",
+        "https://ut.ee/en/competitions-ut-partner-universities#accordion-22bc23df-6bc4-4db5-b41b-9217853f8c5c"
+      ]
+    }
+  },
+  {
+    "id": "4002bf11f4b55f01ea24c43f",
+    "title": "Exchange studies: University of North Carolina at Greensboro (UNCG)",
+    "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-52e1901c-cb23-43fb-b92e-a9b2c1dac4c7",
+    "source": "ee-university-of-tartu",
+    "source_url": "https://ut.ee/en/open-calls",
+    "published_at": null,
+    "summary": "University of Tartu students only. Programme: Inter-university cooperation agreement Study period: 1 semester (Aug-Dec or Jan-May) Target group: Bachelor's and Master's level students. There are several departmental restrictions, more information about offered courses: Course Catalog . Requirements: - All students need to submit TOEFL, IELTS or Duolingo test results; minimum requirements: TOEFL IBT 79 p; IELTS 6.0 (undergraduate) and 6.5 (graduate level students); Duolingo 110. - Average grade at least 3.5 - Exchange students must take courses for at least 12 US credit points (24 ECTS)...",
+    "tags": [
+      "exchange",
+      "tuition-waiver"
+    ],
+    "location": null,
+    "deadline": "2027-01-14",
+    "language": "en",
+    "category": "training",
+    "categories": [
+      "training"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "US"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "EE",
+    "created_at": "2026-12-19T15:24:06.595Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_checked_at": "2026-12-19T15:24:06.595Z",
+    "status": "open",
+    "classification": {
+      "method": "tartu-current-call-and-dated-partner",
+      "status": "classified",
+      "evidence": [
+        "https://ut.ee/en/open-calls",
+        "https://ut.ee/en/competitions-ut-partner-universities#accordion-52e1901c-cb23-43fb-b92e-a9b2c1dac4c7"
+      ]
+    }
+  },
+  {
+    "id": "44e0230b02c9689d0b91a26b",
+    "title": "Exchange studies: Gakushuin University",
+    "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-a71c29b3-1f82-4496-a7b6-069831cb817b",
+    "source": "ee-university-of-tartu",
+    "source_url": "https://ut.ee/en/open-calls",
+    "published_at": null,
+    "summary": "University of Tartu students only. Programme : Inter-university cooperation agreement Study period : 1-2 semesters (end of Sept-Jan and/or Apr-July); Target group : students from all study levels and faculties; Language of instruction : mainly Japanese, only the Faculty of International Social Sciences offers courses in English. - Minimum command of English : TOEFL 80 p; IELTS 6.0 p; - Minimum command of Japanese : Japanese Language Proficiency Test (JLPT) Level N4 or Japanese language studies at least 2 years before exchange period. May be confirmed by the language instructor. If...",
+    "tags": [
+      "exchange",
+      "tuition-waiver"
+    ],
+    "location": null,
+    "deadline": "2027-01-14",
+    "language": "en",
+    "category": "training",
+    "categories": [
+      "training"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "JP"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "EE",
+    "created_at": "2026-12-19T15:24:06.595Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_checked_at": "2026-12-19T15:24:06.595Z",
+    "status": "open",
+    "classification": {
+      "method": "tartu-current-call-and-dated-partner",
+      "status": "classified",
+      "evidence": [
+        "https://ut.ee/en/open-calls",
+        "https://ut.ee/en/competitions-ut-partner-universities#accordion-a71c29b3-1f82-4496-a7b6-069831cb817b"
+      ]
+    }
+  },
+  {
+    "id": "453f3f319e176c342fff167f",
+    "title": "Exchange studies: Pusan National University",
+    "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-2ce6f715-6c98-4f56-bb75-34b972a8e63e",
+    "source": "ee-university-of-tartu",
+    "source_url": "https://ut.ee/en/open-calls",
+    "published_at": null,
+    "summary": "University of Tartu students only. PUSAN NATIONAL UNIVERSITY (PNU) Programme: Inter-university cooperation agreement Study period: 1-2 semesters (Sept-Dec and/or March-June) Target group: students from all study levels and faculties Faculties NOT open to exchange students: Medicine, Dentistry, Korean Medicine, Nursing, Law. Language of instruction: Korean and English, it is also possible to study Korean. List of courses in English . Language requirements: - English proficiency: at least level B2 on CEF scale; - Proficiency in Korean language is not necessarily required (if student takes...",
+    "tags": [
+      "exchange",
+      "tuition-waiver"
+    ],
+    "location": null,
+    "deadline": "2027-01-14",
+    "language": "en",
+    "category": "training",
+    "categories": [
+      "training"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "KR"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "EE",
+    "created_at": "2026-12-19T15:24:06.595Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_checked_at": "2026-12-19T15:24:06.595Z",
+    "status": "open",
+    "classification": {
+      "method": "tartu-current-call-and-dated-partner",
+      "status": "classified",
+      "evidence": [
+        "https://ut.ee/en/open-calls",
+        "https://ut.ee/en/competitions-ut-partner-universities#accordion-2ce6f715-6c98-4f56-bb75-34b972a8e63e"
+      ]
+    }
+  },
+  {
+    "id": "4ddf45f69be1a4ddbb66cd61",
+    "title": "Exchange studies: University of Melbourne",
+    "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-4b21fa6c-63bc-43b0-947a-a3f927b6d1d3",
+    "source": "ee-university-of-tartu",
+    "source_url": "https://ut.ee/en/open-calls",
+    "published_at": null,
+    "summary": "University of Tartu students only. UNIVERSITY OF MELBOURNE Programme: Inter-university cooperation agreement Study period: 1-2 semesters (July-Dec and/or Feb-June) Target group: Bachelor's and Master's level students; info about study fields and courses: Areas of study ; Restricted areas of study: exhcange students cannot take courses in dentistry and medicine; in addition some other faculties and graduate schools have specific requirements and restrictions: Faculty specific requirements and restrictions . Requirements: - Average grade at least 3.5; - English proficiency requirements:...",
+    "tags": [
+      "exchange",
+      "tuition-waiver"
+    ],
+    "location": null,
+    "deadline": "2027-01-14",
+    "language": "en",
+    "category": "training",
+    "categories": [
+      "training"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "AU"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "EE",
+    "created_at": "2026-12-19T15:24:06.595Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_checked_at": "2026-12-19T15:24:06.595Z",
+    "status": "open",
+    "classification": {
+      "method": "tartu-current-call-and-dated-partner",
+      "status": "classified",
+      "evidence": [
+        "https://ut.ee/en/open-calls",
+        "https://ut.ee/en/competitions-ut-partner-universities#accordion-4b21fa6c-63bc-43b0-947a-a3f927b6d1d3"
+      ]
+    }
+  },
+  {
     "id": "5f063b7cc4001725c8caa34a",
-    "title": "Upcoming exchange round: ISEP Programme",
+    "title": "Exchange round: ISEP Programme",
     "url": "https://ut.ee/en/isep",
     "source": "ee-university-of-tartu",
     "source_url": "https://ut.ee/en/open-calls",
     "published_at": null,
-    "summary": "University of Tartu students only. Upcoming application round. Publisher application deadline or period: 14 January 2027. Target group: All study fields. Published support: Free accommodation in the dormitory and free meals or meal stipend. Current application opening is not confirmed.",
+    "summary": "Application deadline: 14 January 2027. Target group: All study fields. Published support: Free accommodation in the dormitory and free meals or meal stipend",
     "tags": [
-      "exchange",
-      "upcoming"
+      "exchange"
     ],
     "location": null,
     "deadline": "2027-01-14",
@@ -137,13 +378,13 @@
     "eligible_countries": [],
     "publisher_country": "EE",
     "created_at": "2026-11-30T12:14:10.733Z",
-    "updated_at": "2026-11-30T12:14:10.733Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
     "first_seen_at": "2026-11-30T12:14:10.733Z",
-    "last_seen_at": "2026-12-06T20:21:22.044Z",
-    "last_checked_at": "2026-12-06T20:21:22.044Z",
-    "status": "unknown",
+    "last_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_checked_at": "2026-12-19T15:24:06.595Z",
+    "status": "open",
     "classification": {
-      "method": "tartu-announced-application-round",
+      "method": "tartu-current-application-round",
       "status": "classified",
       "evidence": [
         "https://ut.ee/en/open-calls",
@@ -152,16 +393,16 @@
     }
   },
   {
-    "id": "84ad5ad1df855d10b95d58b7",
-    "title": "Upcoming exchange round: Universities in USA: West Virginia , Salisbury , North-Carolina in Greensboro",
-    "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-9a1c995c-1558-4c6f-a6c6-4f6773f97206",
+    "id": "5ffad098e221523fa90e3da4",
+    "title": "Exchange studies: Kanagawa University",
+    "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-8ee1b1b4-4a40-4351-afb2-924580c20402",
     "source": "ee-university-of-tartu",
     "source_url": "https://ut.ee/en/open-calls",
     "published_at": null,
-    "summary": "University of Tartu students only. Upcoming application round. Publisher application deadline or period: 14 January 2027. Target group: All study fields. Published support: No scholarship provided, except for North-Carolina in Greensboro where free accommodation and meals are included. Current application opening is not confirmed.",
+    "summary": "University of Tartu students only. Programme: Inter-university cooperation agreement Study period : 1-2 semesters (end of Sept-Jan and/or Apr-July); Target group : students from all study levels and faculties; Language of instruction : mainly Japanese, it is possible to study also only in English. Requirements: English language (minium B2 level) and Japanese Level N2 (not required if student preferes to study in English). More information: Guidelines. Required application documents (in English): - Statement of purpose (letter of motivation, in English); - Letter of recommendation from a...",
     "tags": [
       "exchange",
-      "upcoming"
+      "tuition-waiver"
     ],
     "location": null,
     "deadline": "2027-01-14",
@@ -171,37 +412,37 @@
       "training"
     ],
     "kind": "opportunity",
-    "host_countries": [],
+    "host_countries": [
+      "JP"
+    ],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-11-30T12:14:10.733Z",
-    "updated_at": "2026-11-30T12:14:10.733Z",
-    "first_seen_at": "2026-11-30T12:14:10.733Z",
-    "last_seen_at": "2026-12-06T20:21:22.044Z",
-    "last_checked_at": "2026-12-06T20:21:22.044Z",
-    "status": "unknown",
+    "created_at": "2026-12-19T15:24:06.595Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_checked_at": "2026-12-19T15:24:06.595Z",
+    "status": "open",
     "classification": {
-      "method": "tartu-announced-application-round",
+      "method": "tartu-current-call-and-dated-partner",
       "status": "classified",
       "evidence": [
         "https://ut.ee/en/open-calls",
-        "https://ut.ee/en/competitions-ut-partner-universities#accordion-9a1c995c-1558-4c6f-a6c6-4f6773f97206",
-        "https://ut.ee/en/competitions-ut-partner-universities#accordion-22bc23df-6bc4-4db5-b41b-9217853f8c5c",
-        "https://ut.ee/en/competitions-ut-partner-universities#accordion-52e1901c-cb23-43fb-b92e-a9b2c1dac4c7"
+        "https://ut.ee/en/competitions-ut-partner-universities#accordion-8ee1b1b4-4a40-4351-afb2-924580c20402"
       ]
     }
   },
   {
-    "id": "a0a7c77ecafa7bcd9a40dc0b",
-    "title": "Upcoming exchange round: Universities in South Korea: Chung-Ang , Pusan and Soongsil",
-    "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-f4ac1025-ccf7-42bb-9a36-f785d6749f8e",
+    "id": "6285c8003e5b853df2f060f4",
+    "title": "Exchange studies: Hokkaido University",
+    "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-fe4693b6-474a-4ff8-8a2c-27dbfca605e5",
     "source": "ee-university-of-tartu",
     "source_url": "https://ut.ee/en/open-calls",
     "published_at": null,
-    "summary": "University of Tartu students only. Upcoming application round. Publisher application deadline or period: 14 January 2027. Target group: All study fields. Published support: No scholarship provided. Current application opening is not confirmed.",
+    "summary": "University of Tartu students only. HOKKAIDO UNIVERSITY SHORT-TERM EXCHANGE PROGRAMME (HUSTEP) Programme: Inter-university cooperation agreement Study period: 1-2 semesters (end of Oct-Feb and/or Apr-Aug) Target group: Bachelor's level students from all specialities who have completed at least two years of studies at UT prior to arrival in Japan Language of instruction: HUSTEP programme in English in the following fields: culture and society, environment, science, and technology; it is also possible to study Japanese. Requirements: - average grade: 3.0 or higher on a 4.0 scale (3.75 on UT...",
     "tags": [
       "exchange",
-      "upcoming"
+      "tuition-waiver"
     ],
     "location": null,
     "deadline": "2027-01-14",
@@ -211,23 +452,263 @@
       "training"
     ],
     "kind": "opportunity",
-    "host_countries": [],
+    "host_countries": [
+      "JP"
+    ],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-11-30T12:14:10.733Z",
-    "updated_at": "2026-11-30T12:14:10.733Z",
-    "first_seen_at": "2026-11-30T12:14:10.733Z",
-    "last_seen_at": "2026-12-06T20:21:22.044Z",
-    "last_checked_at": "2026-12-06T20:21:22.044Z",
-    "status": "unknown",
+    "created_at": "2026-12-19T15:24:06.595Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_checked_at": "2026-12-19T15:24:06.595Z",
+    "status": "open",
     "classification": {
-      "method": "tartu-announced-application-round",
+      "method": "tartu-current-call-and-dated-partner",
       "status": "classified",
       "evidence": [
         "https://ut.ee/en/open-calls",
-        "https://ut.ee/en/competitions-ut-partner-universities#accordion-f4ac1025-ccf7-42bb-9a36-f785d6749f8e",
-        "https://ut.ee/en/competitions-ut-partner-universities#accordion-2ce6f715-6c98-4f56-bb75-34b972a8e63e",
-        "https://ut.ee/en/competitions-ut-partner-universities#accordion-2027f5ae-c492-43b9-8520-788fce4b3fde"
+        "https://ut.ee/en/competitions-ut-partner-universities#accordion-fe4693b6-474a-4ff8-8a2c-27dbfca605e5"
+      ]
+    }
+  },
+  {
+    "id": "7091e5d549921b4d722bc931",
+    "title": "Exchange studies: National Autonomous University of Mexico",
+    "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-1610e8f4-35ae-48eb-b752-e234a763cfba",
+    "source": "ee-university-of-tartu",
+    "source_url": "https://ut.ee/en/open-calls",
+    "published_at": null,
+    "summary": "University of Tartu students only. NATIONAL AUTONOMOUS UNIVERSITY OF MEXICO (UNAM) Programme: Inter-university cooperation agreement Study period: 1-2 semesters Target group: students from all study levels and faculties Language of instruction: Spanish Language Level Certificate equivalent to “B2” of Common European Framework of Reference for Languages for those whose native or instruction language is not Spanish. Spanish is the primary language of instruction. However, there are some courses offered in English. Scholarship: free tuition at the host institution. Areas of study open for...",
+    "tags": [
+      "exchange",
+      "tuition-waiver"
+    ],
+    "location": null,
+    "deadline": "2027-01-14",
+    "language": "en",
+    "category": "training",
+    "categories": [
+      "training"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "MX"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "EE",
+    "created_at": "2026-12-19T15:24:06.595Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_checked_at": "2026-12-19T15:24:06.595Z",
+    "status": "open",
+    "classification": {
+      "method": "tartu-current-call-and-dated-partner",
+      "status": "classified",
+      "evidence": [
+        "https://ut.ee/en/open-calls",
+        "https://ut.ee/en/competitions-ut-partner-universities#accordion-1610e8f4-35ae-48eb-b752-e234a763cfba"
+      ]
+    }
+  },
+  {
+    "id": "82dfc0aa4eaa9ee7902e64c8",
+    "title": "Exchange studies: Waseda University",
+    "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-6e9e626f-aa53-4ce9-909b-9b9312508c6d",
+    "source": "ee-university-of-tartu",
+    "source_url": "https://ut.ee/en/open-calls",
+    "published_at": null,
+    "summary": "University of Tartu students only. WASEDA UNIVERSITY Programme: Inter-university cooperation agreement Applying to the host university: once a year, through the UT Study Abroad Centre, deadline in January (applications for the next academic year). When there are spots open, additional competition will be held in autumn. UT competition: through SoleMOVE application system . Programmes offered by Waseda University: Exchange program overview Requirements: - average grade: minimum requirements depend on the programme; - Applicants must submit the certificate on command of English : TOEFL or...",
+    "tags": [
+      "exchange",
+      "tuition-waiver"
+    ],
+    "location": null,
+    "deadline": "2027-01-14",
+    "language": "en",
+    "category": "training",
+    "categories": [
+      "training"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "JP"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "EE",
+    "created_at": "2026-12-19T15:24:06.595Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_checked_at": "2026-12-19T15:24:06.595Z",
+    "status": "open",
+    "classification": {
+      "method": "tartu-current-call-and-dated-partner",
+      "status": "classified",
+      "evidence": [
+        "https://ut.ee/en/open-calls",
+        "https://ut.ee/en/competitions-ut-partner-universities#accordion-6e9e626f-aa53-4ce9-909b-9b9312508c6d"
+      ]
+    }
+  },
+  {
+    "id": "968f84349b8182822d7436a8",
+    "title": "Exchange studies: International Christian University",
+    "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-3badfe5b-d0a6-4ad3-92c4-14b3d0e26b22",
+    "source": "ee-university-of-tartu",
+    "source_url": "https://ut.ee/en/open-calls",
+    "published_at": null,
+    "summary": "University of Tartu students only. Programme: Inter-university cooperation agreement Study period: 1-2 semesters Target group: mostly bachelor's students; students must have completed at least two years of university studies. Exchange students cannot take the English for Liberal Arts (ELA) programme courses. Language of instruction: English Requirements: - Average grade higher than 3.75; - Minimum command of English: on CEF scale at least level B2; Required application documents (in English): - Statement of purpose (letter of motivation); - Letter of recommendation from a supervisor or...",
+    "tags": [
+      "exchange",
+      "tuition-waiver"
+    ],
+    "location": null,
+    "deadline": "2027-01-14",
+    "language": "en",
+    "category": "training",
+    "categories": [
+      "training"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "JP"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "EE",
+    "created_at": "2026-12-19T15:24:06.595Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_checked_at": "2026-12-19T15:24:06.595Z",
+    "status": "open",
+    "classification": {
+      "method": "tartu-current-call-and-dated-partner",
+      "status": "classified",
+      "evidence": [
+        "https://ut.ee/en/open-calls",
+        "https://ut.ee/en/competitions-ut-partner-universities#accordion-3badfe5b-d0a6-4ad3-92c4-14b3d0e26b22"
+      ]
+    }
+  },
+  {
+    "id": "974908f116b8e11b08dedde8",
+    "title": "Exchange studies: Sophia University",
+    "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-3d7581a9-00f7-4ce6-8141-c0c2ab4be804",
+    "source": "ee-university-of-tartu",
+    "source_url": "https://ut.ee/en/open-calls",
+    "published_at": null,
+    "summary": "University of Tartu students only. Programme: Inter-university cooperation agreement Study period: 1-2 semesters Required application documents (in English): - Statement of purpose (letter of motivation); - Letter of recommendation from a supervisor or professor at UT; - Transcript of records (with an average grade, in English; ask from your dean's office/institute); - Certificate of command of English (issued less than 2 years ago) Language requriements for programs taught in English: TOEFL iBT 79, TOEFL ITP 550, IELTS 6.0, TOEIC730, or Cambridge English Proficiency (CPE) or Advanced...",
+    "tags": [
+      "exchange",
+      "tuition-waiver"
+    ],
+    "location": null,
+    "deadline": "2027-01-14",
+    "language": "en",
+    "category": "training",
+    "categories": [
+      "training"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "JP"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "EE",
+    "created_at": "2026-12-19T15:24:06.595Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_checked_at": "2026-12-19T15:24:06.595Z",
+    "status": "open",
+    "classification": {
+      "method": "tartu-current-call-and-dated-partner",
+      "status": "classified",
+      "evidence": [
+        "https://ut.ee/en/open-calls",
+        "https://ut.ee/en/competitions-ut-partner-universities#accordion-3d7581a9-00f7-4ce6-8141-c0c2ab4be804"
+      ]
+    }
+  },
+  {
+    "id": "ab85760d38e51c29f1d127f3",
+    "title": "Exchange studies: Kansai Gaidai University",
+    "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-eede832e-7444-4c84-9bcb-6cf1907b8c71",
+    "source": "ee-university-of-tartu",
+    "source_url": "https://ut.ee/en/open-calls",
+    "published_at": null,
+    "summary": "University of Tartu students only. Programme: Inter-university cooperation agreement Study period: 1-2 semesters (academic year: end of Aug-June); NB! If applying for the full academic year: at first, students will be accepted for one semester only and if a student shows good results in his/her studies, the study period will be extended for the second semester. Target group: students from all study levels and faculties; however, students who have completed at least two years of university studies, are preferred. Language of instruction: Asian Studies Program - courses in English about...",
+    "tags": [
+      "exchange",
+      "tuition-waiver"
+    ],
+    "location": null,
+    "deadline": "2027-01-14",
+    "language": "en",
+    "category": "training",
+    "categories": [
+      "training"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "JP"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "EE",
+    "created_at": "2026-12-19T15:24:06.595Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_checked_at": "2026-12-19T15:24:06.595Z",
+    "status": "open",
+    "classification": {
+      "method": "tartu-current-call-and-dated-partner",
+      "status": "classified",
+      "evidence": [
+        "https://ut.ee/en/open-calls",
+        "https://ut.ee/en/competitions-ut-partner-universities#accordion-eede832e-7444-4c84-9bcb-6cf1907b8c71"
+      ]
+    }
+  },
+  {
+    "id": "b1edcdfc58ab082776b9a8ab",
+    "title": "Exchange studies: West Virginia University (WVU)",
+    "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-9a1c995c-1558-4c6f-a6c6-4f6773f97206",
+    "source": "ee-university-of-tartu",
+    "source_url": "https://ut.ee/en/open-calls",
+    "published_at": null,
+    "summary": "University of Tartu students only. Programme: Inter-university cooperation agreement Study period: 1-2 semesters (academic year Aug-May) Target group: students from all study levels; NB! Some academic departments including Marketing, Forensics, Pharmacy, and the Master's in Business Administration do not allow exchange students to join their courses. Students from Medicine, Law or Dentistry have limited chances for applying. Requirements: - Average grade at least 3.2 - English proficiency: TOEFL iBT 79; IELTS 6.5; Duolingo 105. UT language test B2. - Undergraduate exchange students must...",
+    "tags": [
+      "exchange",
+      "tuition-waiver"
+    ],
+    "location": null,
+    "deadline": "2027-01-14",
+    "language": "en",
+    "category": "training",
+    "categories": [
+      "training"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "US"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "EE",
+    "created_at": "2026-12-19T15:24:06.595Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_checked_at": "2026-12-19T15:24:06.595Z",
+    "status": "open",
+    "classification": {
+      "method": "tartu-current-call-and-dated-partner",
+      "status": "classified",
+      "evidence": [
+        "https://ut.ee/en/open-calls",
+        "https://ut.ee/en/competitions-ut-partner-universities#accordion-9a1c995c-1558-4c6f-a6c6-4f6773f97206"
       ]
     }
   },
@@ -257,8 +738,8 @@
     "created_at": "2026-11-30T12:14:10.733Z",
     "updated_at": "2026-11-30T12:14:10.733Z",
     "first_seen_at": "2026-11-30T12:14:10.733Z",
-    "last_seen_at": "2026-12-06T20:21:22.044Z",
-    "last_checked_at": "2026-12-06T20:21:22.044Z",
+    "last_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_checked_at": "2026-12-19T15:24:06.595Z",
     "status": "unknown",
     "classification": {
       "method": "tartu-announced-application-round",
@@ -270,16 +751,55 @@
     }
   },
   {
+    "id": "cc7412932136a81877a51869",
+    "title": "Exchange studies: Tbilisi State University",
+    "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-b5ea22a8-1cc5-4ea4-b388-37b393882d67",
+    "source": "ee-university-of-tartu",
+    "source_url": "https://ut.ee/en/open-calls",
+    "published_at": null,
+    "summary": "University of Tartu students only. Programme: Inter-university cooperation agreement Study period: 1-2 semesters (academic year: Oct-July) Target group: students from all study levels and faculties Language of instruction: Georgian and English, it is also possible to study Georgian and Russian language. Master programmes taught in English : Eurasian and Caucasus studies; Economics; European Studies. - English proficiency: at least level B2 on CEF scale; - Proficiency in Georgian is not necessarily required (if student takes courses taught in English); - GPA at least 3,2. Courses taught in...",
+    "tags": [
+      "exchange",
+      "tuition-waiver"
+    ],
+    "location": null,
+    "deadline": "2027-01-14",
+    "language": "en",
+    "category": "training",
+    "categories": [
+      "training"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "GE"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "EE",
+    "created_at": "2026-12-19T15:24:06.595Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_checked_at": "2026-12-19T15:24:06.595Z",
+    "status": "open",
+    "classification": {
+      "method": "tartu-current-call-and-dated-partner",
+      "status": "classified",
+      "evidence": [
+        "https://ut.ee/en/open-calls",
+        "https://ut.ee/en/competitions-ut-partner-universities#accordion-b5ea22a8-1cc5-4ea4-b388-37b393882d67"
+      ]
+    }
+  },
+  {
     "id": "d3bb57c08b8219e7740e9edf",
-    "title": "Upcoming exchange round: AEN , REARI-RJ and MAUI Programme",
+    "title": "Exchange round: AEN , REARI-RJ and MAUI Programme",
     "url": "https://ut.ee/en/aen",
     "source": "ee-university-of-tartu",
     "source_url": "https://ut.ee/en/open-calls",
     "published_at": null,
-    "summary": "University of Tartu students only. Upcoming application round. Publisher application deadline or period: 14 January 2027. Target group: All study fields. Published support: No scholarship provided. Current application opening is not confirmed.",
+    "summary": "Application deadline: 14 January 2027. Target group: All study fields. Published support: No scholarship provided",
     "tags": [
-      "exchange",
-      "upcoming"
+      "exchange"
     ],
     "location": null,
     "deadline": "2027-01-14",
@@ -293,13 +813,13 @@
     "eligible_countries": [],
     "publisher_country": "EE",
     "created_at": "2026-11-30T12:14:10.733Z",
-    "updated_at": "2026-11-30T12:14:10.733Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
     "first_seen_at": "2026-11-30T12:14:10.733Z",
-    "last_seen_at": "2026-12-06T20:21:22.044Z",
-    "last_checked_at": "2026-12-06T20:21:22.044Z",
-    "status": "unknown",
+    "last_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_checked_at": "2026-12-19T15:24:06.595Z",
+    "status": "open",
     "classification": {
-      "method": "tartu-announced-application-round",
+      "method": "tartu-current-application-round",
       "status": "classified",
       "evidence": [
         "https://ut.ee/en/open-calls",
@@ -335,8 +855,8 @@
     "created_at": "2026-11-30T12:14:10.733Z",
     "updated_at": "2026-11-30T12:14:10.733Z",
     "first_seen_at": "2026-11-30T12:14:10.733Z",
-    "last_seen_at": "2026-12-06T20:21:22.044Z",
-    "last_checked_at": "2026-12-06T20:21:22.044Z",
+    "last_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_checked_at": "2026-12-19T15:24:06.595Z",
     "status": "unknown",
     "classification": {
       "method": "tartu-announced-application-round",
@@ -348,16 +868,16 @@
     }
   },
   {
-    "id": "e33ec161113fdf41ccf962e2",
-    "title": "Upcoming exchange round: University of Melbourne (Australia), Mayor University (Chile), UNAM (Mexico)",
-    "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-4b21fa6c-63bc-43b0-947a-a3f927b6d1d3",
+    "id": "e83a0fca5e6491b38650ba57",
+    "title": "Exchange studies: Dongguk University",
+    "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-164379b5-edaf-42ca-9d3e-3f8c9e5fb869",
     "source": "ee-university-of-tartu",
     "source_url": "https://ut.ee/en/open-calls",
     "published_at": null,
-    "summary": "University of Tartu students only. Upcoming application round. Publisher application deadline or period: 14 January 2027. Target group: All study fields. Published support: No scholarship provided. Current application opening is not confirmed.",
+    "summary": "University of Tartu students only. DONGGUK UNIVERSITY (DU) PProgramme: Inter-university cooperation agreement Study period: 1-2 semesters (Sept-Dec and/or March-June) Target group: students from all study levels and faculties Language of instruction: Korean and English Requirements: - English proficiency: at least level B2; - Average grade higher than 3. Application documents (in English): - Statement of purpose (letter of motivation); - Letter of recommendation from a supervisor or professor at UT; - Transcript of records (with average grade; in English); - Certificate on command of...",
     "tags": [
       "exchange",
-      "upcoming"
+      "tuition-waiver"
     ],
     "location": null,
     "deadline": "2027-01-14",
@@ -367,23 +887,63 @@
       "training"
     ],
     "kind": "opportunity",
-    "host_countries": [],
+    "host_countries": [
+      "KR"
+    ],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-11-30T12:14:10.733Z",
-    "updated_at": "2026-11-30T12:14:10.733Z",
-    "first_seen_at": "2026-11-30T12:14:10.733Z",
-    "last_seen_at": "2026-12-06T20:21:22.044Z",
-    "last_checked_at": "2026-12-06T20:21:22.044Z",
-    "status": "unknown",
+    "created_at": "2026-12-19T15:24:06.595Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_checked_at": "2026-12-19T15:24:06.595Z",
+    "status": "open",
     "classification": {
-      "method": "tartu-announced-application-round",
+      "method": "tartu-current-call-and-dated-partner",
       "status": "classified",
       "evidence": [
         "https://ut.ee/en/open-calls",
-        "https://ut.ee/en/competitions-ut-partner-universities#accordion-4b21fa6c-63bc-43b0-947a-a3f927b6d1d3",
-        "https://ut.ee/en/competitions-ut-partner-universities#accordion-0336477e-18f3-40c9-8bbc-ef47a81df682",
-        "https://ut.ee/en/competitions-ut-partner-universities#accordion-1610e8f4-35ae-48eb-b752-e234a763cfba"
+        "https://ut.ee/en/competitions-ut-partner-universities#accordion-164379b5-edaf-42ca-9d3e-3f8c9e5fb869"
+      ]
+    }
+  },
+  {
+    "id": "f1bed3b2723b567258d3aebf",
+    "title": "Exchange studies: Soongsil University",
+    "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-2027f5ae-c492-43b9-8520-788fce4b3fde",
+    "source": "ee-university-of-tartu",
+    "source_url": "https://ut.ee/en/open-calls",
+    "published_at": null,
+    "summary": "University of Tartu students only. SOONGSIL UNIVERSITY (SU) Programme: Inter-university cooperation agreement Study period: 1-2 semesters (Sept-Dec and/or March-June) Target group: students from all study levels and faculties Language of instruction: Korean and English, it is also possible to study Korean Language requirements: - English proficiency: at least level B2 on CEF scale; - Proficiency in Korean language is not necessarily required (if student takes courses taught in English). Application documents (in English): - Statement of purpose (letter of motivation); - Letter of...",
+    "tags": [
+      "exchange",
+      "tuition-waiver"
+    ],
+    "location": null,
+    "deadline": "2027-01-14",
+    "language": "en",
+    "category": "training",
+    "categories": [
+      "training"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "KR"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "EE",
+    "created_at": "2026-12-19T15:24:06.595Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_seen_at": "2026-12-19T15:24:06.595Z",
+    "last_checked_at": "2026-12-19T15:24:06.595Z",
+    "status": "open",
+    "classification": {
+      "method": "tartu-current-call-and-dated-partner",
+      "status": "classified",
+      "evidence": [
+        "https://ut.ee/en/open-calls",
+        "https://ut.ee/en/competitions-ut-partner-universities#accordion-2027f5ae-c492-43b9-8520-788fce4b3fde"
       ]
     }
   }
