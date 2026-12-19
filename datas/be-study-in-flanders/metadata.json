@@ -8,12 +8,11 @@
   "publisher_country": "BE",
   "publisher_type": "education-network",
   "attribution": "Study in Flanders (VLUHR) https://www.studyinflanders.be/ and the named programme administrators",
-  "status": "fail",
-  "last_attempt_at": "2026-12-19T14:45:56.296Z",
-  "last_success_at": "2026-12-08T21:58:46.654Z",
-  "last_checked_at": "2026-12-08T22:02:52.514Z",
+  "status": "success",
+  "last_attempt_at": "2026-12-19T14:51:48.823Z",
+  "last_success_at": "2026-12-19T14:51:48.823Z",
+  "last_checked_at": "2026-12-19T14:55:30.667Z",
   "record_count": 4,
-  "message": "Collection failed; last-good data preserved",
-  "error": "Reviewed facts or frontier changed: master-mind",
-  "failure_stage": "parse"
+  "message": "Validated refresh retains 4 Study in Flanders opportunities",
+  "error": null
 }
