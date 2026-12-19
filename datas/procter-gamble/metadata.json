@@ -5,12 +5,11 @@
   "website_url": "https://www.pgcareers.com/us/en",
   "publisher_country": "US",
   "attribution": "Procter & Gamble official early-career listings",
-  "status": "fail",
-  "last_attempt_at": "2026-12-18T20:50:02.810Z",
-  "last_success_at": "2026-12-17T20:48:40.124Z",
-  "last_checked_at": "2026-12-17T20:48:40.124Z",
-  "record_count": 47,
-  "message": "Collection failed; last-good data preserved",
-  "error": "P&G returned HTTP 410",
-  "failure_stage": "fetch"
+  "status": "success",
+  "last_attempt_at": "2026-12-19T14:44:02.649Z",
+  "last_success_at": "2026-12-19T14:44:02.649Z",
+  "last_checked_at": "2026-12-19T14:44:02.649Z",
+  "record_count": 46,
+  "message": "Validated complete US early-career inventory retains 46 opportunities",
+  "error": null
 }
