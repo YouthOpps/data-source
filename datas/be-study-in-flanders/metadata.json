@@ -9,11 +9,11 @@
   "publisher_type": "education-network",
   "attribution": "Study in Flanders (VLUHR) https://www.studyinflanders.be/ and the named programme administrators",
   "status": "fail",
-  "last_attempt_at": "2026-12-18T16:22:05.827Z",
+  "last_attempt_at": "2026-12-19T14:45:56.296Z",
   "last_success_at": "2026-12-08T21:58:46.654Z",
   "last_checked_at": "2026-12-08T22:02:52.514Z",
   "record_count": 4,
   "message": "Collection failed; last-good data preserved",
-  "error": "Required publisher input eligibility returned HTTP 404: https://www.studyinflanders.be/scholarships/master-mind-scholarships/eligibility-criteria",
-  "failure_stage": "fetch"
+  "error": "Reviewed facts or frontier changed: master-mind",
+  "failure_stage": "parse"
 }
