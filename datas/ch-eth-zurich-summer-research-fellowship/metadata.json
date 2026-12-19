@@ -7,12 +7,16 @@
   "publisher_country": "CH",
   "publisher_type": "university",
   "attribution": "ETH Zürich",
-  "status": "fail",
-  "last_attempt_at": "2026-12-19T14:53:37.432095Z",
-  "last_success_at": "2026-12-13T07:45:32.626716Z",
-  "last_checked_at": "2026-12-13T07:47:10.256900Z",
-  "record_count": 1,
-  "message": "Collection failed; retained the last successful dataset",
-  "failure_stage": "collection",
-  "error": "The source could not produce a validated current fellowship cohort"
+  "status": "success",
+  "last_attempt_at": "2026-12-19T15:15:21.109451Z",
+  "last_success_at": "2026-12-19T15:15:21.109451Z",
+  "last_checked_at": "2026-12-19T15:17:19.146110Z",
+  "record_count": 0,
+  "message": "ETH confirms the application window is closed after the previous cutoff",
+  "failure_stage": null,
+  "error": null,
+  "closed_cohort": {
+    "id": "ch-eth-zurich-summer-research-fellowship-2027",
+    "deadline": "2026-12-16T12:00:00Z"
+  }
 }
