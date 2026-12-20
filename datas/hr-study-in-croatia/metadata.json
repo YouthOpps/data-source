@@ -8,11 +8,12 @@
   "publisher_country": "HR",
   "publisher_type": "national-education-agency",
   "attribution": "Study in Croatia https://www.studyincroatia.hr/; Agency for Mobility and EU Programmes and the named programme administrators",
-  "status": "success",
-  "last_attempt_at": "2026-12-19T19:57:51.733Z",
+  "status": "fail",
+  "last_attempt_at": "2026-12-20T20:18:30.784Z",
   "last_success_at": "2026-12-19T19:57:51.733Z",
   "last_checked_at": "2026-12-19T20:05:19.829Z",
   "record_count": 9,
-  "message": "Validated refresh retains 9 reviewed Study in Croatia opportunities",
-  "error": null
+  "message": "Collection failed; last-good data preserved",
+  "error": "Required publisher input disclaimer: Unreviewed public source route",
+  "failure_stage": "access"
 }
