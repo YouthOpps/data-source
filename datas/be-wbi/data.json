@@ -22,8 +22,8 @@
     "created_at": "2026-10-09T01:23:05.620Z",
     "updated_at": "2026-11-17T08:36:22.712Z",
     "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-20T13:16:33.979Z",
-    "last_checked_at": "2026-12-20T13:22:32.593Z",
+    "last_seen_at": "2026-12-21T16:51:21.292Z",
+    "last_checked_at": "2026-12-21T16:57:43.267Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -57,8 +57,8 @@
     "created_at": "2026-10-09T01:23:05.620Z",
     "updated_at": "2026-11-17T08:36:22.712Z",
     "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-20T13:16:33.979Z",
-    "last_checked_at": "2026-12-20T13:22:32.593Z",
+    "last_seen_at": "2026-12-21T16:51:21.292Z",
+    "last_checked_at": "2026-12-21T16:57:43.267Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -92,8 +92,8 @@
     "created_at": "2026-10-09T01:23:05.620Z",
     "updated_at": "2026-11-17T08:36:22.712Z",
     "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-20T13:16:33.979Z",
-    "last_checked_at": "2026-12-20T13:22:32.593Z",
+    "last_seen_at": "2026-12-21T16:51:21.292Z",
+    "last_checked_at": "2026-12-21T16:57:43.267Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -127,8 +127,8 @@
     "created_at": "2026-10-09T01:23:05.620Z",
     "updated_at": "2026-11-17T08:36:22.712Z",
     "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-20T13:16:33.979Z",
-    "last_checked_at": "2026-12-20T13:22:32.593Z",
+    "last_seen_at": "2026-12-21T16:51:21.292Z",
+    "last_checked_at": "2026-12-21T16:57:43.267Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -164,8 +164,8 @@
     "created_at": "2026-10-09T01:23:05.620Z",
     "updated_at": "2026-11-17T08:36:22.712Z",
     "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-20T13:16:33.979Z",
-    "last_checked_at": "2026-12-20T13:22:32.593Z",
+    "last_seen_at": "2026-12-21T16:51:21.292Z",
+    "last_checked_at": "2026-12-21T16:57:43.267Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -199,8 +199,8 @@
     "created_at": "2026-11-20T16:09:25.049Z",
     "updated_at": "2026-11-20T16:09:25.049Z",
     "first_seen_at": "2026-11-20T16:09:25.049Z",
-    "last_seen_at": "2026-12-20T13:16:33.979Z",
-    "last_checked_at": "2026-12-20T13:22:32.593Z",
+    "last_seen_at": "2026-12-21T16:51:21.292Z",
+    "last_checked_at": "2026-12-21T16:57:43.267Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -236,8 +236,8 @@
     "created_at": "2026-10-09T01:23:05.620Z",
     "updated_at": "2026-11-17T08:36:22.712Z",
     "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-20T13:16:33.979Z",
-    "last_checked_at": "2026-12-20T13:22:32.593Z",
+    "last_seen_at": "2026-12-21T16:51:21.292Z",
+    "last_checked_at": "2026-12-21T16:57:43.267Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -273,8 +273,8 @@
     "created_at": "2026-10-09T01:23:05.620Z",
     "updated_at": "2026-11-17T08:36:22.712Z",
     "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-20T13:16:33.979Z",
-    "last_checked_at": "2026-12-20T13:22:32.593Z",
+    "last_seen_at": "2026-12-21T16:51:21.292Z",
+    "last_checked_at": "2026-12-21T16:57:43.267Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -312,8 +312,8 @@
     "created_at": "2026-10-09T01:23:05.620Z",
     "updated_at": "2026-11-17T08:36:22.712Z",
     "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-20T13:16:33.979Z",
-    "last_checked_at": "2026-12-20T13:22:32.593Z",
+    "last_seen_at": "2026-12-21T16:51:21.292Z",
+    "last_checked_at": "2026-12-21T16:57:43.267Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -321,6 +321,41 @@
       "evidence": [
         "Wallonie-Bruxelles International (WBI) – www.wbi.be",
         "Publisher article node 705"
+      ]
+    }
+  },
+  {
+    "id": "57560522ef4d0c4904284270",
+    "title": "Bénéficier d'une formation en droit international à l’Académie de droit international de La Haye",
+    "url": "https://www.wbi.be/fr/aide-service/beneficier-dune-formation-droit-international-lacademie-droit-international-haye",
+    "source": "be-wbi",
+    "source_url": "https://www.wbi.be/en/bourses",
+    "published_at": null,
+    "summary": "WBI publishes training support and application information.",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-01-31",
+    "language": "fr",
+    "category": "training",
+    "categories": [
+      "training"
+    ],
+    "kind": "opportunity",
+    "host_countries": [],
+    "eligible_countries": [],
+    "publisher_country": "BE",
+    "created_at": "2026-12-21T16:51:21.292Z",
+    "updated_at": "2026-12-21T16:51:21.292Z",
+    "first_seen_at": "2026-12-21T16:51:21.292Z",
+    "last_seen_at": "2026-12-21T16:51:21.292Z",
+    "last_checked_at": "2026-12-21T16:57:43.267Z",
+    "status": "unknown",
+    "classification": {
+      "method": "official-structured-facts",
+      "status": "classified",
+      "evidence": [
+        "Wallonie-Bruxelles International (WBI) – www.wbi.be",
+        "Publisher article node 24526"
       ]
     }
   },
@@ -347,8 +382,8 @@
     "created_at": "2026-10-09T01:23:05.620Z",
     "updated_at": "2026-11-17T08:36:22.712Z",
     "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-20T13:16:33.979Z",
-    "last_checked_at": "2026-12-20T13:22:32.593Z",
+    "last_seen_at": "2026-12-21T16:51:21.292Z",
+    "last_checked_at": "2026-12-21T16:57:43.267Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -382,8 +417,8 @@
     "created_at": "2026-10-09T01:23:05.620Z",
     "updated_at": "2026-11-17T08:36:22.712Z",
     "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-20T13:16:33.979Z",
-    "last_checked_at": "2026-12-20T13:22:32.593Z",
+    "last_seen_at": "2026-12-21T16:51:21.292Z",
+    "last_checked_at": "2026-12-21T16:57:43.267Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -391,6 +426,41 @@
       "evidence": [
         "Wallonie-Bruxelles International (WBI) – www.wbi.be",
         "Publisher article node 24819"
+      ]
+    }
+  },
+  {
+    "id": "797a183e4bed4c5e31bbc179",
+    "title": "Appel à candidatures | Contributeur.trice pour le projet Interreg Grande Région \"PasserelleAdminGR\"",
+    "url": "https://www.wbi.be/fr/actualites/appel-candidatures-contributeurtrice-projet-interreg-grande-region-passerelleadmingr",
+    "source": "be-wbi",
+    "source_url": "https://www.wbi.be/en/bourses",
+    "published_at": null,
+    "summary": "WBI publishes this opportunity in its official catalogue or calls index.",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-01-12",
+    "language": "fr",
+    "category": "other",
+    "categories": [
+      "other"
+    ],
+    "kind": "unknown",
+    "host_countries": [],
+    "eligible_countries": [],
+    "publisher_country": "BE",
+    "created_at": "2026-12-21T16:51:21.292Z",
+    "updated_at": "2026-12-21T16:51:21.292Z",
+    "first_seen_at": "2026-12-21T16:51:21.292Z",
+    "last_seen_at": "2026-12-21T16:51:21.292Z",
+    "last_checked_at": "2026-12-21T16:57:43.267Z",
+    "status": "unknown",
+    "classification": {
+      "method": "official-structured-facts",
+      "status": "unknown",
+      "evidence": [
+        "Wallonie-Bruxelles International (WBI) – www.wbi.be",
+        "Publisher article node 25199"
       ]
     }
   },
@@ -417,8 +487,8 @@
     "created_at": "2026-11-17T08:36:22.712Z",
     "updated_at": "2026-11-17T08:36:22.712Z",
     "first_seen_at": "2026-11-17T08:36:22.712Z",
-    "last_seen_at": "2026-12-20T13:16:33.979Z",
-    "last_checked_at": "2026-12-20T13:22:32.593Z",
+    "last_seen_at": "2026-12-21T16:51:21.292Z",
+    "last_checked_at": "2026-12-21T16:57:43.267Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -452,8 +522,8 @@
     "created_at": "2026-12-15T03:35:09.282Z",
     "updated_at": "2026-12-15T03:35:09.282Z",
     "first_seen_at": "2026-12-15T03:35:09.282Z",
-    "last_seen_at": "2026-12-20T13:16:33.979Z",
-    "last_checked_at": "2026-12-20T13:22:32.593Z",
+    "last_seen_at": "2026-12-21T16:51:21.292Z",
+    "last_checked_at": "2026-12-21T16:57:43.267Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -487,8 +557,8 @@
     "created_at": "2026-10-09T01:23:05.620Z",
     "updated_at": "2026-11-17T08:36:22.712Z",
     "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-20T13:16:33.979Z",
-    "last_checked_at": "2026-12-20T13:22:32.593Z",
+    "last_seen_at": "2026-12-21T16:51:21.292Z",
+    "last_checked_at": "2026-12-21T16:57:43.267Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -522,8 +592,8 @@
     "created_at": "2026-10-09T01:23:05.620Z",
     "updated_at": "2026-11-17T08:36:22.712Z",
     "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-20T13:16:33.979Z",
-    "last_checked_at": "2026-12-20T13:22:32.593Z",
+    "last_seen_at": "2026-12-21T16:51:21.292Z",
+    "last_checked_at": "2026-12-21T16:57:43.267Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -557,8 +627,8 @@
     "created_at": "2026-10-09T01:23:05.620Z",
     "updated_at": "2026-11-17T08:36:22.712Z",
     "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-20T13:16:33.979Z",
-    "last_checked_at": "2026-12-20T13:22:32.593Z",
+    "last_seen_at": "2026-12-21T16:51:21.292Z",
+    "last_checked_at": "2026-12-21T16:57:43.267Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -592,8 +662,8 @@
     "created_at": "2026-10-09T01:23:05.620Z",
     "updated_at": "2026-11-17T08:36:22.712Z",
     "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-20T13:16:33.979Z",
-    "last_checked_at": "2026-12-20T13:22:32.593Z",
+    "last_seen_at": "2026-12-21T16:51:21.292Z",
+    "last_checked_at": "2026-12-21T16:57:43.267Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -627,8 +697,8 @@
     "created_at": "2026-10-09T01:23:05.620Z",
     "updated_at": "2026-11-17T08:36:22.712Z",
     "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-20T13:16:33.979Z",
-    "last_checked_at": "2026-12-20T13:22:32.593Z",
+    "last_seen_at": "2026-12-21T16:51:21.292Z",
+    "last_checked_at": "2026-12-21T16:57:43.267Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -662,8 +732,8 @@
     "created_at": "2026-10-09T01:23:05.620Z",
     "updated_at": "2026-11-17T08:36:22.712Z",
     "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-20T13:16:33.979Z",
-    "last_checked_at": "2026-12-20T13:22:32.593Z",
+    "last_seen_at": "2026-12-21T16:51:21.292Z",
+    "last_checked_at": "2026-12-21T16:57:43.267Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -697,8 +767,8 @@
     "created_at": "2026-10-09T01:23:05.620Z",
     "updated_at": "2026-11-17T08:36:22.712Z",
     "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-20T13:16:33.979Z",
-    "last_checked_at": "2026-12-20T13:22:32.593Z",
+    "last_seen_at": "2026-12-21T16:51:21.292Z",
+    "last_checked_at": "2026-12-21T16:57:43.267Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -706,6 +776,41 @@
       "evidence": [
         "Wallonie-Bruxelles International (WBI) – www.wbi.be",
         "Publisher article node 8641"
+      ]
+    }
+  },
+  {
+    "id": "cd6d1fb34d11467354165a95",
+    "title": "Appel à candidatures | Bénéficier d'une formation en droit international à l’ADI (La Haye)",
+    "url": "https://www.wbi.be/fr/actualites/appel-candidatures-beneficier-dune-formation-droit-international-ladi-haye-2",
+    "source": "be-wbi",
+    "source_url": "https://www.wbi.be/en/bourses",
+    "published_at": null,
+    "summary": "WBI publishes training support and application information.",
+    "tags": [],
+    "location": null,
+    "deadline": null,
+    "language": "fr",
+    "category": "training",
+    "categories": [
+      "training"
+    ],
+    "kind": "opportunity",
+    "host_countries": [],
+    "eligible_countries": [],
+    "publisher_country": "BE",
+    "created_at": "2026-12-21T16:51:21.292Z",
+    "updated_at": "2026-12-21T16:51:21.292Z",
+    "first_seen_at": "2026-12-21T16:51:21.292Z",
+    "last_seen_at": "2026-12-21T16:51:21.292Z",
+    "last_checked_at": "2026-12-21T16:57:43.267Z",
+    "status": "unknown",
+    "classification": {
+      "method": "official-structured-facts",
+      "status": "classified",
+      "evidence": [
+        "Wallonie-Bruxelles International (WBI) – www.wbi.be",
+        "Publisher article node 25197"
       ]
     }
   },
@@ -732,8 +837,8 @@
     "created_at": "2026-10-09T01:23:05.620Z",
     "updated_at": "2026-11-17T08:36:22.712Z",
     "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-20T13:16:33.979Z",
-    "last_checked_at": "2026-12-20T13:22:32.593Z",
+    "last_seen_at": "2026-12-21T16:51:21.292Z",
+    "last_checked_at": "2026-12-21T16:57:43.267Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -767,8 +872,8 @@
     "created_at": "2026-10-09T01:23:05.620Z",
     "updated_at": "2026-11-17T08:36:22.712Z",
     "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-20T13:16:33.979Z",
-    "last_checked_at": "2026-12-20T13:22:32.593Z",
+    "last_seen_at": "2026-12-21T16:51:21.292Z",
+    "last_checked_at": "2026-12-21T16:57:43.267Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
