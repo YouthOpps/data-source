@@ -6,13 +6,12 @@
   "language": "hu/en",
   "publisher_country": "HU",
   "publisher_type": "foundation",
-  "status": "fail",
-  "last_attempt_at": "2026-12-21T23:32:37.239Z",
-  "last_success_at": "2026-12-20T20:34:02.773Z",
-  "last_checked_at": "2026-12-20T20:34:02.773Z",
+  "status": "success",
+  "last_attempt_at": "2026-12-22T21:54:25.110Z",
+  "last_success_at": "2026-12-22T21:54:25.110Z",
+  "last_checked_at": "2026-12-22T21:54:25.110Z",
   "record_count": 2,
-  "message": "Collection failed; last-good data preserved",
-  "error": "No published award cards with titles and deadlines; page=https://fulbright.hu/; http=200; response_bytes=13608; response_sha256=1107d609dea1cd1b92b9f4991df965c969780a5d2d07ac0c34b2f5fed546e59f",
-  "attribution": "Hungarian-American Fulbright Commission",
-  "failure_stage": "parse"
+  "message": "Validated refresh retains 2 records",
+  "error": null,
+  "attribution": "Hungarian-American Fulbright Commission"
 }
