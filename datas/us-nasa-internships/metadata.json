@@ -7,9 +7,9 @@
   "publisher_country": "US",
   "publisher_type": "public-institution",
   "status": "success",
-  "last_attempt_at": "2026-12-22T13:53:22.400Z",
-  "last_success_at": "2026-12-22T13:53:22.400Z",
-  "last_checked_at": "2026-12-22T13:53:22.400Z",
+  "last_attempt_at": "2026-12-23T13:36:38.638Z",
+  "last_success_at": "2026-12-23T13:36:38.638Z",
+  "last_checked_at": "2026-12-23T13:36:38.638Z",
   "record_count": 1,
   "message": "Validated refresh retains 1 records",
   "error": null
