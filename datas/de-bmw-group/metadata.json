@@ -8,11 +8,11 @@
   "publisher_country": "DE",
   "publisher_type": "company",
   "status": "success",
-  "last_attempt_at": "2026-12-23T22:48:08.040Z",
-  "last_success_at": "2026-12-23T22:48:08.040Z",
-  "last_checked_at": "2026-12-23T23:04:04.657Z",
-  "record_count": 691,
-  "message": "Validated refresh retains 691 validated BMW youth-vacancy records",
+  "last_attempt_at": "2026-12-24T22:43:57.883Z",
+  "last_success_at": "2026-12-24T22:43:57.883Z",
+  "last_checked_at": "2026-12-24T22:59:56.702Z",
+  "record_count": 681,
+  "message": "Validated refresh retains 681 validated BMW youth-vacancy records",
   "error": null,
   "attribution": "Source: BMW Group public jobfinder"
 }
