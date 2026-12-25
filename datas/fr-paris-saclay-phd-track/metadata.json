@@ -1,0 +1,18 @@
+{
+  "source": "fr-paris-saclay-phd-track",
+  "display_name": "Université Paris-Saclay",
+  "source_url": "https://www.universite-paris-saclay.fr/phd-track-programme-daccompagnement-vers-le-doctorat",
+  "website_url": "https://www.universite-paris-saclay.fr/",
+  "language": "fr",
+  "publisher_type": "university",
+  "publisher_country": "FR",
+  "attribution": "Source: Université Paris-Saclay, PhD Track",
+  "status": "success",
+  "record_count": 1,
+  "last_attempt_at": "2026-12-25T10:34:38.126Z",
+  "last_success_at": "2026-12-25T10:36:01.834Z",
+  "last_checked_at": "2026-12-25T10:36:01.834Z",
+  "message": "Collected and checked the official PhD Track announcement",
+  "failure_stage": null,
+  "error": null
+}
