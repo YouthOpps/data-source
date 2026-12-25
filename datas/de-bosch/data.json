@@ -5,13 +5,13 @@
     "url": "https://www.bosch.ca/careers/students-and-graduates/",
     "source": "de-bosch",
     "source_url": "https://www.bosch.com/careers/",
+    "publisher_country": "DE",
+    "language": "en",
     "published_at": null,
-    "summary": "Graduate specialist development through rotations across functions, divisions and locations, with mentoring from experienced managers. The programme develops subject expertise and professional responsibility. This overview does not establish a current vacancy, specific entry threshold or closing date.",
-    "summary_language": "en",
     "tags": [],
     "location": null,
-    "deadline": null,
-    "language": "en",
+    "summary": "The programme includes rotations between assignments. Bosch describes mentoring for participants. Check Bosch for current openings and application dates.",
+    "summary_language": "en",
     "category": "training",
     "categories": [
       "training",
@@ -22,20 +22,20 @@
       "CA"
     ],
     "eligible_countries": [],
-    "publisher_country": "DE",
-    "created_at": "2026-10-10T19:42:24.176Z",
-    "updated_at": "2026-10-10T19:49:42.426Z",
-    "first_seen_at": "2026-10-10T19:42:24.176Z",
-    "last_seen_at": "2026-10-20T15:34:39.215Z",
-    "last_checked_at": "2026-10-20T15:47:53.940Z",
+    "deadline": null,
     "status": "unknown",
     "classification": {
-      "method": "editorial-review",
+      "method": "bosch-programme-section",
       "status": "classified",
       "evidence": [
         "https://www.bosch.ca/careers/students-and-graduates/"
       ]
-    }
+    },
+    "created_at": "2026-10-10T19:42:24.176Z",
+    "first_seen_at": "2026-10-10T19:42:24.176Z",
+    "updated_at": "2026-12-25T23:18:54.165Z",
+    "last_checked_at": "2026-12-25T23:18:54.165Z",
+    "last_seen_at": "2026-12-25T23:18:54.165Z"
   },
   {
     "id": "2ab1e61963194887923ac04f",
@@ -43,13 +43,13 @@
     "url": "https://www.bosch.com.sg/careers/students-and-graduates/final-thesis/",
     "source": "de-bosch",
     "source_url": "https://www.bosch.com/careers/",
+    "publisher_country": "DE",
+    "language": "en",
     "published_at": null,
-    "summary": "Bachelor’s and master’s thesis opportunities combining university study with practical work alongside Bosch specialists. Participants receive a personal mentor and access to relevant expertise, while developing professional contacts. Sound subject knowledge, curiosity, flexibility, creativity and teamwork are expected.",
-    "summary_language": "en",
     "tags": [],
     "location": null,
-    "deadline": null,
-    "language": "en",
+    "summary": "Bosch provides information about Singapore Bachelor’s and Master’s Thesis Programme. Check Bosch for current openings and application dates.",
+    "summary_language": "en",
     "category": "training",
     "categories": [
       "training"
@@ -59,20 +59,20 @@
       "SG"
     ],
     "eligible_countries": [],
-    "publisher_country": "DE",
-    "created_at": "2026-10-10T19:42:24.176Z",
-    "updated_at": "2026-10-10T19:49:42.426Z",
-    "first_seen_at": "2026-10-10T19:42:24.176Z",
-    "last_seen_at": "2026-10-20T15:34:39.215Z",
-    "last_checked_at": "2026-10-20T15:47:53.940Z",
+    "deadline": null,
     "status": "unknown",
     "classification": {
-      "method": "editorial-review",
+      "method": "bosch-programme-section",
       "status": "classified",
       "evidence": [
         "https://www.bosch.com.sg/careers/students-and-graduates/final-thesis/"
       ]
-    }
+    },
+    "created_at": "2026-10-10T19:42:24.176Z",
+    "first_seen_at": "2026-10-10T19:42:24.176Z",
+    "updated_at": "2026-12-25T23:18:54.165Z",
+    "last_checked_at": "2026-12-25T23:18:54.165Z",
+    "last_seen_at": "2026-12-25T23:18:54.165Z"
   },
   {
     "id": "2f09fb67517ebd645f7784a2",
@@ -80,13 +80,13 @@
     "url": "https://www.bosch.us/careers/start-your-career/students/",
     "source": "de-bosch",
     "source_url": "https://www.bosch.com/careers/",
+    "publisher_country": "DE",
+    "language": "en",
     "published_at": null,
-    "summary": "A US co-op programme with select universities, combining academic study with practical work, structured training and increasing responsibilities. Applicants must be at least 18, enrolled at an accredited university for a related bachelor’s or master’s degree, and have an overall GPA of at least 3.0.",
-    "summary_language": "en",
     "tags": [],
     "location": null,
-    "deadline": null,
-    "language": "en",
+    "summary": "Bosch specifies enrolment at an accredited university. Listed degree levels are bachelor’s and master’s. The listed GPA threshold is 3.0. The co-op combines university study with practical work. Check Bosch for current openings and application dates.",
+    "summary_language": "en",
     "category": "training",
     "categories": [
       "training",
@@ -97,20 +97,20 @@
       "US"
     ],
     "eligible_countries": [],
-    "publisher_country": "DE",
-    "created_at": "2026-10-10T19:42:24.176Z",
-    "updated_at": "2026-10-10T19:49:42.426Z",
-    "first_seen_at": "2026-10-10T19:42:24.176Z",
-    "last_seen_at": "2026-10-20T15:34:39.215Z",
-    "last_checked_at": "2026-10-20T15:47:53.940Z",
+    "deadline": null,
     "status": "unknown",
     "classification": {
-      "method": "editorial-review",
+      "method": "bosch-programme-section",
       "status": "classified",
       "evidence": [
         "https://www.bosch.us/careers/start-your-career/students/"
       ]
-    }
+    },
+    "created_at": "2026-10-10T19:42:24.176Z",
+    "first_seen_at": "2026-10-10T19:42:24.176Z",
+    "updated_at": "2026-12-25T23:18:54.165Z",
+    "last_checked_at": "2026-12-25T23:18:54.165Z",
+    "last_seen_at": "2026-12-25T23:18:54.165Z"
   },
   {
     "id": "2f8779c58f7cdd69a1c23698",
@@ -118,13 +118,13 @@
     "url": "https://www.bosch.com.sg/careers/students-and-graduates/junior-managers-program/",
     "source": "de-bosch",
     "source_url": "https://www.bosch.com/careers/",
+    "publisher_country": "DE",
+    "language": "en",
     "published_at": null,
-    "summary": "Singapore graduate management programme with 18–24 months of functional rotations, an assignment abroad, mentoring and seminars. Requires outstanding bachelor’s or master’s results in IT, engineering, sciences or business, foreign experience, and fresh-graduate status or fewer than three years of experience.",
-    "summary_language": "en",
     "tags": [],
     "location": null,
-    "deadline": null,
-    "language": "en",
+    "summary": "Bosch specifies a completed bachelor’s or master’s degree. Listed degree disciplines include IT, engineering, sciences, business. Bosch specifies strong academic results. Fresh graduates or applicants with fewer than 3 years of experience are listed. Bosch describes mentoring for participants. Check Bosch for current openings and application dates.",
+    "summary_language": "en",
     "category": "training",
     "categories": [
       "training",
@@ -135,20 +135,20 @@
       "SG"
     ],
     "eligible_countries": [],
-    "publisher_country": "DE",
-    "created_at": "2026-10-10T19:42:24.176Z",
-    "updated_at": "2026-10-10T19:49:42.426Z",
-    "first_seen_at": "2026-10-10T19:42:24.176Z",
-    "last_seen_at": "2026-10-20T15:34:39.215Z",
-    "last_checked_at": "2026-10-20T15:47:53.940Z",
+    "deadline": null,
     "status": "unknown",
     "classification": {
-      "method": "editorial-review",
+      "method": "bosch-programme-section",
       "status": "classified",
       "evidence": [
         "https://www.bosch.com.sg/careers/students-and-graduates/junior-managers-program/"
       ]
-    }
+    },
+    "created_at": "2026-10-10T19:42:24.176Z",
+    "first_seen_at": "2026-10-10T19:42:24.176Z",
+    "updated_at": "2026-12-25T23:18:54.165Z",
+    "last_checked_at": "2026-12-25T23:18:54.165Z",
+    "last_seen_at": "2026-12-25T23:18:54.165Z"
   },
   {
     "id": "36ee41e7c21d8d979c7a66f0",
@@ -156,13 +156,13 @@
     "url": "https://www.bosch.in/careers/students-and-graduates/commercial-management-trainee-program/",
     "source": "de-bosch",
     "source_url": "https://www.bosch.com/careers/",
+    "publisher_country": "DE",
+    "language": "en",
     "published_at": null,
-    "summary": "An 18-month management-graduate programme with practical assignments, projects, seminars and senior guidance. Requires full-time management graduates from Bosch-selected institutes and first-class results throughout academics, including postgraduate study. Applications go through institute placement offices, followed by assessments and interviews.",
-    "summary_language": "en",
     "tags": [],
     "location": null,
-    "deadline": null,
-    "language": "en",
+    "summary": "Bosch specifies full-time management graduates. Bosch lists first-class academic results. Bosch lists the institution’s placement office as a recruitment contact. Check Bosch for current openings and application dates.",
+    "summary_language": "en",
     "category": "training",
     "categories": [
       "training",
@@ -173,20 +173,20 @@
       "IN"
     ],
     "eligible_countries": [],
-    "publisher_country": "DE",
-    "created_at": "2026-10-10T19:42:24.176Z",
-    "updated_at": "2026-10-10T19:49:42.426Z",
-    "first_seen_at": "2026-10-10T19:42:24.176Z",
-    "last_seen_at": "2026-10-20T15:34:39.215Z",
-    "last_checked_at": "2026-10-20T15:47:53.940Z",
+    "deadline": null,
     "status": "unknown",
     "classification": {
-      "method": "editorial-review",
+      "method": "bosch-programme-section",
       "status": "classified",
       "evidence": [
         "https://www.bosch.in/careers/students-and-graduates/commercial-management-trainee-program/"
       ]
-    }
+    },
+    "created_at": "2026-10-10T19:42:24.176Z",
+    "first_seen_at": "2026-10-10T19:42:24.176Z",
+    "updated_at": "2026-12-25T23:18:54.165Z",
+    "last_checked_at": "2026-12-25T23:18:54.165Z",
+    "last_seen_at": "2026-12-25T23:18:54.165Z"
   },
   {
     "id": "3b2006ede87f379f60cf4b43",
@@ -194,13 +194,13 @@
     "url": "https://www.bosch.africa/careers/students-and-graduates/",
     "source": "de-bosch",
     "source_url": "https://www.bosch.com/careers/",
+    "publisher_country": "DE",
+    "language": "en",
     "published_at": null,
-    "summary": "Graduate development through rotations across functions, divisions and locations, supported by experienced managers. Participants build specialist knowledge and take responsibility through practical assignments. Specific locations, entry conditions, vacancies and closing dates must be checked with Bosch.",
-    "summary_language": "en",
     "tags": [],
     "location": null,
-    "deadline": null,
-    "language": "en",
+    "summary": "The programme includes rotations between assignments. Bosch describes mentoring for participants. Check Bosch for current openings and application dates.",
+    "summary_language": "en",
     "category": "training",
     "categories": [
       "training",
@@ -209,20 +209,20 @@
     "kind": "programme-overview",
     "host_countries": [],
     "eligible_countries": [],
-    "publisher_country": "DE",
-    "created_at": "2026-10-10T19:42:24.176Z",
-    "updated_at": "2026-10-10T19:49:42.426Z",
-    "first_seen_at": "2026-10-10T19:42:24.176Z",
-    "last_seen_at": "2026-10-20T15:34:39.215Z",
-    "last_checked_at": "2026-10-20T15:47:53.940Z",
+    "deadline": null,
     "status": "unknown",
     "classification": {
-      "method": "editorial-review",
+      "method": "bosch-programme-section",
       "status": "classified",
       "evidence": [
         "https://www.bosch.africa/careers/students-and-graduates/"
       ]
-    }
+    },
+    "created_at": "2026-10-10T19:42:24.176Z",
+    "first_seen_at": "2026-10-10T19:42:24.176Z",
+    "updated_at": "2026-12-25T23:18:54.165Z",
+    "last_checked_at": "2026-12-25T23:18:54.165Z",
+    "last_seen_at": "2026-12-25T23:18:54.165Z"
   },
   {
     "id": "3dd0a5b3d5122dbf40b4258f",
@@ -230,13 +230,13 @@
     "url": "https://www.bosch.com.sg/careers/students-and-graduates/students-bosch/",
     "source": "de-bosch",
     "source_url": "https://www.bosch.com/careers/",
+    "publisher_country": "DE",
+    "language": "en",
     "published_at": null,
-    "summary": "An invitation-based development network: strong Bosch internship performance can lead to an invitation, and STEM students may be considered. Participants receive specialist mentoring, HR career guidance, events and peer networking, with opportunities for international internships. Admission is not an unrestricted public application.",
-    "summary_language": "en",
     "tags": [],
     "location": null,
-    "deadline": null,
-    "language": "en",
+    "summary": "Bosch describes an invitation route linked to internship experience. Bosch describes mentoring for participants. Check Bosch for current openings and application dates.",
+    "summary_language": "en",
     "category": "training",
     "categories": [
       "training",
@@ -245,20 +245,20 @@
     "kind": "programme-overview",
     "host_countries": [],
     "eligible_countries": [],
-    "publisher_country": "DE",
-    "created_at": "2026-10-10T19:42:24.176Z",
-    "updated_at": "2026-10-10T19:49:42.426Z",
-    "first_seen_at": "2026-10-10T19:42:24.176Z",
-    "last_seen_at": "2026-10-20T15:34:39.215Z",
-    "last_checked_at": "2026-10-20T15:47:53.940Z",
+    "deadline": null,
     "status": "unknown",
     "classification": {
-      "method": "editorial-review",
+      "method": "bosch-programme-section",
       "status": "classified",
       "evidence": [
         "https://www.bosch.com.sg/careers/students-and-graduates/students-bosch/"
       ]
-    }
+    },
+    "created_at": "2026-10-10T19:42:24.176Z",
+    "first_seen_at": "2026-10-10T19:42:24.176Z",
+    "updated_at": "2026-12-25T23:18:54.165Z",
+    "last_checked_at": "2026-12-25T23:18:54.165Z",
+    "last_seen_at": "2026-12-25T23:18:54.165Z"
   },
   {
     "id": "4ca6e978d1c26e25b1796e5a",
@@ -266,13 +266,13 @@
     "url": "https://www.bosch.in/careers/students-and-graduates/technical-management-trainee-program/",
     "source": "de-bosch",
     "source_url": "https://www.bosch.com/careers/",
+    "publisher_country": "DE",
+    "language": "en",
     "published_at": null,
-    "summary": "An 18-month engineering-graduate training programme combining classroom learning, workplace assignments, projects and mentoring. Applicants must be full-time engineering graduates from Bosch-selected institutes with at least 65% throughout academics. Apply through the institute placement office; selection includes assessments and interviews.",
-    "summary_language": "en",
     "tags": [],
     "location": null,
-    "deadline": null,
-    "language": "en",
+    "summary": "Bosch specifies full-time engineering graduates. The listed academic percentage is 65% and above. Training combines classroom and workplace learning. Bosch lists the institution’s placement office as a recruitment contact. Check Bosch for current openings and application dates.",
+    "summary_language": "en",
     "category": "training",
     "categories": [
       "training",
@@ -283,20 +283,20 @@
       "IN"
     ],
     "eligible_countries": [],
-    "publisher_country": "DE",
-    "created_at": "2026-10-10T19:42:24.176Z",
-    "updated_at": "2026-10-10T19:49:42.426Z",
-    "first_seen_at": "2026-10-10T19:42:24.176Z",
-    "last_seen_at": "2026-10-20T15:34:39.215Z",
-    "last_checked_at": "2026-10-20T15:47:53.940Z",
+    "deadline": null,
     "status": "unknown",
     "classification": {
-      "method": "editorial-review",
+      "method": "bosch-programme-section",
       "status": "classified",
       "evidence": [
         "https://www.bosch.in/careers/students-and-graduates/technical-management-trainee-program/"
       ]
-    }
+    },
+    "created_at": "2026-10-10T19:42:24.176Z",
+    "first_seen_at": "2026-10-10T19:42:24.176Z",
+    "updated_at": "2026-12-25T23:18:54.165Z",
+    "last_checked_at": "2026-12-25T23:18:54.165Z",
+    "last_seen_at": "2026-12-25T23:18:54.165Z"
   },
   {
     "id": "5daa3730a4f06941a7528b2b",
@@ -304,13 +304,13 @@
     "url": "https://www.bosch.com.sg/careers/students-and-graduates/phd/",
     "source": "de-bosch",
     "source_url": "https://www.bosch.com/careers/",
+    "publisher_country": "DE",
+    "language": "en",
     "published_at": null,
-    "summary": "Doctoral research supported through a 2–4-year temporary work contract, specialist mentoring and a PhD candidate network. Requires a completed bachelor’s or master’s degree with top grades; technical disciplines are preferred, and practical or overseas experience is ideal. Financial support is stated without an amount.",
-    "summary_language": "en",
     "tags": [],
     "location": null,
-    "deadline": null,
-    "language": "en",
+    "summary": "The programme supports doctoral research. Check Bosch for current openings and application dates.",
+    "summary_language": "en",
     "category": "training",
     "categories": [
       "training",
@@ -321,20 +321,20 @@
       "SG"
     ],
     "eligible_countries": [],
-    "publisher_country": "DE",
-    "created_at": "2026-10-10T19:42:24.176Z",
-    "updated_at": "2026-10-10T19:49:42.426Z",
-    "first_seen_at": "2026-10-10T19:42:24.176Z",
-    "last_seen_at": "2026-10-20T15:34:39.215Z",
-    "last_checked_at": "2026-10-20T15:47:53.940Z",
+    "deadline": null,
     "status": "unknown",
     "classification": {
-      "method": "editorial-review",
+      "method": "bosch-programme-section",
       "status": "classified",
       "evidence": [
         "https://www.bosch.com.sg/careers/students-and-graduates/phd/"
       ]
-    }
+    },
+    "created_at": "2026-10-10T19:42:24.176Z",
+    "first_seen_at": "2026-10-10T19:42:24.176Z",
+    "updated_at": "2026-12-25T23:18:54.165Z",
+    "last_checked_at": "2026-12-25T23:18:54.165Z",
+    "last_seen_at": "2026-12-25T23:18:54.165Z"
   },
   {
     "id": "5e81067ae579974bb50edc55",
@@ -342,13 +342,13 @@
     "url": "https://www.bosch.us/careers/start-your-career/students/",
     "source": "de-bosch",
     "source_url": "https://www.bosch.com/careers/",
+    "publisher_country": "DE",
+    "language": "en",
     "published_at": null,
-    "summary": "US internships offering degree-related practical work and team responsibilities. Applicants must be at least 18, enrolled at an accredited university in a related bachelor’s or master’s programme, and have an overall GPA of at least 3.0. Duration depends on the placement. Check Bosch for current openings.",
-    "summary_language": "en",
     "tags": [],
     "location": null,
-    "deadline": null,
-    "language": "en",
+    "summary": "Bosch specifies enrolment at an accredited university. Listed degree levels are bachelor’s and master’s. The listed GPA threshold is 3.0. Check Bosch for current openings and application dates.",
+    "summary_language": "en",
     "category": "internships",
     "categories": [
       "internships"
@@ -358,20 +358,55 @@
       "US"
     ],
     "eligible_countries": [],
-    "publisher_country": "DE",
-    "created_at": "2026-10-10T19:42:24.176Z",
-    "updated_at": "2026-10-10T19:49:42.426Z",
-    "first_seen_at": "2026-10-10T19:42:24.176Z",
-    "last_seen_at": "2026-10-20T15:34:39.215Z",
-    "last_checked_at": "2026-10-20T15:47:53.940Z",
+    "deadline": null,
     "status": "unknown",
     "classification": {
-      "method": "editorial-review",
+      "method": "bosch-programme-section",
       "status": "classified",
       "evidence": [
         "https://www.bosch.us/careers/start-your-career/students/"
       ]
-    }
+    },
+    "created_at": "2026-10-10T19:42:24.176Z",
+    "first_seen_at": "2026-10-10T19:42:24.176Z",
+    "updated_at": "2026-12-25T23:18:54.165Z",
+    "last_checked_at": "2026-12-25T23:18:54.165Z",
+    "last_seen_at": "2026-12-25T23:18:54.165Z"
+  },
+  {
+    "id": "647b316b0fb8d51d3f3218f2",
+    "title": "Bosch Junior Managers Program",
+    "url": "https://www.bosch.ca/careers/students-and-graduates/",
+    "source": "de-bosch",
+    "source_url": "https://www.bosch.com/careers/",
+    "publisher_country": "DE",
+    "language": "en",
+    "published_at": null,
+    "tags": [],
+    "location": null,
+    "summary": "Bosch describes mentoring for participants. Check Bosch for current openings and application dates.",
+    "summary_language": "en",
+    "category": "training",
+    "categories": [
+      "training"
+    ],
+    "kind": "programme-overview",
+    "host_countries": [],
+    "eligible_countries": [],
+    "deadline": null,
+    "status": "unknown",
+    "classification": {
+      "method": "bosch-programme-section",
+      "status": "classified",
+      "evidence": [
+        "https://www.bosch.ca/careers/students-and-graduates/"
+      ]
+    },
+    "created_at": "2026-12-25T23:18:54.165Z",
+    "first_seen_at": "2026-12-25T23:18:54.165Z",
+    "updated_at": "2026-12-25T23:18:54.165Z",
+    "last_checked_at": "2026-12-25T23:18:54.165Z",
+    "last_seen_at": "2026-12-25T23:18:54.165Z"
   },
   {
     "id": "6c267c1a98bd90b9793fdd6c",
@@ -379,13 +414,13 @@
     "url": "https://www.bosch.in/careers/students-and-graduates/indian-institute-of-technology-recruitment/",
     "source": "de-bosch",
     "source_url": "https://www.bosch.com/careers/",
+    "publisher_country": "DE",
+    "language": "en",
     "published_at": null,
-    "summary": "IIT engineering-graduate recruitment with on-the-job training, mentoring and workshops. Requires at least 70% throughout academics or a minimum CGPA of 7.0, including graduation, with every semester or year passed on the first attempt without backlog. Listed engineering disciplines apply. Recruitment proceeds through institute placement offices and assessments.",
-    "summary_language": "en",
     "tags": [],
     "location": null,
-    "deadline": null,
-    "language": "en",
+    "summary": "Bosch specifies full-time engineering graduates. The page also lists CGPA 7.0; check the alternative-grade conditions. The listed examinations must be passed on the first attempt without backlog. Bosch lists the institution’s placement office as a recruitment contact. Check Bosch for current openings and application dates.",
+    "summary_language": "en",
     "category": "training",
     "categories": [
       "training",
@@ -396,20 +431,20 @@
       "IN"
     ],
     "eligible_countries": [],
-    "publisher_country": "DE",
-    "created_at": "2026-10-10T19:42:24.176Z",
-    "updated_at": "2026-10-10T19:49:42.426Z",
-    "first_seen_at": "2026-10-10T19:42:24.176Z",
-    "last_seen_at": "2026-10-20T15:34:39.215Z",
-    "last_checked_at": "2026-10-20T15:47:53.940Z",
+    "deadline": null,
     "status": "unknown",
     "classification": {
-      "method": "editorial-review",
+      "method": "bosch-programme-section",
       "status": "classified",
       "evidence": [
         "https://www.bosch.in/careers/students-and-graduates/indian-institute-of-technology-recruitment/"
       ]
-    }
+    },
+    "created_at": "2026-10-10T19:42:24.176Z",
+    "first_seen_at": "2026-10-10T19:42:24.176Z",
+    "updated_at": "2026-12-25T23:18:54.165Z",
+    "last_checked_at": "2026-12-25T23:18:54.165Z",
+    "last_seen_at": "2026-12-25T23:18:54.165Z"
   },
   {
     "id": "6d26d5b650acbf45ac2336b6",
@@ -417,13 +452,13 @@
     "url": "https://www.bosch.in/careers/students-and-graduates/junior-managers-program/",
     "source": "de-bosch",
     "source_url": "https://www.bosch.com/careers/",
+    "publisher_country": "DE",
+    "language": "en",
     "published_at": null,
-    "summary": "India management-development programme with 18–24 months of rotations, including an assignment abroad, mentoring and seminars. Requires postgraduate MBA, M.Tech or Chartered Accountancy qualifications, over 60% throughout academics and 1–3 years of professional experience. Overseas experience is preferred; current vacancies must be checked with Bosch.",
-    "summary_language": "en",
     "tags": [],
     "location": null,
-    "deadline": null,
-    "language": "en",
+    "summary": "The listed academic percentage is more than 60%. Listed postgraduate qualifications include MBA, M.Tech, Chartered Accountancy. Bosch describes the possibility of an international assignment. Bosch describes mentoring for participants. Check Bosch for current openings and application dates.",
+    "summary_language": "en",
     "category": "training",
     "categories": [
       "training",
@@ -434,20 +469,55 @@
       "IN"
     ],
     "eligible_countries": [],
-    "publisher_country": "DE",
-    "created_at": "2026-10-10T19:42:24.176Z",
-    "updated_at": "2026-10-10T19:49:42.426Z",
-    "first_seen_at": "2026-10-10T19:42:24.176Z",
-    "last_seen_at": "2026-10-20T15:34:39.215Z",
-    "last_checked_at": "2026-10-20T15:47:53.940Z",
+    "deadline": null,
     "status": "unknown",
     "classification": {
-      "method": "editorial-review",
+      "method": "bosch-programme-section",
       "status": "classified",
       "evidence": [
         "https://www.bosch.in/careers/students-and-graduates/junior-managers-program/"
       ]
-    }
+    },
+    "created_at": "2026-10-10T19:42:24.176Z",
+    "first_seen_at": "2026-10-10T19:42:24.176Z",
+    "updated_at": "2026-12-25T23:18:54.165Z",
+    "last_checked_at": "2026-12-25T23:18:54.165Z",
+    "last_seen_at": "2026-12-25T23:18:54.165Z"
+  },
+  {
+    "id": "7de60fc26f75ce8f7f96efc9",
+    "title": "Bosch Internships",
+    "url": "https://www.bosch.ca/careers/students-and-graduates/",
+    "source": "de-bosch",
+    "source_url": "https://www.bosch.com/careers/",
+    "publisher_country": "DE",
+    "language": "en",
+    "published_at": null,
+    "tags": [],
+    "location": null,
+    "summary": "Bosch provides information about Internships. Check Bosch for current openings and application dates.",
+    "summary_language": "en",
+    "category": "internships",
+    "categories": [
+      "internships"
+    ],
+    "kind": "programme-overview",
+    "host_countries": [],
+    "eligible_countries": [],
+    "deadline": null,
+    "status": "unknown",
+    "classification": {
+      "method": "bosch-programme-section",
+      "status": "classified",
+      "evidence": [
+        "https://www.bosch.ca/careers/students-and-graduates/"
+      ]
+    },
+    "created_at": "2026-12-25T23:18:54.165Z",
+    "first_seen_at": "2026-12-25T23:18:54.165Z",
+    "updated_at": "2026-12-25T23:18:54.165Z",
+    "last_checked_at": "2026-12-25T23:18:54.165Z",
+    "last_seen_at": "2026-12-25T23:18:54.165Z"
   },
   {
     "id": "87da08175110bb27bfebb78d",
@@ -455,13 +525,13 @@
     "url": "https://www.bosch.com/careers/career-opportunities/junior-managers-program/",
     "source": "de-bosch",
     "source_url": "https://www.bosch.com/careers/",
+    "publisher_country": "DE",
+    "language": "en",
     "published_at": null,
-    "summary": "Graduate management-development framework offered across countries, combining rotations, an international assignment and mentoring. Entry conditions vary by country. This overview does not establish a current vacancy, closing date or guaranteed management appointment.",
-    "summary_language": "en",
     "tags": [],
     "location": null,
-    "deadline": null,
-    "language": "en",
+    "summary": "The programme includes rotations between assignments. Bosch describes the possibility of an international assignment. Bosch describes mentoring for participants. Check Bosch for current openings and application dates.",
+    "summary_language": "en",
     "category": "training",
     "categories": [
       "training",
@@ -470,20 +540,20 @@
     "kind": "programme-overview",
     "host_countries": [],
     "eligible_countries": [],
-    "publisher_country": "DE",
-    "created_at": "2026-10-10T19:42:24.176Z",
-    "updated_at": "2026-10-10T19:49:42.426Z",
-    "first_seen_at": "2026-10-10T19:42:24.176Z",
-    "last_seen_at": "2026-10-20T15:34:39.215Z",
-    "last_checked_at": "2026-10-20T15:47:53.940Z",
+    "deadline": null,
     "status": "unknown",
     "classification": {
-      "method": "editorial-review",
+      "method": "bosch-programme-section",
       "status": "classified",
       "evidence": [
         "https://www.bosch.com/careers/career-opportunities/junior-managers-program/"
       ]
-    }
+    },
+    "created_at": "2026-10-10T19:42:24.176Z",
+    "first_seen_at": "2026-10-10T19:42:24.176Z",
+    "updated_at": "2026-12-25T23:18:54.165Z",
+    "last_checked_at": "2026-12-25T23:18:54.165Z",
+    "last_seen_at": "2026-12-25T23:18:54.165Z"
   },
   {
     "id": "9ebdbe006a70bb2db780386d",
@@ -491,13 +561,13 @@
     "url": "https://www.bosch.com.sg/careers/students-and-graduates/internships/",
     "source": "de-bosch",
     "source_url": "https://www.bosch.com/careers/",
+    "publisher_country": "DE",
+    "language": "en",
     "published_at": null,
-    "summary": "Study-related compulsory or voluntary internships with practical responsibilities alongside specialists and international teams. Strong academic knowledge, teamwork, creativity and flexibility are expected. Voluntary placement duration and field must fit the student’s studies and Bosch. A placement can lead to consideration for students@bosch.",
-    "summary_language": "en",
     "tags": [],
     "location": null,
-    "deadline": null,
-    "language": "en",
+    "summary": "Bosch provides information about Singapore Internships. Check Bosch for current openings and application dates.",
+    "summary_language": "en",
     "category": "internships",
     "categories": [
       "internships"
@@ -507,20 +577,20 @@
       "SG"
     ],
     "eligible_countries": [],
-    "publisher_country": "DE",
-    "created_at": "2026-10-10T19:42:24.176Z",
-    "updated_at": "2026-10-10T19:49:42.426Z",
-    "first_seen_at": "2026-10-10T19:42:24.176Z",
-    "last_seen_at": "2026-10-20T15:34:39.215Z",
-    "last_checked_at": "2026-10-20T15:47:53.940Z",
+    "deadline": null,
     "status": "unknown",
     "classification": {
-      "method": "editorial-review",
+      "method": "bosch-programme-section",
       "status": "classified",
       "evidence": [
         "https://www.bosch.com.sg/careers/students-and-graduates/internships/"
       ]
-    }
+    },
+    "created_at": "2026-10-10T19:42:24.176Z",
+    "first_seen_at": "2026-10-10T19:42:24.176Z",
+    "updated_at": "2026-12-25T23:18:54.165Z",
+    "last_checked_at": "2026-12-25T23:18:54.165Z",
+    "last_seen_at": "2026-12-25T23:18:54.165Z"
   },
   {
     "id": "ad489125833d76e891a56ef8",
@@ -528,13 +598,13 @@
     "url": "https://www.bosch.us/careers/start-your-career/graduates/",
     "source": "de-bosch",
     "source_url": "https://www.bosch.com/careers/",
+    "publisher_country": "DE",
+    "language": "en",
     "published_at": null,
-    "summary": "An 18–24-month US graduate rotational programme with executive mentoring. Requires a related bachelor’s or master’s degree, GPA of at least 3.0, and a completed internship/co-op or 6 months–5 years of relevant full-time experience. Candidates must accept relocations and have indefinite US work authorization; future sponsorship is unavailable.",
-    "summary_language": "en",
     "tags": [],
     "location": null,
-    "deadline": null,
-    "language": "en",
+    "summary": "Listed degree levels are bachelor’s and master’s. The programme specifies indefinite US work authorization. Applicants must be willing or able to relocate. Bosch lists a completed internship/co-op or 6 months to 5 years of full-time relevant work experience. The programme includes rotations between assignments. Bosch describes the possibility of an international assignment. Bosch describes mentoring for participants. Check Bosch for current openings and application dates.",
+    "summary_language": "en",
     "category": "training",
     "categories": [
       "training",
@@ -545,20 +615,90 @@
       "US"
     ],
     "eligible_countries": [],
-    "publisher_country": "DE",
-    "created_at": "2026-10-10T19:42:24.176Z",
-    "updated_at": "2026-10-10T19:49:42.426Z",
-    "first_seen_at": "2026-10-10T19:42:24.176Z",
-    "last_seen_at": "2026-10-20T15:34:39.215Z",
-    "last_checked_at": "2026-10-20T15:47:53.940Z",
+    "deadline": null,
     "status": "unknown",
     "classification": {
-      "method": "editorial-review",
+      "method": "bosch-programme-section",
       "status": "classified",
       "evidence": [
         "https://www.bosch.us/careers/start-your-career/graduates/"
       ]
-    }
+    },
+    "created_at": "2026-10-10T19:42:24.176Z",
+    "first_seen_at": "2026-10-10T19:42:24.176Z",
+    "updated_at": "2026-12-25T23:18:54.165Z",
+    "last_checked_at": "2026-12-25T23:18:54.165Z",
+    "last_seen_at": "2026-12-25T23:18:54.165Z"
+  },
+  {
+    "id": "c2e84d258c637f47d85e3284",
+    "title": "Bosch Junior Managers Program",
+    "url": "https://www.bosch.africa/careers/students-and-graduates/",
+    "source": "de-bosch",
+    "source_url": "https://www.bosch.com/careers/",
+    "publisher_country": "DE",
+    "language": "en",
+    "published_at": null,
+    "tags": [],
+    "location": null,
+    "summary": "Bosch describes mentoring for participants. Check Bosch for current openings and application dates.",
+    "summary_language": "en",
+    "category": "training",
+    "categories": [
+      "training"
+    ],
+    "kind": "programme-overview",
+    "host_countries": [],
+    "eligible_countries": [],
+    "deadline": null,
+    "status": "unknown",
+    "classification": {
+      "method": "bosch-programme-section",
+      "status": "classified",
+      "evidence": [
+        "https://www.bosch.africa/careers/students-and-graduates/"
+      ]
+    },
+    "created_at": "2026-12-25T23:18:54.165Z",
+    "first_seen_at": "2026-12-25T23:18:54.165Z",
+    "updated_at": "2026-12-25T23:18:54.165Z",
+    "last_checked_at": "2026-12-25T23:18:54.165Z",
+    "last_seen_at": "2026-12-25T23:18:54.165Z"
+  },
+  {
+    "id": "c7b26286e1d717675b7739c4",
+    "title": "Bosch Internships",
+    "url": "https://www.bosch.africa/careers/students-and-graduates/",
+    "source": "de-bosch",
+    "source_url": "https://www.bosch.com/careers/",
+    "publisher_country": "DE",
+    "language": "en",
+    "published_at": null,
+    "tags": [],
+    "location": null,
+    "summary": "Bosch provides information about Internships. Check Bosch for current openings and application dates.",
+    "summary_language": "en",
+    "category": "internships",
+    "categories": [
+      "internships"
+    ],
+    "kind": "programme-overview",
+    "host_countries": [],
+    "eligible_countries": [],
+    "deadline": null,
+    "status": "unknown",
+    "classification": {
+      "method": "bosch-programme-section",
+      "status": "classified",
+      "evidence": [
+        "https://www.bosch.africa/careers/students-and-graduates/"
+      ]
+    },
+    "created_at": "2026-12-25T23:18:54.165Z",
+    "first_seen_at": "2026-12-25T23:18:54.165Z",
+    "updated_at": "2026-12-25T23:18:54.165Z",
+    "last_checked_at": "2026-12-25T23:18:54.165Z",
+    "last_seen_at": "2026-12-25T23:18:54.165Z"
   },
   {
     "id": "ca1327ea56770e1de1c2fe02",
@@ -566,13 +706,13 @@
     "url": "https://www.bosch.in/careers/students-and-graduates/internships/",
     "source": "de-bosch",
     "source_url": "https://www.bosch.com/careers/",
+    "publisher_country": "DE",
+    "language": "en",
     "published_at": null,
-    "summary": "Practical project-based internships lasting up to one year, with remuneration and support from experienced colleagues. Applicants need strong academic and subject knowledge, good English, teamwork and flexibility. Apply through the institute placement office; selection includes assessments and an interview. Future employment may be possible but is not guaranteed.",
-    "summary_language": "en",
     "tags": [],
     "location": null,
-    "deadline": null,
-    "language": "en",
+    "summary": "Bosch lists the institution’s placement office as a recruitment contact. Check Bosch for current openings and application dates.",
+    "summary_language": "en",
     "category": "internships",
     "categories": [
       "internships"
@@ -582,20 +722,20 @@
       "IN"
     ],
     "eligible_countries": [],
-    "publisher_country": "DE",
-    "created_at": "2026-10-10T19:42:24.176Z",
-    "updated_at": "2026-10-10T19:49:42.426Z",
-    "first_seen_at": "2026-10-10T19:42:24.176Z",
-    "last_seen_at": "2026-10-20T15:34:39.215Z",
-    "last_checked_at": "2026-10-20T15:47:53.940Z",
+    "deadline": null,
     "status": "unknown",
     "classification": {
-      "method": "editorial-review",
+      "method": "bosch-programme-section",
       "status": "classified",
       "evidence": [
         "https://www.bosch.in/careers/students-and-graduates/internships/"
       ]
-    }
+    },
+    "created_at": "2026-10-10T19:42:24.176Z",
+    "first_seen_at": "2026-10-10T19:42:24.176Z",
+    "updated_at": "2026-12-25T23:18:54.165Z",
+    "last_checked_at": "2026-12-25T23:18:54.165Z",
+    "last_seen_at": "2026-12-25T23:18:54.165Z"
   },
   {
     "id": "da4ada7e64d97f2ebb589b78",
@@ -603,13 +743,13 @@
     "url": "https://www.bosch.in/careers/students-and-graduates/graduate-apprentice/",
     "source": "de-bosch",
     "source_url": "https://www.bosch.com/careers/",
+    "publisher_country": "DE",
+    "language": "en",
     "published_at": null,
-    "summary": "A 12-month engineering apprenticeship combining workplace and classroom learning. Requires first-class results throughout, every semester or year passed on the first attempt without backlog, and the final engineering examination in the selection year. Eligible engineering disciplines and selected institutes apply. Recruitment uses college placement officers and assessments.",
-    "summary_language": "en",
     "tags": [],
     "location": null,
-    "deadline": null,
-    "language": "en",
+    "summary": "Bosch specifies full-time engineering graduates. Bosch lists first-class academic results. The listed examinations must be passed on the first attempt without backlog. Training combines classroom and workplace learning. Bosch lists the institution’s placement office as a recruitment contact. Check Bosch for current openings and application dates.",
+    "summary_language": "en",
     "category": "training",
     "categories": [
       "training"
@@ -619,20 +759,20 @@
       "IN"
     ],
     "eligible_countries": [],
-    "publisher_country": "DE",
-    "created_at": "2026-10-10T19:42:24.176Z",
-    "updated_at": "2026-10-10T19:49:42.426Z",
-    "first_seen_at": "2026-10-10T19:42:24.176Z",
-    "last_seen_at": "2026-10-20T15:34:39.215Z",
-    "last_checked_at": "2026-10-20T15:47:53.940Z",
+    "deadline": null,
     "status": "unknown",
     "classification": {
-      "method": "editorial-review",
+      "method": "bosch-programme-section",
       "status": "classified",
       "evidence": [
         "https://www.bosch.in/careers/students-and-graduates/graduate-apprentice/"
       ]
-    }
+    },
+    "created_at": "2026-10-10T19:42:24.176Z",
+    "first_seen_at": "2026-10-10T19:42:24.176Z",
+    "updated_at": "2026-12-25T23:18:54.165Z",
+    "last_checked_at": "2026-12-25T23:18:54.165Z",
+    "last_seen_at": "2026-12-25T23:18:54.165Z"
   },
   {
     "id": "e2ea569e8534482bec8c7014",
@@ -640,13 +780,13 @@
     "url": "https://www.bosch.africa/careers/students-and-graduates/",
     "source": "de-bosch",
     "source_url": "https://www.bosch.com/careers/",
+    "publisher_country": "DE",
+    "language": "en",
     "published_at": null,
-    "summary": "South African learnership framework combining structured study at a college or training centre with workplace learning linked to employment. It leads to a nationally recognized occupational qualification. This overview does not establish current enrolment, pay, a duration or specific entry requirements.",
-    "summary_language": "en",
     "tags": [],
     "location": null,
-    "deadline": null,
-    "language": "en",
+    "summary": "The learnership combines classroom study with workplace learning. Training combines classroom and workplace learning. Check Bosch for current openings and application dates.",
+    "summary_language": "en",
     "category": "training",
     "categories": [
       "training"
@@ -656,19 +796,19 @@
       "ZA"
     ],
     "eligible_countries": [],
-    "publisher_country": "DE",
-    "created_at": "2026-10-10T19:42:24.176Z",
-    "updated_at": "2026-10-10T19:49:42.426Z",
-    "first_seen_at": "2026-10-10T19:42:24.176Z",
-    "last_seen_at": "2026-10-20T15:34:39.215Z",
-    "last_checked_at": "2026-10-20T15:47:53.940Z",
+    "deadline": null,
     "status": "unknown",
     "classification": {
-      "method": "editorial-review",
+      "method": "bosch-programme-section",
       "status": "classified",
       "evidence": [
         "https://www.bosch.africa/careers/students-and-graduates/"
       ]
-    }
+    },
+    "created_at": "2026-10-10T19:42:24.176Z",
+    "first_seen_at": "2026-10-10T19:42:24.176Z",
+    "updated_at": "2026-12-25T23:18:54.165Z",
+    "last_checked_at": "2026-12-25T23:18:54.165Z",
+    "last_seen_at": "2026-12-25T23:18:54.165Z"
   }
 ]

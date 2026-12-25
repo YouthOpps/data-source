@@ -10,14 +10,13 @@
   "publisher_country": "DE",
   "publisher_type": "company",
   "inventory_scope": "student-and-graduate-programmes",
-  "state": "failed",
-  "status": "fail",
-  "last_attempt_at": "2026-12-25T23:04:45.919Z",
-  "last_success_at": "2026-10-20T15:34:39.215Z",
-  "last_checked_at": "2026-10-20T15:47:53.940Z",
-  "record_count": 18,
-  "message": "Last good data retained",
-  "error": "Unreadable Bosch programme sections: za-learnership",
-  "failure_stage": "get_data",
-  "retry_at": 1798240284.8893685
+  "state": "success",
+  "status": "success",
+  "last_attempt_at": "2026-12-25T23:12:40.123Z",
+  "last_success_at": "2026-12-25T23:18:54.165Z",
+  "last_checked_at": "2026-12-25T23:18:54.165Z",
+  "record_count": 22,
+  "message": "Refresh retained 22 records",
+  "error": null,
+  "retry_at": 1798240763.648837
 }
