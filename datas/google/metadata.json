@@ -9,11 +9,11 @@
   "publisher_type": "company",
   "attribution": "Google — official student and early-career programme information",
   "status": "fail",
-  "last_attempt_at": "2026-12-25T10:35:10.369Z",
+  "last_attempt_at": "2026-12-25T10:50:50.316Z",
   "last_success_at": "2026-11-19T23:00:07.200Z",
   "last_checked_at": "2026-11-19T23:08:10.313Z",
   "record_count": 13,
   "message": "Collection failed; last-good data preserved",
-  "error": "Duplicate material HTML attributes",
-  "failure_stage": "parse"
+  "error": "Unreviewed Google access language",
+  "failure_stage": "access"
 }
