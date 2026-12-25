@@ -12,12 +12,12 @@
   "inventory_scope": "student-and-graduate-programmes",
   "state": "failed",
   "status": "fail",
-  "last_attempt_at": "2026-12-25T21:48:58.451Z",
+  "last_attempt_at": "2026-12-25T22:40:30.741Z",
   "last_success_at": "2026-10-20T15:34:39.215Z",
   "last_checked_at": "2026-10-20T15:47:53.940Z",
   "record_count": 18,
   "message": "Last good data retained",
-  "error": "No verified programme inventory at /careers/",
+  "error": "No programme-specific evidence for in-jmp",
   "failure_stage": "get_data",
-  "retry_at": 1798235425.7822046
+  "retry_at": 1798238556.2020657
 }
