@@ -1,17 +1,20 @@
 {
   "display_name": "Opportunity Desk",
+  "attribution": "Opportunity Desk",
   "source": "opportunitydesk",
   "source_url": "https://opportunitydesk.org/feed/",
   "website_url": "https://opportunitydesk.org/",
   "language": "en",
   "publisher_country": null,
   "publisher_type": "aggregator",
+  "inventory_scope": "individual-public-announcements",
+  "state": "success",
   "status": "success",
-  "last_attempt_at": "2026-12-25T10:05:07.616Z",
-  "last_success_at": "2026-12-25T10:05:07.616Z",
-  "last_checked_at": "2026-12-25T10:05:07.616Z",
-  "record_count": 10,
-  "message": "Validated refresh retains 10 records",
+  "last_attempt_at": "2026-12-25T13:09:49.861Z",
+  "last_success_at": "2026-12-25T15:38:28.094Z",
+  "last_checked_at": "2026-12-25T15:38:28.094Z",
+  "record_count": 847,
+  "message": "Refresh retained 847 records",
   "error": null,
-  "attribution": "Opportunity Desk"
+  "retry_at": 1798213137.341352
 }
