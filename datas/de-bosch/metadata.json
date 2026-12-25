@@ -12,12 +12,12 @@
   "inventory_scope": "student-and-graduate-programmes",
   "state": "failed",
   "status": "fail",
-  "last_attempt_at": "2026-12-25T22:46:34.840Z",
+  "last_attempt_at": "2026-12-25T22:54:47.254Z",
   "last_success_at": "2026-10-20T15:34:39.215Z",
   "last_checked_at": "2026-10-20T15:47:53.940Z",
   "record_count": 18,
   "message": "Last good data retained",
-  "error": "Unreadable Bosch programme sections: sg|/careers/students-and-graduates#show us what you’re made of during your internship. it’s worth giving your best because if we’re impressed with your performance, we’ll invite you to join our student program",
+  "error": "Unreadable Bosch programme sections: za-learnership",
   "failure_stage": "get_data",
-  "retry_at": 1798239078.8759518
+  "retry_at": 1798239693.466017
 }
