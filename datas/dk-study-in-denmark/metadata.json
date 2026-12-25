@@ -1,18 +1,20 @@
 {
   "display_name": "Danish Ministry of Science, Higher Education and Digital Affairs",
+  "attribution": "Study in Denmark — Danish Ministry of Science, Higher Education and Digital Affairs",
   "source": "dk-study-in-denmark",
   "source_url": "https://studyindenmark.dk/study-options/scholarships",
   "website_url": "https://studyindenmark.dk/",
   "language": "en",
   "publisher_country": "DK",
   "publisher_type": "government",
-  "status": "fail",
-  "last_attempt_at": "2026-12-25T10:26:32.901Z",
-  "last_success_at": "2026-12-02T06:09:32.693Z",
-  "last_checked_at": "2026-12-02T06:16:15.246Z",
+  "inventory_scope": "ministry-funding-programmes",
+  "state": "success",
+  "status": "success",
+  "last_attempt_at": "2026-12-25T12:58:56.132Z",
+  "last_success_at": "2026-12-25T13:00:22.016Z",
+  "last_checked_at": "2026-12-25T13:00:22.016Z",
   "record_count": 7,
-  "message": "Collection failed; last-good data preserved",
-  "error": "Source facts/inventory changed: news",
-  "attribution": "Study in Denmark — Danish Ministry of Science, Higher Education and Digital Affairs",
-  "failure_stage": "parse"
+  "message": "Refresh retained 7 records",
+  "error": null,
+  "retry_at": 1798203651.4122899
 }
