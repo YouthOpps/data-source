@@ -5,12 +5,11 @@
   "website_url": "https://search-careers.gm.com/en/early-careers/",
   "publisher_country": "US",
   "attribution": "General Motors official featured early-career vacancies",
-  "status": "fail",
-  "last_attempt_at": "2026-12-25T08:31:31.990Z",
-  "last_success_at": "2026-12-22T01:54:24.297Z",
-  "last_checked_at": "2026-12-22T01:54:24.297Z",
-  "record_count": 2,
-  "message": "Collection failed; last-good data preserved",
-  "error": "Structured posting identity mismatch",
-  "failure_stage": "runtime"
+  "status": "success",
+  "last_attempt_at": "2026-12-25T08:59:51.390Z",
+  "last_success_at": "2026-12-25T08:59:51.390Z",
+  "last_checked_at": "2026-12-25T08:59:51.390Z",
+  "record_count": 3,
+  "message": "Validated complete US early-career inventory retains 3 vacancies",
+  "error": null
 }
