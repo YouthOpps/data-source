@@ -10,11 +10,11 @@
   "inventory_scope": "complete-publisher-browse-opportunities",
   "state": "success",
   "status": "success",
-  "last_attempt_at": "2026-12-25T12:16:11.200Z",
-  "last_success_at": "2026-12-25T12:55:58.814Z",
-  "last_checked_at": "2026-12-25T12:55:58.814Z",
-  "record_count": 404,
-  "message": "Refresh retained 404 records",
+  "last_attempt_at": "2026-12-25T18:55:15.485Z",
+  "last_success_at": "2026-12-25T19:40:09.592Z",
+  "last_checked_at": "2026-12-25T19:40:09.592Z",
+  "record_count": 405,
+  "message": "Refresh retained 405 records",
   "error": null,
-  "retry_at": 1798203388.2440102
+  "retry_at": 1798227638.81334
 }
