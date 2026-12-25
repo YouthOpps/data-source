@@ -1,19 +1,21 @@
 {
   "display_name": "Youth Opportunities",
+  "attribution": "Youth Opportunities",
   "source": "youth-opportunities",
   "source_url": "https://www.youthop.com/search/",
   "website_url": "https://www.youthop.com/",
   "language": "en",
   "publisher_country": "BD",
   "publisher_type": "aggregator",
+  "inventory_scope": "complete-publisher-browse-opportunities",
+  "state": "failed",
   "status": "fail",
-  "last_attempt_at": "2026-12-25T10:04:41.396Z",
+  "last_attempt_at": "2026-12-25T12:02:07.811Z",
   "last_success_at": "2026-10-18T16:04:29.339Z",
   "last_checked_at": "2026-10-18T16:04:29.339Z",
   "record_count": 416,
-  "inventory_scope": "complete-publisher-browse-opportunities",
-  "message": "Collection failed; last-good data preserved",
-  "error": "Publisher connection failed: The read operation timed out",
-  "attribution": "Youth Opportunities",
-  "failure_stage": "fetch"
+  "message": "Last good data retained",
+  "error": "/search/ failed with TimeoutError",
+  "failure_stage": "get_data",
+  "retry_at": 1798200654.4069583
 }
