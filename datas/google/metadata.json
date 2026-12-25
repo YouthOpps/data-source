@@ -9,11 +9,11 @@
   "publisher_type": "company",
   "attribution": "Google — official student and early-career programme information",
   "status": "fail",
-  "last_attempt_at": "2026-12-25T10:04:22.531Z",
+  "last_attempt_at": "2026-12-25T10:25:07.078Z",
   "last_success_at": "2026-11-19T23:00:07.200Z",
   "last_checked_at": "2026-11-19T23:08:10.313Z",
   "record_count": 13,
   "message": "Collection failed; last-good data preserved",
-  "error": "https://www.google.com/robots.txt (7c4296648e493c8d559002f03311bf44c2426ca6d5f056c53c629093e3f404f5): Invalid robots user-agent token at line 271",
+  "error": "https://www.google.com/robots.txt (7c4296648e493c8d559002f03311bf44c2426ca6d5f056c53c629093e3f404f5): Robots group exceeds user-agent bound at line 302",
   "failure_stage": "access"
 }
