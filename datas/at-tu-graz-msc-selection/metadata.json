@@ -1,0 +1,18 @@
+{
+  "display_name": "Graz University of Technology",
+  "source": "at-tu-graz-msc-selection",
+  "source_url": "https://www.tugraz.at/en/studying-and-teaching/studying-at-tu-graz/prospective-students/admission/masters-programme-with-admission-procedure",
+  "website_url": "https://www.tugraz.at/en/",
+  "language": "en",
+  "publisher_country": "AT",
+  "publisher_type": "university",
+  "attribution": "Graz University of Technology",
+  "status": "success",
+  "last_attempt_at": "2026-12-25T10:17:53.817401Z",
+  "last_success_at": "2026-12-25T10:17:53.817401Z",
+  "last_checked_at": "2026-12-25T10:19:11.092688Z",
+  "record_count": 1,
+  "message": "Collected and validated 1 current TU Graz MSc selection records",
+  "failure_stage": null,
+  "error": null
+}
