@@ -8,14 +8,13 @@
   "publisher_country": "BD",
   "publisher_type": "aggregator",
   "inventory_scope": "complete-publisher-browse-opportunities",
-  "state": "failed",
-  "status": "fail",
-  "last_attempt_at": "2026-12-25T12:02:07.811Z",
-  "last_success_at": "2026-10-18T16:04:29.339Z",
-  "last_checked_at": "2026-10-18T16:04:29.339Z",
-  "record_count": 416,
-  "message": "Last good data retained",
-  "error": "/search/ failed with TimeoutError",
-  "failure_stage": "get_data",
-  "retry_at": 1798200654.4069583
+  "state": "success",
+  "status": "success",
+  "last_attempt_at": "2026-12-25T12:16:11.200Z",
+  "last_success_at": "2026-12-25T12:55:58.814Z",
+  "last_checked_at": "2026-12-25T12:55:58.814Z",
+  "record_count": 404,
+  "message": "Refresh retained 404 records",
+  "error": null,
+  "retry_at": 1798203388.2440102
 }
