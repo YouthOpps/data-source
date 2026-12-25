@@ -9,11 +9,11 @@
   "publisher_type": "company",
   "attribution": "Google — official student and early-career programme information",
   "status": "fail",
-  "last_attempt_at": "2026-11-20T22:37:49.062Z",
+  "last_attempt_at": "2026-12-25T10:04:22.531Z",
   "last_success_at": "2026-11-19T23:00:07.200Z",
   "last_checked_at": "2026-11-19T23:08:10.313Z",
   "record_count": 13,
   "message": "Collection failed; last-good data preserved",
-  "error": "Invalid bounded robots policy or URI",
+  "error": "https://www.google.com/robots.txt (7c4296648e493c8d559002f03311bf44c2426ca6d5f056c53c629093e3f404f5): Invalid robots user-agent token at line 271",
   "failure_stage": "access"
 }
