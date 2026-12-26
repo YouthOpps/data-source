@@ -27,18 +27,18 @@
     "attribution": "Source: Université de Strasbourg, Faculty of Mathematics and Computer Science",
     "deadline": null,
     "status": "unknown",
-    "created_at": "2026-11-18T05:56:30.517+00:00",
-    "updated_at": "2026-11-18T05:56:30.517+00:00",
-    "first_seen_at": "2026-11-18T05:56:30.517+00:00",
-    "last_seen_at": "2026-12-08T19:39:40.691+00:00",
-    "last_checked_at": "2026-12-08T19:39:40.691+00:00",
     "classification": {
       "method": "editorial-review",
       "status": "unknown",
       "evidence": [
         "https://mathinfo.unistra.fr/en/admissions/admissions/"
       ]
-    }
+    },
+    "created_at": "2026-11-18T05:56:30.517+00:00",
+    "first_seen_at": "2026-11-18T05:56:30.517+00:00",
+    "updated_at": "2026-11-18T05:56:30.517+00:00",
+    "last_checked_at": "2026-12-26T01:23:19.384Z",
+    "last_seen_at": "2026-12-26T01:23:19.384Z"
   },
   {
     "id": "fr-universite-de-strasbourg-m1-admissions-ME195-2027",
@@ -68,18 +68,18 @@
     "attribution": "Source: Université de Strasbourg, Faculty of Mathematics and Computer Science",
     "deadline": null,
     "status": "unknown",
-    "created_at": "2026-11-18T05:56:30.517+00:00",
-    "updated_at": "2026-11-18T05:56:30.517+00:00",
-    "first_seen_at": "2026-11-18T05:56:30.517+00:00",
-    "last_seen_at": "2026-12-08T19:39:40.691+00:00",
-    "last_checked_at": "2026-12-08T19:39:40.691+00:00",
     "classification": {
       "method": "editorial-review",
       "status": "unknown",
       "evidence": [
         "https://mathinfo.unistra.fr/en/admissions/admissions/"
       ]
-    }
+    },
+    "created_at": "2026-11-18T05:56:30.517+00:00",
+    "first_seen_at": "2026-11-18T05:56:30.517+00:00",
+    "updated_at": "2026-11-18T05:56:30.517+00:00",
+    "last_checked_at": "2026-12-26T01:23:19.384Z",
+    "last_seen_at": "2026-12-26T01:23:19.384Z"
   },
   {
     "id": "fr-universite-de-strasbourg-m1-admissions-ME197-2027",
@@ -109,17 +109,17 @@
     "attribution": "Source: Université de Strasbourg, Faculty of Mathematics and Computer Science",
     "deadline": null,
     "status": "unknown",
-    "created_at": "2026-11-18T05:56:30.517+00:00",
-    "updated_at": "2026-11-18T05:56:30.517+00:00",
-    "first_seen_at": "2026-11-18T05:56:30.517+00:00",
-    "last_seen_at": "2026-12-08T19:39:40.691+00:00",
-    "last_checked_at": "2026-12-08T19:39:40.691+00:00",
     "classification": {
       "method": "editorial-review",
       "status": "unknown",
       "evidence": [
         "https://mathinfo.unistra.fr/en/admissions/admissions/"
       ]
-    }
+    },
+    "created_at": "2026-11-18T05:56:30.517+00:00",
+    "first_seen_at": "2026-11-18T05:56:30.517+00:00",
+    "updated_at": "2026-11-18T05:56:30.517+00:00",
+    "last_checked_at": "2026-12-26T01:23:19.384Z",
+    "last_seen_at": "2026-12-26T01:23:19.384Z"
   }
 ]
