@@ -1,18 +1,30 @@
 {
   "source": "opportunities-for-youth",
+  "display_name": "Opportunities for Youth",
   "source_url": "https://opportunitiesforyouth.org/wp-json/wp/v2/posts",
   "website_url": "https://opportunitiesforyouth.org/",
   "language": "en",
-  "publisher_country": null,
   "publisher_type": "aggregator",
+  "publisher_country": null,
+  "attribution": "Opportunities for Youth",
+  "inventory_scope": "complete-public-wordpress-post-archive",
+  "state": "blocked",
   "status": "fail",
-  "last_attempt_at": "2026-10-15T12:24:11.694Z",
+  "record_count": 5266,
+  "last_attempt_at": "2026-12-26T13:15:23.853Z",
   "last_success_at": "2026-10-15T10:42:32.516Z",
   "last_checked_at": "2026-10-15T10:42:32.516Z",
-  "record_count": 5266,
-  "inventory_scope": "complete-public-wordpress-post-archive",
-  "message": "Collection failed; last-good data preserved",
-  "error": "Publisher returned HTTP 403",
-  "attribution": "Opportunities for Youth",
-  "failure_stage": "fetch"
+  "message": "Last good data retained",
+  "error": "Unresolved publisher HTTP 403 (run 38720084089). Publisher requests 0, pages scanned 0, posts read 0, excluded 0, newly published 0, retained 5266.",
+  "retry_at": 1792067108,
+  "rate_limit_strikes": 0,
+  "physical_gap_seconds": 30,
+  "failure_stage": "http",
+  "publisher_refusal": {
+    "state": "active",
+    "stage": "http",
+    "observed_at": "2026-10-15T12:24:38Z",
+    "evidence": "https://github.com/YouthOpps/data-pipeline/actions/runs/38720084089",
+    "reason": "HTTP 403 on an unidentified publisher request"
+  }
 }
