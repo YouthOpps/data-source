@@ -1,16 +1,20 @@
 {
   "source": "amd",
-  "display_name": "AMD US early-career vacancies",
   "source_url": "https://careers.amd.com/students/",
   "website_url": "https://careers.amd.com/students/",
+  "display_name": "AMD",
+  "name": "AMD US early-career vacancies",
+  "description": "AMD official early-career job listings",
   "publisher_country": "US",
   "attribution": "AMD official early-career job listings",
   "status": "fail",
-  "last_attempt_at": "2026-12-25T14:21:12.307Z",
+  "state": "failed",
+  "last_attempt_at": "2026-12-26T10:02:01.935Z",
   "last_success_at": "2026-12-17T13:50:34.226Z",
   "last_checked_at": "2026-12-17T13:50:34.226Z",
   "record_count": 8,
-  "message": "Collection failed; last-good data preserved",
-  "error": "AMD robots unavailable after three attempts: timeout",
-  "failure_stage": "fetch"
+  "error": "/robots.txt failed with TimeoutError",
+  "message": "Last good data retained",
+  "failure_stage": "http",
+  "retry_at": 1798279904.7903402
 }
