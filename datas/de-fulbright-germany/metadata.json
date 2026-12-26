@@ -7,9 +7,9 @@
   "publisher_country": "DE",
   "publisher_type": "unknown",
   "status": "success",
-  "last_attempt_at": "2026-12-25T23:40:00.526Z",
-  "last_success_at": "2026-12-25T23:40:00.526Z",
-  "last_checked_at": "2026-12-25T23:40:00.526Z",
+  "last_attempt_at": "2026-12-26T23:05:18.189Z",
+  "last_success_at": "2026-12-26T23:05:18.189Z",
+  "last_checked_at": "2026-12-26T23:05:18.189Z",
   "record_count": 1,
   "message": "Validated refresh retains 1 records",
   "error": null
