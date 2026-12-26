@@ -1,12 +1,87 @@
 [
   {
+    "id": "015753f3ac2af5d8a39c29e8",
+    "title": "Central European Exchange Programme for University Studies (CEEPUS)",
+    "url": "https://www.studyincroatia.hr/study-in-croatia/exchange-programmes/",
+    "source": "hr-study-in-croatia",
+    "source_url": "https://www.studyincroatia.hr/",
+    "published_at": null,
+    "summary": "See the official programme page for current details.",
+    "summary_language": "en",
+    "tags": [],
+    "location": null,
+    "deadline": null,
+    "language": "en",
+    "category": "training",
+    "categories": [
+      "training"
+    ],
+    "kind": "programme-overview",
+    "host_countries": [],
+    "eligible_countries": [],
+    "publisher_country": "HR",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-programme-page",
+      "status": "classified",
+      "evidence": [
+        "Study in Croatia — Agency for Mobility and EU Programmes and the named programme administrators",
+        "https://www.studyincroatia.hr/study-in-croatia/exchange-programmes/"
+      ]
+    },
+    "created_at": "2026-12-26T09:18:29.800Z",
+    "first_seen_at": "2026-12-26T09:18:29.800Z",
+    "updated_at": "2026-12-26T09:18:29.800Z",
+    "last_seen_at": "2026-12-26T09:18:29.800Z",
+    "last_checked_at": "2026-12-26T09:18:29.800Z"
+  },
+  {
+    "id": "09f3d3913136d03feed2d3fa",
+    "title": "Meet Croatian Higher Ed Institutions Near You - November 2026",
+    "url": "https://www.studyincroatia.hr/news/meet-croatian-higher-ed-institutions-near-you-november-2026/",
+    "source": "hr-study-in-croatia",
+    "source_url": "https://www.studyincroatia.hr/",
+    "published_at": "2026-10-30",
+    "summary": "The official page provides information on student mobility and online participation.",
+    "summary_language": "en",
+    "tags": [],
+    "location": null,
+    "deadline": null,
+    "language": "en",
+    "category": "training",
+    "categories": [
+      "training"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "HR"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "HR",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-archive",
+      "status": "classified",
+      "evidence": [
+        "Study in Croatia — Agency for Mobility and EU Programmes and the named programme administrators",
+        "https://www.studyincroatia.hr/news/meet-croatian-higher-ed-institutions-near-you-november-2026/"
+      ]
+    },
+    "created_at": "2026-12-26T09:18:29.800Z",
+    "first_seen_at": "2026-12-26T09:18:29.800Z",
+    "updated_at": "2026-12-26T09:18:29.800Z",
+    "last_seen_at": "2026-12-26T09:18:29.800Z",
+    "last_checked_at": "2026-12-26T09:18:29.800Z"
+  },
+  {
     "id": "0a76917e434e3a013a4811e8",
     "title": "CEEPUS",
     "url": "https://www.studyincroatia.hr/study-in-croatia/exchange-programmes/",
     "source": "hr-study-in-croatia",
     "source_url": "https://www.studyincroatia.hr/",
     "published_at": null,
-    "summary": "CEEPUS student exchange in Croatia through a network or freemover route. Check the programme page for current conditions and deadlines.",
+    "summary": "See the official programme page for current details.",
+    "summary_language": "en",
     "tags": [],
     "location": null,
     "deadline": null,
@@ -21,57 +96,58 @@
     ],
     "eligible_countries": [],
     "publisher_country": "HR",
-    "created_at": "2026-10-10T08:33:48.786Z",
-    "updated_at": "2026-12-19T16:45:39.733Z",
-    "first_seen_at": "2026-10-10T08:33:48.786Z",
-    "last_seen_at": "2026-12-19T19:57:51.733Z",
-    "last_checked_at": "2026-12-19T20:05:19.829Z",
     "status": "unknown",
     "classification": {
-      "method": "editorial-review",
+      "method": "publisher-programme-page",
       "status": "classified",
       "evidence": [
-        "Study in Croatia https://www.studyincroatia.hr/; Agency for Mobility and EU Programmes and the named programme administrators",
-        "Study in Croatia programme title and current reviewed article, run 50511850366."
+        "Study in Croatia — Agency for Mobility and EU Programmes and the named programme administrators",
+        "https://www.studyincroatia.hr/study-in-croatia/exchange-programmes/"
       ]
     },
-    "summary_language": "en"
+    "created_at": "2026-10-10T08:33:48.786Z",
+    "first_seen_at": "2026-10-10T08:33:48.786Z",
+    "updated_at": "2026-12-26T09:18:29.800Z",
+    "last_seen_at": "2026-12-26T09:18:29.800Z",
+    "last_checked_at": "2026-12-26T09:18:29.800Z"
   },
   {
-    "id": "2b63b4a9a15f57557649ef1e",
-    "title": "SCHOLARSHIPS TO UNIVERSITY STUDENTS WHO ARE CROATIANS LIVING ABROAD",
-    "url": "https://www.studyincroatia.hr/study-in-croatia/tuition-fees-and-scholarships/",
+    "id": "1b42af844a2e7fe89ff2d3a5",
+    "title": "Meet Croatian Higher Ed Institutions Near You - December 2026",
+    "url": "https://www.studyincroatia.hr/news/meet-croatian-higher-ed-institutions-near-you-december-2026/",
     "source": "hr-study-in-croatia",
     "source_url": "https://www.studyincroatia.hr/",
-    "published_at": null,
-    "summary": "Scholarship information for university students who are Croatians living abroad. The official page describes full-time study, monthly support and application paperwork. Check the edition and current closing date there.",
+    "published_at": "2026-12-01",
+    "summary": "The official page provides information on online participation.",
+    "summary_language": "en",
     "tags": [],
     "location": null,
     "deadline": null,
     "language": "en",
-    "category": "scholarships",
+    "category": "training",
     "categories": [
-      "scholarships"
+      "training"
     ],
-    "kind": "programme-overview",
-    "host_countries": [],
+    "kind": "opportunity",
+    "host_countries": [
+      "HR"
+    ],
     "eligible_countries": [],
     "publisher_country": "HR",
-    "created_at": "2026-10-10T08:33:48.786Z",
-    "updated_at": "2026-12-19T16:45:39.733Z",
-    "first_seen_at": "2026-10-10T08:33:48.786Z",
-    "last_seen_at": "2026-12-19T19:57:51.733Z",
-    "last_checked_at": "2026-12-19T20:05:19.829Z",
     "status": "unknown",
     "classification": {
-      "method": "editorial-review",
+      "method": "publisher-archive",
       "status": "classified",
       "evidence": [
-        "Study in Croatia https://www.studyincroatia.hr/; Agency for Mobility and EU Programmes and the named programme administrators",
-        "Study in Croatia programme title and current reviewed article, run 50511850366."
+        "Study in Croatia — Agency for Mobility and EU Programmes and the named programme administrators",
+        "https://www.studyincroatia.hr/news/meet-croatian-higher-ed-institutions-near-you-december-2026/"
       ]
     },
-    "summary_language": "en"
+    "created_at": "2026-12-26T09:18:29.800Z",
+    "first_seen_at": "2026-12-26T09:18:29.800Z",
+    "updated_at": "2026-12-26T09:18:29.800Z",
+    "last_seen_at": "2026-12-26T09:18:29.800Z",
+    "last_checked_at": "2026-12-26T09:18:29.800Z"
   },
   {
     "id": "2de0d4f4b97afca790eb5437",
@@ -80,7 +156,8 @@
     "source": "hr-study-in-croatia",
     "source_url": "https://www.studyincroatia.hr/",
     "published_at": null,
-    "summary": "Student mobility under Erasmus+ in Croatia. Consult the exchange page and your institution for the applicable agreement and application dates.",
+    "summary": "See the official programme page for current details.",
+    "summary_language": "en",
     "tags": [],
     "location": null,
     "deadline": null,
@@ -95,21 +172,56 @@
     ],
     "eligible_countries": [],
     "publisher_country": "HR",
-    "created_at": "2026-10-10T08:33:48.786Z",
-    "updated_at": "2026-12-19T16:45:39.733Z",
-    "first_seen_at": "2026-10-10T08:33:48.786Z",
-    "last_seen_at": "2026-12-19T19:57:51.733Z",
-    "last_checked_at": "2026-12-19T20:05:19.829Z",
     "status": "unknown",
     "classification": {
-      "method": "editorial-review",
+      "method": "publisher-programme-page",
       "status": "classified",
       "evidence": [
-        "Study in Croatia https://www.studyincroatia.hr/; Agency for Mobility and EU Programmes and the named programme administrators",
-        "Study in Croatia programme title and current reviewed article, run 50511850366."
+        "Study in Croatia — Agency for Mobility and EU Programmes and the named programme administrators",
+        "https://www.studyincroatia.hr/study-in-croatia/exchange-programmes/"
       ]
     },
-    "summary_language": "en"
+    "created_at": "2026-10-10T08:33:48.786Z",
+    "first_seen_at": "2026-10-10T08:33:48.786Z",
+    "updated_at": "2026-12-26T09:18:29.800Z",
+    "last_seen_at": "2026-12-26T09:18:29.800Z",
+    "last_checked_at": "2026-12-26T09:18:29.800Z"
+  },
+  {
+    "id": "476cc34092f74099c1927061",
+    "title": "Some higher education institutions offer Croatian courses to foreign students enrolled in their study programmes.",
+    "url": "https://www.studyincroatia.hr/live-and-work-in-croatia/learning-croatian/",
+    "source": "hr-study-in-croatia",
+    "source_url": "https://www.studyincroatia.hr/",
+    "published_at": null,
+    "summary": "See the official programme page for current details.",
+    "summary_language": "en",
+    "tags": [],
+    "location": null,
+    "deadline": null,
+    "language": "en",
+    "category": "training",
+    "categories": [
+      "training"
+    ],
+    "kind": "programme-overview",
+    "host_countries": [],
+    "eligible_countries": [],
+    "publisher_country": "HR",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-programme-page",
+      "status": "classified",
+      "evidence": [
+        "Study in Croatia — Agency for Mobility and EU Programmes and the named programme administrators",
+        "https://www.studyincroatia.hr/live-and-work-in-croatia/learning-croatian/"
+      ]
+    },
+    "created_at": "2026-12-26T09:18:29.800Z",
+    "first_seen_at": "2026-12-26T09:18:29.800Z",
+    "updated_at": "2026-12-26T09:18:29.800Z",
+    "last_seen_at": "2026-12-26T09:18:29.800Z",
+    "last_checked_at": "2026-12-26T09:18:29.800Z"
   },
   {
     "id": "60aa3b9411f559f6beb02ac5",
@@ -117,8 +229,9 @@
     "url": "https://www.studyincroatia.hr/news/cooperation-programme-between-croatia-and-north-macedonia/",
     "source": "hr-study-in-croatia",
     "source_url": "https://www.studyincroatia.hr/",
-    "published_at": null,
-    "summary": "Croatia and North Macedonia announced education cooperation for 29 September 2024 to 31 December 2028. The programme covers tuition conditions and advanced study exchanges. Consult the announcement for the applicable citizenship and award rules.",
+    "published_at": "2024-09-24",
+    "summary": "The official page provides information on tuition.",
+    "summary_language": "en",
     "tags": [],
     "location": null,
     "deadline": null,
@@ -134,21 +247,56 @@
     ],
     "eligible_countries": [],
     "publisher_country": "HR",
-    "created_at": "2026-10-10T08:33:48.786Z",
-    "updated_at": "2026-12-19T16:45:39.733Z",
-    "first_seen_at": "2026-10-10T08:33:48.786Z",
-    "last_seen_at": "2026-12-19T19:57:51.733Z",
-    "last_checked_at": "2026-12-19T20:05:19.829Z",
     "status": "unknown",
     "classification": {
-      "method": "editorial-review",
+      "method": "publisher-archive",
       "status": "classified",
       "evidence": [
-        "Study in Croatia https://www.studyincroatia.hr/; Agency for Mobility and EU Programmes and the named programme administrators",
-        "Study in Croatia programme title and current reviewed article, run 50511850366."
+        "Study in Croatia — Agency for Mobility and EU Programmes and the named programme administrators",
+        "https://www.studyincroatia.hr/news/cooperation-programme-between-croatia-and-north-macedonia/"
       ]
     },
-    "summary_language": "en"
+    "created_at": "2026-10-10T08:33:48.786Z",
+    "first_seen_at": "2026-10-10T08:33:48.786Z",
+    "updated_at": "2026-12-26T09:18:29.800Z",
+    "last_seen_at": "2026-12-26T09:18:29.800Z",
+    "last_checked_at": "2026-12-26T09:18:29.800Z"
+  },
+  {
+    "id": "6ae87783b0cedb175c81cd7e",
+    "title": "SCHOLARSHIPS TO UNIVERSITY STUDENTS WHO ARE CROATIANS LIVING ABROAD",
+    "url": "https://www.studyincroatia.hr/study-in-croatia/tuition-fees-and-scholarships/",
+    "source": "hr-study-in-croatia",
+    "source_url": "https://www.studyincroatia.hr/",
+    "published_at": null,
+    "summary": "See the official programme page for current details.",
+    "summary_language": "en",
+    "tags": [],
+    "location": null,
+    "deadline": null,
+    "language": "en",
+    "category": "scholarships",
+    "categories": [
+      "scholarships"
+    ],
+    "kind": "programme-overview",
+    "host_countries": [],
+    "eligible_countries": [],
+    "publisher_country": "HR",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-programme-page",
+      "status": "classified",
+      "evidence": [
+        "Study in Croatia — Agency for Mobility and EU Programmes and the named programme administrators",
+        "https://www.studyincroatia.hr/study-in-croatia/tuition-fees-and-scholarships/"
+      ]
+    },
+    "created_at": "2026-12-26T09:18:29.800Z",
+    "first_seen_at": "2026-12-26T09:18:29.800Z",
+    "updated_at": "2026-12-26T09:18:29.800Z",
+    "last_seen_at": "2026-12-26T09:18:29.800Z",
+    "last_checked_at": "2026-12-26T09:18:29.800Z"
   },
   {
     "id": "6f7d38058d4c7ff5a4bd977d",
@@ -157,7 +305,8 @@
     "source": "hr-study-in-croatia",
     "source_url": "https://www.studyincroatia.hr/",
     "published_at": null,
-    "summary": "Online Croatian for beginners. The official learning page links to the course details. Check the course provider for enrolment information.",
+    "summary": "The official page provides information on online participation.",
+    "summary_language": "en",
     "tags": [],
     "location": null,
     "deadline": null,
@@ -170,21 +319,20 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "HR",
-    "created_at": "2026-10-10T08:33:48.786Z",
-    "updated_at": "2026-12-19T16:45:39.733Z",
-    "first_seen_at": "2026-10-10T08:33:48.786Z",
-    "last_seen_at": "2026-12-19T19:57:51.733Z",
-    "last_checked_at": "2026-12-19T20:05:19.829Z",
     "status": "unknown",
     "classification": {
-      "method": "editorial-review",
+      "method": "publisher-programme-page",
       "status": "classified",
       "evidence": [
-        "Study in Croatia https://www.studyincroatia.hr/; Agency for Mobility and EU Programmes and the named programme administrators",
-        "Study in Croatia programme title and current reviewed article, run 50511850366."
+        "Study in Croatia — Agency for Mobility and EU Programmes and the named programme administrators",
+        "https://www.studyincroatia.hr/live-and-work-in-croatia/learning-croatian/"
       ]
     },
-    "summary_language": "en"
+    "created_at": "2026-10-10T08:33:48.786Z",
+    "first_seen_at": "2026-10-10T08:33:48.786Z",
+    "updated_at": "2026-12-26T09:18:29.800Z",
+    "last_seen_at": "2026-12-26T09:18:29.800Z",
+    "last_checked_at": "2026-12-26T09:18:29.800Z"
   },
   {
     "id": "78d8c5edd5376da08ada5858",
@@ -192,8 +340,9 @@
     "url": "https://www.studyincroatia.hr/news/entrance-exam-applications-for-the-dental-study-programme-in-english-now-open/",
     "source": "hr-study-in-croatia",
     "source_url": "https://www.studyincroatia.hr/",
-    "published_at": null,
-    "summary": "Historical English-language dental entrance exam notice. In-person and online exam routes have separate April application dates. Check the notice for the route-specific details.",
+    "published_at": "2026-04-03",
+    "summary": "The official page provides information on online participation and selection requirements.",
+    "summary_language": "en",
     "tags": [],
     "location": null,
     "deadline": null,
@@ -208,21 +357,59 @@
     ],
     "eligible_countries": [],
     "publisher_country": "HR",
-    "created_at": "2026-10-10T08:33:48.786Z",
-    "updated_at": "2026-12-19T16:45:39.733Z",
-    "first_seen_at": "2026-10-10T08:33:48.786Z",
-    "last_seen_at": "2026-12-19T19:57:51.733Z",
-    "last_checked_at": "2026-12-19T20:05:19.829Z",
     "status": "unknown",
     "classification": {
-      "method": "editorial-review",
+      "method": "publisher-archive",
       "status": "classified",
       "evidence": [
-        "Study in Croatia https://www.studyincroatia.hr/; Agency for Mobility and EU Programmes and the named programme administrators",
-        "Study in Croatia programme title and current reviewed article, run 50511850366."
+        "Study in Croatia — Agency for Mobility and EU Programmes and the named programme administrators",
+        "https://www.studyincroatia.hr/news/entrance-exam-applications-for-the-dental-study-programme-in-english-now-open/"
       ]
     },
-    "summary_language": "en"
+    "created_at": "2026-10-10T08:33:48.786Z",
+    "first_seen_at": "2026-10-10T08:33:48.786Z",
+    "updated_at": "2026-12-26T09:18:29.800Z",
+    "last_seen_at": "2026-12-26T09:18:29.800Z",
+    "last_checked_at": "2026-12-26T09:18:29.800Z"
+  },
+  {
+    "id": "88ee7012dad008e77159c2bf",
+    "title": "International Students' Stories: Meet Darija from Montenegro Studying in Croatia",
+    "url": "https://www.studyincroatia.hr/news/international-students-stories-meet-darija-from-montenegro-studying-in-croatia/",
+    "source": "hr-study-in-croatia",
+    "source_url": "https://www.studyincroatia.hr/",
+    "published_at": "2026-12-08",
+    "summary": "The official page provides information on student mobility and online participation.",
+    "summary_language": "en",
+    "tags": [],
+    "location": null,
+    "deadline": null,
+    "language": "en",
+    "category": "scholarships",
+    "categories": [
+      "scholarships",
+      "competitions"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "HR"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "HR",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-archive",
+      "status": "classified",
+      "evidence": [
+        "Study in Croatia — Agency for Mobility and EU Programmes and the named programme administrators",
+        "https://www.studyincroatia.hr/news/international-students-stories-meet-darija-from-montenegro-studying-in-croatia/"
+      ]
+    },
+    "created_at": "2026-12-26T09:18:29.800Z",
+    "first_seen_at": "2026-12-26T09:18:29.800Z",
+    "updated_at": "2026-12-26T09:18:29.800Z",
+    "last_seen_at": "2026-12-26T09:18:29.800Z",
+    "last_checked_at": "2026-12-26T09:18:29.800Z"
   },
   {
     "id": "89cc7d6e5748c1a1d807e5f6",
@@ -231,7 +418,8 @@
     "source": "hr-study-in-croatia",
     "source_url": "https://www.studyincroatia.hr/",
     "published_at": null,
-    "summary": "The Croatian bilateral mobility framework covers study and research exchanges. Check the applicable agreement and current call before applying.",
+    "summary": "See the official programme page for current details.",
+    "summary_language": "en",
     "tags": [],
     "location": null,
     "deadline": null,
@@ -246,30 +434,30 @@
     ],
     "eligible_countries": [],
     "publisher_country": "HR",
-    "created_at": "2026-10-10T08:33:48.786Z",
-    "updated_at": "2026-12-19T16:45:39.733Z",
-    "first_seen_at": "2026-10-10T08:33:48.786Z",
-    "last_seen_at": "2026-12-19T19:57:51.733Z",
-    "last_checked_at": "2026-12-19T20:05:19.829Z",
     "status": "unknown",
     "classification": {
-      "method": "editorial-review",
+      "method": "publisher-programme-page",
       "status": "classified",
       "evidence": [
-        "Study in Croatia https://www.studyincroatia.hr/; Agency for Mobility and EU Programmes and the named programme administrators",
-        "Study in Croatia programme title and current reviewed article, run 50511850366."
+        "Study in Croatia — Agency for Mobility and EU Programmes and the named programme administrators",
+        "https://www.studyincroatia.hr/study-in-croatia/exchange-programmes/"
       ]
     },
-    "summary_language": "en"
+    "created_at": "2026-10-10T08:33:48.786Z",
+    "first_seen_at": "2026-10-10T08:33:48.786Z",
+    "updated_at": "2026-12-26T09:18:29.800Z",
+    "last_seen_at": "2026-12-26T09:18:29.800Z",
+    "last_checked_at": "2026-12-26T09:18:29.800Z"
   },
   {
-    "id": "8a365f5803f5c0932090c5e7",
-    "title": "School of Croatian Language, Culture and Civilisation",
-    "url": "https://www.studyincroatia.hr/live-and-work-in-croatia/learning-croatian/",
+    "id": "8b32791409c8f76ea4973b5d",
+    "title": "www.postani-student.hr/Ucenici/Prijava.aspx",
+    "url": "https://www.studyincroatia.hr/study-in-croatia/tuition-fees-and-scholarships/",
     "source": "hr-study-in-croatia",
     "source_url": "https://www.studyincroatia.hr/",
     "published_at": null,
-    "summary": "Croatian language, culture and civilisation school in Rijeka. Consult the official overview for seasonal course information and the school's own details.",
+    "summary": "See the official programme page for current details.",
+    "summary_language": "en",
     "tags": [],
     "location": null,
     "deadline": null,
@@ -279,26 +467,59 @@
       "training"
     ],
     "kind": "programme-overview",
-    "host_countries": [
-      "HR"
-    ],
+    "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "HR",
-    "created_at": "2026-10-10T08:33:48.786Z",
-    "updated_at": "2026-12-19T16:45:39.733Z",
-    "first_seen_at": "2026-10-10T08:33:48.786Z",
-    "last_seen_at": "2026-12-19T19:57:51.733Z",
-    "last_checked_at": "2026-12-19T20:05:19.829Z",
     "status": "unknown",
     "classification": {
-      "method": "editorial-review",
+      "method": "publisher-programme-page",
       "status": "classified",
       "evidence": [
-        "Study in Croatia https://www.studyincroatia.hr/; Agency for Mobility and EU Programmes and the named programme administrators",
-        "Study in Croatia programme title and current reviewed article, run 50511850366."
+        "Study in Croatia — Agency for Mobility and EU Programmes and the named programme administrators",
+        "https://www.studyincroatia.hr/study-in-croatia/tuition-fees-and-scholarships/"
       ]
     },
-    "summary_language": "en"
+    "created_at": "2026-12-26T09:18:29.800Z",
+    "first_seen_at": "2026-12-26T09:18:29.800Z",
+    "updated_at": "2026-12-26T09:18:29.800Z",
+    "last_seen_at": "2026-12-26T09:18:29.800Z",
+    "last_checked_at": "2026-12-26T09:18:29.800Z"
+  },
+  {
+    "id": "a1326473e64081a951a9696c",
+    "title": "Central European Exchange Programme for University Studies",
+    "url": "https://www.studyincroatia.hr/study-in-croatia/exchange-programmes/",
+    "source": "hr-study-in-croatia",
+    "source_url": "https://www.studyincroatia.hr/",
+    "published_at": null,
+    "summary": "See the official programme page for current details.",
+    "summary_language": "en",
+    "tags": [],
+    "location": null,
+    "deadline": null,
+    "language": "en",
+    "category": "training",
+    "categories": [
+      "training"
+    ],
+    "kind": "programme-overview",
+    "host_countries": [],
+    "eligible_countries": [],
+    "publisher_country": "HR",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-programme-page",
+      "status": "classified",
+      "evidence": [
+        "Study in Croatia — Agency for Mobility and EU Programmes and the named programme administrators",
+        "https://www.studyincroatia.hr/study-in-croatia/exchange-programmes/"
+      ]
+    },
+    "created_at": "2026-12-26T09:18:29.800Z",
+    "first_seen_at": "2026-12-26T09:18:29.800Z",
+    "updated_at": "2026-12-26T09:18:29.800Z",
+    "last_seen_at": "2026-12-26T09:18:29.800Z",
+    "last_checked_at": "2026-12-26T09:18:29.800Z"
   },
   {
     "id": "e4e0e0b1051c0703ba37e143",
@@ -306,8 +527,9 @@
     "url": "https://www.studyincroatia.hr/news/scholarships-of-the-republic-of-croatia-call-for-applications-for-the-academic-year-2024-2025/",
     "source": "hr-study-in-croatia",
     "source_url": "https://www.studyincroatia.hr/",
-    "published_at": null,
-    "summary": "Historical bilateral call for 2024/25 covering foreign students, teachers and researchers. The announcement describes academic mobility at public institutions. Check the official notice for the original application terms.",
+    "published_at": "2024-02-08",
+    "summary": "The official page provides information on online participation.",
+    "summary_language": "en",
     "tags": [],
     "location": null,
     "deadline": null,
@@ -322,20 +544,91 @@
     ],
     "eligible_countries": [],
     "publisher_country": "HR",
-    "created_at": "2026-10-10T08:33:48.786Z",
-    "updated_at": "2026-12-19T16:45:39.733Z",
-    "first_seen_at": "2026-10-10T08:33:48.786Z",
-    "last_seen_at": "2026-12-19T19:57:51.733Z",
-    "last_checked_at": "2026-12-19T20:05:19.829Z",
     "status": "unknown",
     "classification": {
-      "method": "editorial-review",
+      "method": "publisher-archive",
       "status": "classified",
       "evidence": [
-        "Study in Croatia https://www.studyincroatia.hr/; Agency for Mobility and EU Programmes and the named programme administrators",
-        "Study in Croatia programme title and current reviewed article, run 50511850366."
+        "Study in Croatia — Agency for Mobility and EU Programmes and the named programme administrators",
+        "https://www.studyincroatia.hr/news/scholarships-of-the-republic-of-croatia-call-for-applications-for-the-academic-year-2024-2025/"
       ]
     },
-    "summary_language": "en"
+    "created_at": "2026-10-10T08:33:48.786Z",
+    "first_seen_at": "2026-10-10T08:33:48.786Z",
+    "updated_at": "2026-12-26T09:18:29.800Z",
+    "last_seen_at": "2026-12-26T09:18:29.800Z",
+    "last_checked_at": "2026-12-26T09:18:29.800Z"
+  },
+  {
+    "id": "e99f4f6421559258bfb0b1db",
+    "title": "Bilateral Programme of Mobility in Higher Education",
+    "url": "https://www.studyincroatia.hr/study-in-croatia/exchange-programmes/",
+    "source": "hr-study-in-croatia",
+    "source_url": "https://www.studyincroatia.hr/",
+    "published_at": null,
+    "summary": "See the official programme page for current details.",
+    "summary_language": "en",
+    "tags": [],
+    "location": null,
+    "deadline": null,
+    "language": "en",
+    "category": "scholarships",
+    "categories": [
+      "scholarships"
+    ],
+    "kind": "programme-overview",
+    "host_countries": [],
+    "eligible_countries": [],
+    "publisher_country": "HR",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-programme-page",
+      "status": "classified",
+      "evidence": [
+        "Study in Croatia — Agency for Mobility and EU Programmes and the named programme administrators",
+        "https://www.studyincroatia.hr/study-in-croatia/exchange-programmes/"
+      ]
+    },
+    "created_at": "2026-12-26T09:18:29.800Z",
+    "first_seen_at": "2026-12-26T09:18:29.800Z",
+    "updated_at": "2026-12-26T09:18:29.800Z",
+    "last_seen_at": "2026-12-26T09:18:29.800Z",
+    "last_checked_at": "2026-12-26T09:18:29.800Z"
+  },
+  {
+    "id": "fab6d1edae06695b9b0bd9f1",
+    "title": "https://hrvatiizvanrh.gov.hr/vijesti/javni-natjecaj-za-dodjelu-stipendija-studentima-pripadnicima-hrvatskog-naroda-izvan-republike-hrvatske-za-akademsku-godinu-2026-2027-6592/6592",
+    "url": "https://www.studyincroatia.hr/study-in-croatia/tuition-fees-and-scholarships/",
+    "source": "hr-study-in-croatia",
+    "source_url": "https://www.studyincroatia.hr/",
+    "published_at": null,
+    "summary": "See the official announcement for participation and application details.",
+    "summary_language": "en",
+    "tags": [],
+    "location": null,
+    "deadline": null,
+    "language": "en",
+    "category": "scholarships",
+    "categories": [
+      "scholarships"
+    ],
+    "kind": "opportunity",
+    "host_countries": [],
+    "eligible_countries": [],
+    "publisher_country": "HR",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-programme-page",
+      "status": "classified",
+      "evidence": [
+        "Study in Croatia — Agency for Mobility and EU Programmes and the named programme administrators",
+        "https://www.studyincroatia.hr/study-in-croatia/tuition-fees-and-scholarships/"
+      ]
+    },
+    "created_at": "2026-12-26T09:18:29.800Z",
+    "first_seen_at": "2026-12-26T09:18:29.800Z",
+    "updated_at": "2026-12-26T09:18:29.800Z",
+    "last_seen_at": "2026-12-26T09:18:29.800Z",
+    "last_checked_at": "2026-12-26T09:18:29.800Z"
   }
 ]

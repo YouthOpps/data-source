@@ -8,14 +8,13 @@
   "publisher_country": "HR",
   "publisher_type": "national-education-agency",
   "attribution": "Study in Croatia — Agency for Mobility and EU Programmes and the named programme administrators",
-  "status": "fail",
-  "state": "failed",
-  "last_attempt_at": "2026-12-26T09:02:18.633Z",
-  "last_success_at": "2026-12-19T19:57:51.733Z",
-  "last_checked_at": "2026-12-19T20:05:19.829Z",
-  "record_count": 9,
-  "message": "Last good data retained",
-  "error": "Native programme canonical conflicts at /study-in-croatia/exchange-programmes/",
-  "failure_stage": "get_data",
-  "retry_at": 1798275832.719168
+  "status": "success",
+  "state": "success",
+  "last_attempt_at": "2026-12-26T09:07:23.959Z",
+  "last_success_at": "2026-12-26T09:18:29.800Z",
+  "last_checked_at": "2026-12-26T09:18:29.800Z",
+  "record_count": 17,
+  "message": "Refresh published 17 records",
+  "error": null,
+  "retry_at": 1798276739.064064
 }
