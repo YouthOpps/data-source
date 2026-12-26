@@ -1,19 +1,21 @@
 {
   "display_name": "Agency for Mobility and EU Programmes",
+  "name": "Study in Croatia",
   "source": "hr-study-in-croatia",
-  "name": "Study in Croatia — bounded scholarships and training programmes",
   "source_url": "https://www.studyincroatia.hr/",
   "website_url": "https://www.studyincroatia.hr/",
   "language": "en",
   "publisher_country": "HR",
   "publisher_type": "national-education-agency",
-  "attribution": "Study in Croatia https://www.studyincroatia.hr/; Agency for Mobility and EU Programmes and the named programme administrators",
+  "attribution": "Study in Croatia — Agency for Mobility and EU Programmes and the named programme administrators",
   "status": "fail",
-  "last_attempt_at": "2026-12-25T21:36:49.969Z",
+  "state": "failed",
+  "last_attempt_at": "2026-12-26T09:02:18.633Z",
   "last_success_at": "2026-12-19T19:57:51.733Z",
   "last_checked_at": "2026-12-19T20:05:19.829Z",
   "record_count": 9,
-  "message": "Collection failed; last-good data preserved",
-  "error": "Required publisher input disclaimer: Unreviewed public source route",
-  "failure_stage": "access"
+  "message": "Last good data retained",
+  "error": "Native programme canonical conflicts at /study-in-croatia/exchange-programmes/",
+  "failure_stage": "get_data",
+  "retry_at": 1798275832.719168
 }
