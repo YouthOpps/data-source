@@ -9,12 +9,14 @@
   "publisher_country": "DE",
   "publisher_type": "company",
   "attribution": "Volkswagen AG — original factual summaries and direct official individual opportunity links.",
+  "state": "failed",
   "status": "fail",
-  "last_attempt_at": "2026-12-25T10:04:25.687Z",
+  "last_attempt_at": "2026-12-25T23:35:38.406Z",
   "last_success_at": "2026-12-02T21:29:20.608Z",
   "last_checked_at": "2026-12-02T22:10:12.734Z",
   "record_count": 134,
-  "message": "Collection failed; last-good data preserved",
-  "error": "Reviewed Volkswagen AG material or frontier changed: input-198",
-  "failure_stage": "parse"
+  "message": "Last good data retained",
+  "error": "Incomplete native multi-location opportunity",
+  "failure_stage": "get_data",
+  "retry_at": 1798243565.5497456
 }
