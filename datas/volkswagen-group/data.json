@@ -1,56 +1,5 @@
 [
   {
-    "id": "volkswagen-group-0300891e85f94d7c6a449cee",
-    "title": "Praktikum / Abschlussarbeit Fahrzeugsicherheit (w/m/d)",
-    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Abschlussarbeit-Fahrzeugsicherheit-%28wmd%29-38436/1457507833/",
-    "source": "volkswagen-group",
-    "source_url": "https://www.volkswagen-karriere.de/",
-    "published_at": null,
-    "summary": "Studium: (auch im Gap Year) mit gut–sehr guten Studienleistungen Ingenieurwissenschaften, Data Science oder vergl. Fächer; DE B2 und EN B2; Praktikum/Abschlussarbeit: aktueller Mindestlohn; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
-    "summary_language": "de",
-    "tags": [],
-    "location": "Wolfsburg, DE, 38436",
-    "deadline": null,
-    "language": "de",
-    "category": "internships",
-    "categories": [
-      "internships"
-    ],
-    "kind": "individual-opportunity",
-    "host_countries": [
-      "DE"
-    ],
-    "eligible_countries": [],
-    "publisher_country": "DE",
-    "classification": {
-      "method": "publisher-native-fields",
-      "status": "classified",
-      "evidence": [
-        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Abschlussarbeit-Fahrzeugsicherheit-%28wmd%29-38436/1457507833/",
-        "Actual publisher Karrierelevel: Praktikanten",
-        "Actual publisher JobID: 32603"
-      ]
-    },
-    "status": "unknown",
-    "requirements": [
-      "Qualifikation: Studium: (auch im Gap Year) mit gut–sehr guten Studienleistungen Ingenieurwissenschaften, Data Science oder vergl. Fächer",
-      "Qualifikation: Erste Erfahrungen: der Umsetzung von ML-Projekten, bevorzugt Self-Supervised Learning",
-      "Qualifikation: Programmierkenntnisse in Python sowie Erfahrung mit gängigen ML-Frameworks wie PyTorch oder scikit-learn",
-      "Qualifikation: Interesse an der Verknüpfung von technischem Systemverständnis und datenbasierter Analyse",
-      "Qualifikation: DE B2 und EN B2",
-      "Dokument: Lebenslauf",
-      "Dokument: aktuelle Immatrikulation (außer im Gap Year)",
-      "Dokument: aktueller Notenspiegel",
-      "Dokument: Pflichtpraktikum: Hochschulnachweis",
-      "Dokument: ggf. Nicht-EU: Arbeits-/Aufenthaltserlaubnis+Zusatzblatt"
-    ],
-    "created_at": "2026-11-18T06:31:15.861Z",
-    "updated_at": "2026-11-18T07:11:58.259Z",
-    "first_seen_at": "2026-11-18T06:31:15.861Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
-  },
-  {
     "id": "volkswagen-group-06568adf5a6c1a614f8dc099",
     "title": "Ausbildungsintegriertes Duales Studium Wirtschaftsingenieurwesen Maschinenbau (w/m/d) 2027",
     "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Ausbildungsintegriertes-Duales-Studium-Wirtschaftsingenieurwesen-Maschinenbau-%28wmd%29-2027-38436/1415722433/",
@@ -96,8 +45,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-078fc6e4713a717c26960b56",
@@ -144,8 +93,61 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
+  },
+  {
+    "id": "volkswagen-group-09851f1ef1d8d4e11ce424c2",
+    "title": "Praktikum / Abschlussarbeit Cybersicherheit elektrischer Antriebssysteme (w/m/d)",
+    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Gaimersheim-Praktikum-Abschlussarbeit-Cybersicherheit-elektrischer-Antriebssysteme-%28wmd%29-85080/1418807133/",
+    "source": "volkswagen-group",
+    "source_url": "https://www.volkswagen-karriere.de/",
+    "published_at": null,
+    "summary": "Studium: (auch im Gap Year) im Master der Fachrichtungen Informatik, Cybersicherheit, Elektrotechnik, Fahrzeugtechnik oder vergl. Fächer; DE UND EN B2; Praktikum/Abschlussarbeit: aktueller Mindestlohn; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
+    "summary_language": "de",
+    "tags": [],
+    "location": "Gaimersheim, DE, 85080",
+    "deadline": null,
+    "language": "de",
+    "category": "internships",
+    "categories": [
+      "internships"
+    ],
+    "kind": "individual-opportunity",
+    "host_countries": [
+      "DE"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "DE",
+    "classification": {
+      "method": "publisher-native-fields",
+      "status": "classified",
+      "evidence": [
+        "https://jobs.volkswagen-group.com/Volkswagen/job/Gaimersheim-Praktikum-Abschlussarbeit-Cybersicherheit-elektrischer-Antriebssysteme-%28wmd%29-85080/1418807133/",
+        "Actual publisher Karrierelevel: Praktikanten",
+        "Actual publisher JobID: 27617",
+        "https://jobs.volkswagen-group.com/Volkswagen/job/Gaimersheim-Internship-Thesis-Electric-Drive-Systems-Cybersecurity-%28fmd%29-85080/1418807233/"
+      ]
+    },
+    "status": "unknown",
+    "requirements": [
+      "Qualifikation: Studium: (auch im Gap Year) im Master der Fachrichtungen Informatik, Cybersicherheit, Elektrotechnik, Fahrzeugtechnik oder vergl. Fächer",
+      "Qualifikation: gute Kenntnisse oder ausgeprägtes Interesse Cybersicherheit und Penetration Testing",
+      "Qualifikation: Erfahrung mit Simulationswerkzeugen oder virtualisierten Testumgebungen; Kenntnisse: MATLAB/Simulink",
+      "Qualifikation: Kenntnisse: formalen Methoden, simulationsbasierten Testverfahren oder Model-Based Systems Engineering (MBSE) erwünscht",
+      "Qualifikation: Programmierkenntnisse in Python, C/C++ oder vergleichbaren Programmiersprachen",
+      "Qualifikation: Kenntnisse elektrischer Antriebssysteme oder Leistungselektronik vorteilhaft",
+      "Qualifikation: Analytische und strukturierte Arbeit sowie Team- und Kommunikation",
+      "Qualifikation: DE UND EN B2",
+      "Dokument: Lebenslauf",
+      "Dokument: aktuelle Immatrikulation",
+      "Dokument: aktueller Notenspiegel"
+    ],
+    "created_at": "2026-12-26T00:08:19.000Z",
+    "updated_at": "2026-12-26T00:45:20.486Z",
+    "first_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-0bbea75244095005247ad7bf",
@@ -192,8 +194,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-0be0cc7747e6f9e973048f2d",
@@ -243,8 +245,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-0f9497ae0fcbfebed544e5c1",
@@ -292,8 +294,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-14b60f7a7d60edc39bb5fb9d",
@@ -349,8 +351,8 @@
     "created_at": "2026-11-18T06:31:15.861Z",
     "updated_at": "2026-11-25T09:04:28.357Z",
     "first_seen_at": "2026-11-18T06:31:15.861Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-17319c885d54de673b19d823",
@@ -398,8 +400,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-17a5b8b740472b25dfbbe8af",
@@ -447,8 +449,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-1d38af156aace281df6b4255",
@@ -496,8 +498,59 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
+  },
+  {
+    "id": "volkswagen-group-1eb3c51f9d04067a4db18080",
+    "title": "Praktikum Marketing (w/m/d)",
+    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Hannover-Praktikum-Marketing-%28wmd%29-30419/1463020933/",
+    "source": "volkswagen-group",
+    "source_url": "https://www.volkswagen-karriere.de/",
+    "published_at": null,
+    "summary": "Studium: (auch im Gap Year) Wirtschafts- oder Kommunikationswissenschaften, Marketing-, Medien- oder Informationsmanagement oder vergl. Fächer; Studienleistungen gut–sehr gut; DE C1; Praktikum/Abschlussarbeit: aktueller Mindestlohn; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
+    "summary_language": "de",
+    "tags": [],
+    "location": "Hannover, DE, 30419",
+    "deadline": null,
+    "language": "de",
+    "category": "internships",
+    "categories": [
+      "internships"
+    ],
+    "kind": "individual-opportunity",
+    "host_countries": [
+      "DE"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "DE",
+    "classification": {
+      "method": "publisher-native-fields",
+      "status": "classified",
+      "evidence": [
+        "https://jobs.volkswagen-group.com/Volkswagen/job/Hannover-Praktikum-Marketing-%28wmd%29-30419/1463020933/",
+        "Actual publisher Karrierelevel: Praktikanten",
+        "Actual publisher JobID: 33282"
+      ]
+    },
+    "status": "unknown",
+    "requirements": [
+      "Qualifikation: Studium: (auch im Gap Year) Wirtschafts- oder Kommunikationswissenschaften, Marketing-, Medien- oder Informationsmanagement oder vergl. Fächer",
+      "Qualifikation: Studienleistungen gut–sehr gut",
+      "Qualifikation: DE C1",
+      "Qualifikation: Hohe Affinität zu digitalen Medien und erste praktische Erfahrungen der digitalen Kommunikation",
+      "Qualifikation: Erste Erfahrungen mit Confluence/JIRA wünschenswert",
+      "Dokument: Lebenslauf",
+      "Dokument: aktuelle Immatrikulation (außer im Gap Year)",
+      "Dokument: aktueller Notenspiegel",
+      "Dokument: Pflichtpraktikum: Hochschulnachweis",
+      "Dokument: Nicht-EU: Arbeits-/Aufenthaltserlaubnis"
+    ],
+    "created_at": "2026-12-26T00:08:19.000Z",
+    "updated_at": "2026-12-26T00:45:20.486Z",
+    "first_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-23ad2e89f12ad32fc3eafa89",
@@ -545,8 +598,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-257805459bf48a3c67dc68c3",
@@ -599,8 +652,62 @@
     "created_at": "2026-11-20T07:06:21.011Z",
     "updated_at": "2026-11-20T07:46:42.033Z",
     "first_seen_at": "2026-11-20T07:06:21.011Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
+  },
+  {
+    "id": "volkswagen-group-257c838f617558939cfb2a1b",
+    "title": "Abschlussarbeit Prozesssimulation und TEA für biotechnologische Polymervorstufen (w/m/d)",
+    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Abschlussarbeit-Prozesssimulation-und-TEA-f%C3%BCr-biotechnologische-Polymervorstufen-%28wmd%29/1463449133/",
+    "source": "volkswagen-group",
+    "source_url": "https://www.volkswagen-karriere.de/",
+    "published_at": null,
+    "summary": "Studium: Biotechnologie, Biologie, Chemie, Verfahrenstechnik, Umweltnaturwissenschaften oder vergl. Fächer; Studienleistungen gut–sehr gut; DE UND EN B2; Praktikum/Abschlussarbeit: aktueller Mindestlohn; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
+    "summary_language": "de",
+    "tags": [],
+    "location": "DE",
+    "deadline": null,
+    "language": "de",
+    "category": "internships",
+    "categories": [
+      "internships"
+    ],
+    "kind": "individual-opportunity",
+    "host_countries": [
+      "DE"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "DE",
+    "classification": {
+      "method": "publisher-native-fields",
+      "status": "classified",
+      "evidence": [
+        "https://jobs.volkswagen-group.com/Volkswagen/job/Abschlussarbeit-Prozesssimulation-und-TEA-f%C3%BCr-biotechnologische-Polymervorstufen-%28wmd%29/1463449133/",
+        "Actual publisher Karrierelevel: Praktikanten",
+        "Actual publisher JobID: 33243"
+      ]
+    },
+    "status": "unknown",
+    "requirements": [
+      "Qualifikation: Studium: Biotechnologie, Biologie, Chemie, Verfahrenstechnik, Umweltnaturwissenschaften oder vergl. Fächer",
+      "Qualifikation: Studienleistungen gut–sehr gut",
+      "Qualifikation: Kenntnisse: AVEVA oder ähnlicher Software sind Voraussetzung",
+      "Qualifikation: Erste Erfahrungen mit ökonomischen Analysen vorteilhaft",
+      "Qualifikation: Freude an der Arbeit mit Simulationen",
+      "Qualifikation: Schnelle Auffassungsgabe bei der Erarbeitung komplexer Zusammenhänge",
+      "Qualifikation: Hohes Maß an Eigeninitiative, Selbstständigkeit und Zielstrebigkeit",
+      "Qualifikation: sicher: MS Office",
+      "Qualifikation: DE UND EN B2",
+      "Dokument: Lebenslauf",
+      "Dokument: aktuelle Immatrikulation",
+      "Dokument: aktueller Notenspiegel",
+      "Dokument: Arbeitserlaubnis für Nicht-EU-Bürgerinnen / -Bürger"
+    ],
+    "created_at": "2026-12-26T00:08:19.000Z",
+    "updated_at": "2026-12-26T00:45:20.486Z",
+    "first_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-2606907d745f06f1b2d84eec",
@@ -648,8 +755,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-2a6fa131f70fe61455b8c735",
@@ -696,8 +803,58 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
+  },
+  {
+    "id": "volkswagen-group-2add65fea4cc447be4558321",
+    "title": "Werkstudentin / Werkstudent Qualitätssicherung Gesamtfahrzeug (w/m/d)",
+    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Hannover-Werkstudentin-Werkstudent-Qualit%C3%A4tssicherung-Gesamtfahrzeug-%28wmd%29-30419/1467710533/",
+    "source": "volkswagen-group",
+    "source_url": "https://www.volkswagen-karriere.de/",
+    "published_at": null,
+    "summary": "Bachelor mit mindestens 89 CP oder im Masterstudium Fahrzeugtechnik, Maschinenbau, Elektrotechnik oder vergl. Fächer; Studienleistungen gut–sehr gut; DE C1; Führerschein Klasse B; 18,33€ brutto/h; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
+    "summary_language": "de",
+    "tags": [],
+    "location": "Hannover, DE, 30419",
+    "deadline": null,
+    "language": "de",
+    "category": "jobs",
+    "categories": [
+      "jobs"
+    ],
+    "kind": "individual-opportunity",
+    "host_countries": [
+      "DE"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "DE",
+    "classification": {
+      "method": "publisher-native-fields",
+      "status": "classified",
+      "evidence": [
+        "https://jobs.volkswagen-group.com/Volkswagen/job/Hannover-Werkstudentin-Werkstudent-Qualit%C3%A4tssicherung-Gesamtfahrzeug-%28wmd%29-30419/1467710533/",
+        "Actual publisher Karrierelevel: Studierende",
+        "Actual publisher JobID: 33104"
+      ]
+    },
+    "status": "unknown",
+    "requirements": [
+      "Qualifikation: Bachelor mit mindestens 89 CP oder im Masterstudium Fahrzeugtechnik, Maschinenbau, Elektrotechnik oder vergl. Fächer",
+      "Qualifikation: Studienleistungen gut–sehr gut",
+      "Qualifikation: DE C1",
+      "Qualifikation: Erste Kenntnisse: Fahrzeugelektrik/-elektronik sowie in der Datenanalyse",
+      "Qualifikation: Führerschein Klasse B",
+      "Dokument: Lebenslauf",
+      "Dokument: aktuelle Immatrikulation",
+      "Dokument: aktueller Notenspiegel",
+      "Dokument: Nicht-EU: Arbeits-/Aufenthaltserlaubnis"
+    ],
+    "created_at": "2026-12-26T00:08:19.000Z",
+    "updated_at": "2026-12-26T00:45:20.486Z",
+    "first_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-2cc2e1b6e28cc6b714c6117f",
@@ -745,8 +902,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-3052e6e8d98f2dbec42e61d4",
@@ -794,8 +951,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-318fb9e7d327fcceb060efad",
@@ -843,107 +1000,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
-  },
-  {
-    "id": "volkswagen-group-33826047201939c8fd0349b8",
-    "title": "Duales Studium Materialwissenschaft und Werkzeugtechnik (w/m/d) 2027",
-    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Duales-Studium-Materialwissenschaft-und-Werkzeugtechnik-%28wmd%29-2027-38436/1415767533/",
-    "source": "volkswagen-group",
-    "source_url": "https://www.volkswagen-karriere.de/",
-    "published_at": null,
-    "summary": "Abitur-Schnitt mindestens 2,7; DE B2 (Auswahl/Ausbildung/Prüfung DE); Bewerbung ab 2026-08-01; Start: August 2027; 1.401,50€/Monat; 22 Urlaubstage+24./31.12. frei; 35h/W; Betriebsrente; Fahrzeugkauf/-leasing: Sonderkond.; Radleasing; Übernahme bei Abschluss möglich; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
-    "summary_language": "de",
-    "tags": [],
-    "location": "Wolfsburg, DE, 38436",
-    "deadline": "2027-04-30",
-    "language": "de",
-    "category": "training",
-    "categories": [
-      "training",
-      "jobs"
-    ],
-    "kind": "individual-opportunity",
-    "host_countries": [
-      "DE"
-    ],
-    "eligible_countries": [],
-    "publisher_country": "DE",
-    "classification": {
-      "method": "publisher-native-fields",
-      "status": "classified",
-      "evidence": [
-        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Duales-Studium-Materialwissenschaft-und-Werkzeugtechnik-%28wmd%29-2027-38436/1415767533/",
-        "Actual publisher Karrierelevel: Dual Studierende",
-        "Actual publisher JobID: 28223"
-      ]
-    },
-    "status": "open",
-    "requirements": [
-      "Qualifikation: Abitur-Schnitt mindestens 2,7",
-      "Qualifikation: gute fachnahe Leistungskursnoten",
-      "Qualifikation: tiefes technisches Verständnis, logisch UND analytisch",
-      "Qualifikation: DE B2 (Auswahl/Ausbildung/Prüfung DE)",
-      "Dokument: CV aktuell/vollständig",
-      "Dokument: letztes Zeugnis alle Seiten+alle Schulabschlüsse; ausländisch: beglaubigte DE-Übersetzung"
-    ],
-    "created_at": "2026-10-10T21:13:53.755Z",
-    "updated_at": "2026-10-14T22:32:28.267Z",
-    "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
-  },
-  {
-    "id": "volkswagen-group-33a04974bbf0c560532c5a5c",
-    "title": "Praktikum Kooperationen Transporter (w/m/d)",
-    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Hannover-Praktikum-Kooperationen-Transporter-%28wmd%29-30419/1428593533/",
-    "source": "volkswagen-group",
-    "source_url": "https://www.volkswagen-karriere.de/",
-    "published_at": null,
-    "summary": "Studium: (auch im Gap Year) eines Studiengangs der Wirtschafts- oder Ingenieurwissenschaften oder vergl. Fächer; Studienleistungen gut–sehr gut; DE UND EN C1; Praktikum/Abschlussarbeit: aktueller Mindestlohn; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
-    "summary_language": "de",
-    "tags": [],
-    "location": "Hannover, DE, 30419",
-    "deadline": null,
-    "language": "de",
-    "category": "internships",
-    "categories": [
-      "internships"
-    ],
-    "kind": "individual-opportunity",
-    "host_countries": [
-      "DE"
-    ],
-    "eligible_countries": [],
-    "publisher_country": "DE",
-    "classification": {
-      "method": "publisher-native-fields",
-      "status": "classified",
-      "evidence": [
-        "https://jobs.volkswagen-group.com/Volkswagen/job/Hannover-Praktikum-Kooperationen-Transporter-%28wmd%29-30419/1428593533/",
-        "Actual publisher Karrierelevel: Praktikanten",
-        "Actual publisher JobID: 27830"
-      ]
-    },
-    "status": "unknown",
-    "requirements": [
-      "Qualifikation: Studium: (auch im Gap Year) eines Studiengangs der Wirtschafts- oder Ingenieurwissenschaften oder vergl. Fächer",
-      "Qualifikation: Studienleistungen gut–sehr gut",
-      "Qualifikation: Freude an analytischem und konzeptionellen Arbeiten",
-      "Qualifikation: sicher: MS Office (v.a. PowerPoint, Excel und Word)",
-      "Qualifikation: DE UND EN C1",
-      "Dokument: Lebenslauf",
-      "Dokument: aktuelle Immatrikulation (außer im Gap Year)",
-      "Dokument: aktueller Notenspiegel",
-      "Dokument: Pflichtpraktikum: Hochschulnachweis",
-      "Dokument: Nicht-EU: Arbeitserlaubnis"
-    ],
-    "created_at": "2026-11-18T06:31:15.861Z",
-    "updated_at": "2026-11-18T07:11:58.259Z",
-    "first_seen_at": "2026-11-18T06:31:15.861Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-34f20040436c7577b1917685",
@@ -991,8 +1049,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-376a36112710a24b17e44f64",
@@ -1040,8 +1098,55 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
+  },
+  {
+    "id": "volkswagen-group-386602675aee13e59abb9c8a",
+    "title": "Praktikum Quantencomputing (w/m/d)",
+    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Quantencomputing-%28wmd%29-38436/1464698733/",
+    "source": "volkswagen-group",
+    "source_url": "https://www.volkswagen-karriere.de/",
+    "published_at": null,
+    "summary": "• Studium: Mathematik, Informatik, Natur- und Ingenieurwissenschaften oder vergl. Fächer • Fachwissen aus den Bereichen Physik, Mathematik und Informatik • Erfahrungen mit Methoden der Numerik und / oder Optimierung • Kenntnisse: mathematischer Programmierung oder Programmiersprachen (z.B. C++, Python) • Grundlagen: Programmiermodellen des Quantencomputings (PennyLane, Qiskit,…); Praktikum/Abschlussarbeit: aktueller Mindestlohn; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
+    "summary_language": "de",
+    "tags": [],
+    "location": "Wolfsburg, DE, 38436",
+    "deadline": null,
+    "language": "de",
+    "category": "internships",
+    "categories": [
+      "internships"
+    ],
+    "kind": "individual-opportunity",
+    "host_countries": [
+      "DE"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "DE",
+    "classification": {
+      "method": "publisher-native-fields",
+      "status": "classified",
+      "evidence": [
+        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Quantencomputing-%28wmd%29-38436/1464698733/",
+        "Actual publisher Karrierelevel: Praktikanten",
+        "Actual publisher JobID: 33534"
+      ]
+    },
+    "status": "unknown",
+    "requirements": [
+      "Qualifikation: • Studium: Mathematik, Informatik, Natur- und Ingenieurwissenschaften oder vergl. Fächer • Fachwissen aus den Bereichen Physik, Mathematik und Informatik • Erfahrungen mit Methoden der Numerik und / oder Optimierung • Kenntnisse: mathematischer Programmierung oder Programmiersprachen (z.B. C++, Python) • Grundlagen: Programmiermodellen des Quantencomputings (PennyLane, Qiskit,…)",
+      "Dokument: Lebenslauf",
+      "Dokument: aktuelle Immatrikulation",
+      "Dokument: aktueller Notenspiegel",
+      "Dokument: Pflichtpraktikum: Hochschulnachweis",
+      "Dokument: Arbeitserlaubnis für Nicht-EU-Bürgerinnen / -Bürger"
+    ],
+    "created_at": "2026-12-26T00:08:19.000Z",
+    "updated_at": "2026-12-26T00:45:20.486Z",
+    "first_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-3960338d94c548864d60a925",
@@ -1091,61 +1196,8 @@
     "created_at": "2026-11-20T07:06:21.011Z",
     "updated_at": "2026-11-20T07:46:42.033Z",
     "first_seen_at": "2026-11-20T07:06:21.011Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
-  },
-  {
-    "id": "volkswagen-group-3abc32f63eeb109d00506d5a",
-    "title": "Praktikum / Abschlussarbeit Electric Vehicle Flexibility Forecasting (w/m/d)",
-    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Abschlussarbeit-Electric-Vehicle-Flexibility-Forecasting-%28wmd%29-38436/1461863433/",
-    "source": "volkswagen-group",
-    "source_url": "https://www.volkswagen-karriere.de/",
-    "published_at": null,
-    "summary": "Studium: Ingenieurwesen, Informatik, Data Science oder vergl. Fächer; DE UND EN B2; Praktikum/Abschlussarbeit: aktueller Mindestlohn; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
-    "summary_language": "de",
-    "tags": [],
-    "location": "Wolfsburg, DE, 38436",
-    "deadline": null,
-    "language": "de",
-    "category": "internships",
-    "categories": [
-      "internships"
-    ],
-    "kind": "individual-opportunity",
-    "host_countries": [
-      "DE"
-    ],
-    "eligible_countries": [],
-    "publisher_country": "DE",
-    "classification": {
-      "method": "publisher-native-fields",
-      "status": "classified",
-      "evidence": [
-        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Abschlussarbeit-Electric-Vehicle-Flexibility-Forecasting-%28wmd%29-38436/1461863433/",
-        "Actual publisher Karrierelevel: Praktikanten",
-        "Actual publisher JobID: 33204",
-        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Internship-Thesis-Electric-Vehicle-Flexibility-Forecasting-%28fmd%29-38436/1461863533/"
-      ]
-    },
-    "status": "unknown",
-    "requirements": [
-      "Qualifikation: Studium: Ingenieurwesen, Informatik, Data Science oder vergl. Fächer",
-      "Qualifikation: DE UND EN B2",
-      "Qualifikation: Erfahrung mit Python und gängigen Bibliotheken zur Datenanalyse, wie Pandas, NumPy oder TensorFlow",
-      "Qualifikation: Erste Erfahrungen mit der Anwendung von Methoden des maschinellen Lernens und der Stochastik",
-      "Qualifikation: Grundlegendes Wissen in der Datenanalyse",
-      "Qualifikation: Erste Erfahrungen mit Zeitreihendaten, Prognosen oder ähnlichen datengetriebenen Problemen",
-      "Dokument: Lebenslauf",
-      "Dokument: aktuelle Immatrikulation",
-      "Dokument: aktueller Notenspiegel",
-      "Dokument: Pflichtpraktikum: Hochschulnachweis",
-      "Dokument: Arbeitserlaubnis für Nicht-EU-Bürgerinnen / -Bürger"
-    ],
-    "created_at": "2026-12-01T15:58:32.053Z",
-    "updated_at": "2026-12-01T16:43:30.283Z",
-    "first_seen_at": "2026-12-01T15:58:32.053Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-3c93a802da1dba9c348ecc8e",
@@ -1193,8 +1245,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-3d2dffc93679a31f72204114",
@@ -1242,8 +1294,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-3de2c47656da4280e96548a1",
@@ -1291,17 +1343,17 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
-    "id": "volkswagen-group-3fe0ba164e51e81ea10793fd",
-    "title": "Werkstudentin / Werkstudent Umweltmanagement (w/m/d)",
-    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Werkstudentin-Werkstudent-Umweltmanagement-%28wmd%29-38436/1449672633/",
+    "id": "volkswagen-group-41b10183aa17c6bdd7494177",
+    "title": "Werkstudentin / Werkstudent (Master) VW Kraftwerk GmbH (w/m/d)",
+    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Werkstudentin-Werkstudent-%28Master%29-VW-Kraftwerk-GmbH-%28wmd%29-38436/1388142733/",
     "source": "volkswagen-group",
     "source_url": "https://www.volkswagen-karriere.de/",
     "published_at": null,
-    "summary": "Studium: Umwelttechnik, Maschinenbau, Verfahrenstechnik, Elektrotechnik oder vergl. Fächer; Bachelorstudierende mindestens 90 Creditpoints; 18,33€ brutto/h; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
+    "summary": "Studium: im Masterstudiengang der Fachrichtungen Architektur, Bauingenieurwesen oder vergl. Fächer; Studienleistungen gut–sehr gut; mindestens 12 Monate; 18,33€ brutto/h; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
     "summary_language": "de",
     "tags": [],
     "location": "Wolfsburg, DE, 38436",
@@ -1321,30 +1373,130 @@
       "method": "publisher-native-fields",
       "status": "classified",
       "evidence": [
-        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Werkstudentin-Werkstudent-Umweltmanagement-%28wmd%29-38436/1449672633/",
+        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Werkstudentin-Werkstudent-%28Master%29-VW-Kraftwerk-GmbH-%28wmd%29-38436/1388142733/",
         "Actual publisher Karrierelevel: Studierende",
-        "Actual publisher JobID: 31697"
+        "Actual publisher JobID: 25218"
       ]
     },
     "status": "unknown",
     "requirements": [
-      "Qualifikation: Studium: Umwelttechnik, Maschinenbau, Verfahrenstechnik, Elektrotechnik oder vergl. Fächer",
-      "Qualifikation: Interesse an Energie- und Umweltthemen",
-      "Qualifikation: Strukturierte, selbstständige und zuverlässige Arbeit",
-      "Qualifikation: Ausgeprägtes Organisationstalent sowie ein hohes Maß an Eigeninitiative",
-      "Qualifikation: sicher: MS-Office; Erfahrungen mit digitalen Kollaborations- und KI-Tools",
-      "Qualifikation: Deutsch Sprach- und Schriftniveau C1",
-      "Qualifikation: Bachelorstudierende mindestens 90 Creditpoints",
+      "Qualifikation: Studium: im Masterstudiengang der Fachrichtungen Architektur, Bauingenieurwesen oder vergl. Fächer",
+      "Qualifikation: Studienleistungen gut–sehr gut",
+      "Qualifikation: sicher: MS-Office Anwendungen und CAD-Programmen",
+      "Qualifikation: Strukturierte Arbeit",
       "Dokument: Lebenslauf",
       "Dokument: aktuelle Immatrikulation",
       "Dokument: aktueller Notenspiegel",
+      "Dokument: Nicht-EU: Arbeitserlaubnis"
+    ],
+    "created_at": "2026-12-26T00:08:19.000Z",
+    "updated_at": "2026-12-26T00:45:20.486Z",
+    "first_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
+  },
+  {
+    "id": "volkswagen-group-4312d29469c0de09b3506cfe",
+    "title": "Praktikum KI-gestützte Wirtschaftlichkeitsbewertung & Produktentwicklung (w/m/d)",
+    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Salzgitter-Praktikum-KI-gest%C3%BCtzte-Wirtschaftlichkeitsbewertung-&-Produktentwicklung-%28wmd%29-38231/1467610133/",
+    "source": "volkswagen-group",
+    "source_url": "https://www.volkswagen-karriere.de/",
+    "published_at": null,
+    "summary": "Studium: (auch im Gap Year) Wirtschaftsingenieurwesen, Wirtschaftsinformatik, Wirtschaftswissenschaften oder vergl. Fächer; Studienleistungen gut–sehr gut; DE C1; Praktikum/Abschlussarbeit: aktueller Mindestlohn; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
+    "summary_language": "de",
+    "tags": [],
+    "location": "Salzgitter, DE, 38231",
+    "deadline": null,
+    "language": "de",
+    "category": "internships",
+    "categories": [
+      "internships"
+    ],
+    "kind": "individual-opportunity",
+    "host_countries": [
+      "DE"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "DE",
+    "classification": {
+      "method": "publisher-native-fields",
+      "status": "classified",
+      "evidence": [
+        "https://jobs.volkswagen-group.com/Volkswagen/job/Salzgitter-Praktikum-KI-gest%C3%BCtzte-Wirtschaftlichkeitsbewertung-&-Produktentwicklung-%28wmd%29-38231/1467610133/",
+        "Actual publisher Karrierelevel: Praktikanten",
+        "Actual publisher JobID: 33041"
+      ]
+    },
+    "status": "unknown",
+    "requirements": [
+      "Qualifikation: Studium: (auch im Gap Year) Wirtschaftsingenieurwesen, Wirtschaftsinformatik, Wirtschaftswissenschaften oder vergl. Fächer",
+      "Qualifikation: Studienleistungen gut–sehr gut",
+      "Qualifikation: Besonderes Interesse an künstlicher Intelligenz (KI), Datenanalyse und der wirtschaftlichen Bewertung technischer Produktideen",
+      "Qualifikation: starke analytische und konzeptionelle Fähigkeiten sowie die Fähigkeit, komplexe Informationen verständlich aufzubereiten",
+      "Qualifikation: Erste Erfahrungen mit Datenanalyse- oder KI-Anwendungen, beispielsweise Microsoft Excel, Microsoft Copilot Studio oder Visual Studio Code, erwünscht",
+      "Qualifikation: Strukturierte und sorgfältig sowie Eigeninitiative, Teamarbeit und Freude an der Zusammenarbeit in einem internationalen Umfeld",
+      "Qualifikation: DE C1",
+      "Dokument: Lebenslauf",
+      "Dokument: aktuelle Immatrikulation (außer im Gap Year)",
+      "Dokument: aktueller Notenspiegel",
+      "Dokument: Pflichtpraktikum: Hochschulnachweis"
+    ],
+    "created_at": "2026-12-26T00:08:19.000Z",
+    "updated_at": "2026-12-26T00:45:20.486Z",
+    "first_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
+  },
+  {
+    "id": "volkswagen-group-44e7965b3427063574cd4155",
+    "title": "Praktikum IT & Transformation (w/m/d)",
+    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-IT-&-Transformation-%28wmd%29-38436/1451980433/",
+    "source": "volkswagen-group",
+    "source_url": "https://www.volkswagen-karriere.de/",
+    "published_at": null,
+    "summary": "Studium: (auch im Gap Year) Wirtschaftsinformatik, Informatik, Wirtschaftsingenieurwesen, Betriebswirtschaftslehre oder vergl. Fächer; Praktikum/Abschlussarbeit: aktueller Mindestlohn; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
+    "summary_language": "de",
+    "tags": [],
+    "location": "Wolfsburg, DE, 38436",
+    "deadline": null,
+    "language": "de",
+    "category": "internships",
+    "categories": [
+      "internships"
+    ],
+    "kind": "individual-opportunity",
+    "host_countries": [
+      "DE"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "DE",
+    "classification": {
+      "method": "publisher-native-fields",
+      "status": "classified",
+      "evidence": [
+        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-IT-&-Transformation-%28wmd%29-38436/1451980433/",
+        "Actual publisher Karrierelevel: Praktikanten",
+        "Actual publisher JobID: 31955"
+      ]
+    },
+    "status": "unknown",
+    "requirements": [
+      "Qualifikation: Studium: (auch im Gap Year) Wirtschaftsinformatik, Informatik, Wirtschaftsingenieurwesen, Betriebswirtschaftslehre oder vergl. Fächer",
+      "Qualifikation: Interesse an Digitalisierung, Organisationsentwicklung und IT-Governance-Themen",
+      "Qualifikation: Erste Erfahrungen im (internationalen) Projekt- oder Prozessmanagement vorteilhaft",
+      "Qualifikation: Hohe Eigeninitiative sowie selbstständige Arbeit",
+      "Qualifikation: Interesse an datengetriebenen Analysen und Performance-Steuerung",
+      "Dokument: Lebenslauf",
+      "Dokument: aktuelle Immatrikulation (außer im Gap Year)",
+      "Dokument: aktueller Notenspiegel",
+      "Dokument: Pflichtpraktikum: Hochschulnachweis",
       "Dokument: Nicht-EU: Arbeits-/Aufenthaltserlaubnis"
     ],
-    "created_at": "2026-11-18T06:31:15.861Z",
-    "updated_at": "2026-11-18T07:11:58.259Z",
-    "first_seen_at": "2026-11-18T06:31:15.861Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "created_at": "2026-12-26T00:08:19.000Z",
+    "updated_at": "2026-12-26T00:45:20.486Z",
+    "first_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-473bc9c9eb14f8d7e78cadce",
@@ -1392,8 +1544,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-49ad37f0ee7581aafcc6fe15",
@@ -1441,58 +1593,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
-  },
-  {
-    "id": "volkswagen-group-4a475ef2f9dde24d76609669",
-    "title": "Werkstudentin / Werkstudent Werkstofftechnik (w/m/d)",
-    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Kassel-Werkstudentin-Werkstudent-Werkstofftechnik-%28wmd%29-34219/1454164433/",
-    "source": "volkswagen-group",
-    "source_url": "https://www.volkswagen-karriere.de/",
-    "published_at": null,
-    "summary": "Studium: mit abgeschlossenem Grundstudium (mindestens 89 CP) oder Masterstudierende Chemie, Maschinenbau, Fahrzeugtechnik, oder vergl. Fächer; Studienleistungen gut–sehr gut; DE B2 und EN B1; 18,33€ brutto/h; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
-    "summary_language": "de",
-    "tags": [],
-    "location": "Kassel, DE, 34219",
-    "deadline": null,
-    "language": "de",
-    "category": "jobs",
-    "categories": [
-      "jobs"
-    ],
-    "kind": "individual-opportunity",
-    "host_countries": [
-      "DE"
-    ],
-    "eligible_countries": [],
-    "publisher_country": "DE",
-    "classification": {
-      "method": "publisher-native-fields",
-      "status": "classified",
-      "evidence": [
-        "https://jobs.volkswagen-group.com/Volkswagen/job/Kassel-Werkstudentin-Werkstudent-Werkstofftechnik-%28wmd%29-34219/1454164433/",
-        "Actual publisher Karrierelevel: Studierende",
-        "Actual publisher JobID: 31620"
-      ]
-    },
-    "status": "unknown",
-    "requirements": [
-      "Qualifikation: Studium: mit abgeschlossenem Grundstudium (mindestens 89 CP) oder Masterstudierende Chemie, Maschinenbau, Fahrzeugtechnik, oder vergl. Fächer",
-      "Qualifikation: Studienleistungen gut–sehr gut",
-      "Qualifikation: sicher: gängigen PC-Anwendungen, insbesondere MS-Office sowie mit KI-Tools wie MS-Copilot",
-      "Qualifikation: DE B2 und EN B1",
-      "Qualifikation: Analytisches Denken, gute Kommunikation und selbständiges Arbeiten",
-      "Dokument: Lebenslauf",
-      "Dokument: aktuelle Immatrikulation",
-      "Dokument: aktueller Notenspiegel",
-      "Dokument: ggf. Nicht-EU: Arbeits-/Aufenthaltserlaubnis+Zusatzblatt"
-    ],
-    "created_at": "2026-11-18T06:31:15.861Z",
-    "updated_at": "2026-11-18T07:11:58.259Z",
-    "first_seen_at": "2026-11-18T06:31:15.861Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-4d516f24aaa16f2bdd9bd3fd",
@@ -1543,8 +1645,59 @@
     "created_at": "2026-11-18T06:31:15.861Z",
     "updated_at": "2026-11-18T07:11:58.259Z",
     "first_seen_at": "2026-11-18T06:31:15.861Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
+  },
+  {
+    "id": "volkswagen-group-4f379c5d43b6f2949f60e916",
+    "title": "Abschlussarbeit Fahrsystementwicklung (w/m/d)",
+    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Abschlussarbeit-Fahrsystementwicklung-%28wmd%29-38436/1466744333/",
+    "source": "volkswagen-group",
+    "source_url": "https://www.volkswagen-karriere.de/",
+    "published_at": null,
+    "summary": "Studium: Fahrzeugtechnik, Luft- und Raumfahrttechnik, Maschinenbau oder vergl. Fächer; Studienleistungen gut–sehr gut; DE B2; Praktikum/Abschlussarbeit: aktueller Mindestlohn; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
+    "summary_language": "de",
+    "tags": [],
+    "location": "Wolfsburg, DE, 38436",
+    "deadline": null,
+    "language": "de",
+    "category": "internships",
+    "categories": [
+      "internships"
+    ],
+    "kind": "individual-opportunity",
+    "host_countries": [
+      "DE"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "DE",
+    "classification": {
+      "method": "publisher-native-fields",
+      "status": "classified",
+      "evidence": [
+        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Abschlussarbeit-Fahrsystementwicklung-%28wmd%29-38436/1466744333/",
+        "Actual publisher Karrierelevel: Praktikanten",
+        "Actual publisher JobID: 33764"
+      ]
+    },
+    "status": "unknown",
+    "requirements": [
+      "Qualifikation: Studium: Fahrzeugtechnik, Luft- und Raumfahrttechnik, Maschinenbau oder vergl. Fächer",
+      "Qualifikation: Studienleistungen gut–sehr gut",
+      "Qualifikation: DE B2",
+      "Qualifikation: Starke Affinität zu Berechnungsmethoden",
+      "Qualifikation: gute Kenntnisse: MATLAB oder Python",
+      "Qualifikation: Spaß an technischen Fragestellungen",
+      "Dokument: Lebenslauf",
+      "Dokument: aktuelle Immatrikulation",
+      "Dokument: aktueller Notenspiegel",
+      "Dokument: Nicht-EU: Arbeits-/Aufenthaltserlaubnis"
+    ],
+    "created_at": "2026-12-26T00:08:19.000Z",
+    "updated_at": "2026-12-26T00:45:20.486Z",
+    "first_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-4fe05cf0192e512d569fecdb",
@@ -1592,8 +1745,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-50e1d7274e46af3bba12abba",
@@ -1641,8 +1794,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-52e4c47b8d8b3e6d77dc6326",
@@ -1690,8 +1843,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-54651165114db0b90bc27a5c",
@@ -1739,53 +1892,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
-  },
-  {
-    "id": "volkswagen-group-547528da492a5d7d925522bd",
-    "title": "Rechtsreferendariat Integrität & Recht (w/m/d)",
-    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Rechtsreferendariat-Integrit%C3%A4t-&-Recht-%28wmd%29-38436/1074619901/",
-    "source": "volkswagen-group",
-    "source_url": "https://www.volkswagen-karriere.de/",
-    "published_at": null,
-    "summary": "1. Staatsexamen bestanden; wirtschaftliches UND technisches Verständnis; Interesse an anspruchsvoller juristischer Arbeit; DE UND EN B2; mindestens 3 Monate; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
-    "summary_language": "de",
-    "tags": [],
-    "location": "Wolfsburg, DE, 38436",
-    "deadline": null,
-    "language": "de",
-    "category": "training",
-    "categories": [
-      "training",
-      "internships"
-    ],
-    "kind": "individual-opportunity",
-    "host_countries": [
-      "DE"
-    ],
-    "eligible_countries": [],
-    "publisher_country": "DE",
-    "classification": {
-      "method": "publisher-native-fields",
-      "status": "classified",
-      "evidence": [
-        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Rechtsreferendariat-Integrit%C3%A4t-&-Recht-%28wmd%29-38436/1074619901/",
-        "Actual publisher Karrierelevel: Referendare",
-        "Actual publisher JobID: 7255"
-      ]
-    },
-    "status": "unknown",
-    "requirements": [
-      "Qualifikation: 1. Staatsexamen bestanden; wirtschaftliches UND technisches Verständnis",
-      "Qualifikation: Interesse an anspruchsvoller juristischer Arbeit; DE UND EN B2",
-      "Qualifikation: Interesse an internationaler juristischer Tätigkeit"
-    ],
-    "created_at": "2026-10-10T21:13:53.755Z",
-    "updated_at": "2026-10-14T22:32:28.267Z",
-    "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-54f7dbe146f7743d279e44a1",
@@ -1833,8 +1941,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-55673e2d734a52d83b675a6e",
@@ -1882,8 +1990,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-572b96c89c83cd2ebba666e1",
@@ -1931,8 +2039,59 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
+  },
+  {
+    "id": "volkswagen-group-588cb534cbd52ae0840434d0",
+    "title": "Praktikum Produktmarketing (w/m/d)",
+    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Hannover-Praktikum-Produktmarketing-%28wmd%29-30419/1463046833/",
+    "source": "volkswagen-group",
+    "source_url": "https://www.volkswagen-karriere.de/",
+    "published_at": null,
+    "summary": "Studium: (auch im Gap Year) Wirtschaftswissenschaften oder vergl. Fächer; Studienleistungen gut–sehr gut; DE B2 und EN B1; Führerschein der Klasse B; Praktikum/Abschlussarbeit: aktueller Mindestlohn; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
+    "summary_language": "de",
+    "tags": [],
+    "location": "Hannover, DE, 30419",
+    "deadline": null,
+    "language": "de",
+    "category": "internships",
+    "categories": [
+      "internships"
+    ],
+    "kind": "individual-opportunity",
+    "host_countries": [
+      "DE"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "DE",
+    "classification": {
+      "method": "publisher-native-fields",
+      "status": "classified",
+      "evidence": [
+        "https://jobs.volkswagen-group.com/Volkswagen/job/Hannover-Praktikum-Produktmarketing-%28wmd%29-30419/1463046833/",
+        "Actual publisher Karrierelevel: Praktikanten",
+        "Actual publisher JobID: 33396"
+      ]
+    },
+    "status": "unknown",
+    "requirements": [
+      "Qualifikation: Studium: (auch im Gap Year) Wirtschaftswissenschaften oder vergl. Fächer",
+      "Qualifikation: Studienleistungen gut–sehr gut",
+      "Qualifikation: DE B2 und EN B1",
+      "Qualifikation: sicher: MS-Office (insbesondere PowerPoint und Excel)",
+      "Qualifikation: Führerschein der Klasse B",
+      "Dokument: Lebenslauf",
+      "Dokument: aktuelle Immatrikulation (außer im Gap Year)",
+      "Dokument: aktueller Notenspiegel",
+      "Dokument: Pflichtpraktikum: Hochschulnachweis",
+      "Dokument: Nicht-EU: Arbeits-/Aufenthaltserlaubnis"
+    ],
+    "created_at": "2026-12-26T00:08:19.000Z",
+    "updated_at": "2026-12-26T00:45:20.486Z",
+    "first_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-596e35308f64aeacc6b3db1b",
@@ -1980,8 +2139,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-59a0cda05a97d944723bdae4",
@@ -2029,8 +2188,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-5e040044256b31177948772b",
@@ -2078,8 +2237,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-6270b1d99366906d5a3a2dd2",
@@ -2128,8 +2287,61 @@
     "created_at": "2026-11-18T06:31:15.861Z",
     "updated_at": "2026-11-18T07:11:58.259Z",
     "first_seen_at": "2026-11-18T06:31:15.861Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
+  },
+  {
+    "id": "volkswagen-group-6392cfd899d24e294d81eff1",
+    "title": "Praktikum Projektcontrolling (w/m/d)",
+    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Projektcontrolling-%28wmd%29-38436/1466927733/",
+    "source": "volkswagen-group",
+    "source_url": "https://www.volkswagen-karriere.de/",
+    "published_at": null,
+    "summary": "Studium: Wirtschaftsinformatik, Wirtschaftsingenieurwesen, Betriebswirtschaftslehre oder vergl. Fächer; Studienleistungen gut–sehr gut; DE B2; Praktikum/Abschlussarbeit: aktueller Mindestlohn; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
+    "summary_language": "de",
+    "tags": [],
+    "location": "Wolfsburg, DE, 38436",
+    "deadline": null,
+    "language": "de",
+    "category": "internships",
+    "categories": [
+      "internships"
+    ],
+    "kind": "individual-opportunity",
+    "host_countries": [
+      "DE"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "DE",
+    "classification": {
+      "method": "publisher-native-fields",
+      "status": "classified",
+      "evidence": [
+        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Projektcontrolling-%28wmd%29-38436/1466927733/",
+        "Actual publisher Karrierelevel: Praktikanten",
+        "Actual publisher JobID: 34173"
+      ]
+    },
+    "status": "unknown",
+    "requirements": [
+      "Qualifikation: Studium: Wirtschaftsinformatik, Wirtschaftsingenieurwesen, Betriebswirtschaftslehre oder vergl. Fächer",
+      "Qualifikation: Studienleistungen gut–sehr gut",
+      "Qualifikation: Interesse an Projektcontrolling, Datenanalyse, Reporting und Digitalisierung",
+      "Qualifikation: Analytische Denkweise sowie strukturierte und eigenverantwortliche Arbeit",
+      "Qualifikation: sicher: MS Office, insbesondere Excel und PowerPoint",
+      "Qualifikation: Erste Kenntnisse: Power BI oder Interesse an modernen Reporting- und Analysewerkzeugen",
+      "Qualifikation: Begeisterung für digitale Technologien und innovative KI-gestützte Tools wie Microsoft Copilot oder Power Automate",
+      "Qualifikation: DE B2",
+      "Dokument: Lebenslauf",
+      "Dokument: aktuelle Immatrikulation",
+      "Dokument: aktueller Notenspiegel",
+      "Dokument: Pflichtpraktikum: Hochschulnachweis"
+    ],
+    "created_at": "2026-12-26T00:08:19.000Z",
+    "updated_at": "2026-12-26T00:45:20.486Z",
+    "first_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-65791de48b6b39c099908531",
@@ -2176,25 +2388,25 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
-    "id": "volkswagen-group-66982159889bbb2751426dde",
-    "title": "Werkstudentin / Werkstudent Arbeitsordnung (w/m/d)",
-    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Baunatal-Werkstudentin-Werkstudent-Arbeitsordnung-%28wmd%29-34225/1432221533/",
+    "id": "volkswagen-group-663d6a615fe67d7c41c54747",
+    "title": "Praktikum / Abschlussarbeit (Master) Generative KI für autonomes Fahren (w/m/d)",
+    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Abschlussarbeit-%28Master%29-Generative-KI-f%C3%BCr-autonomes-Fahren-%28wmd%29-38436/1415180933/",
     "source": "volkswagen-group",
     "source_url": "https://www.volkswagen-karriere.de/",
     "published_at": null,
-    "summary": "Studium: (auch im Gap Year) Arbeits- oder Wirtschaftsrecht oder vergl. Fächer; Studienleistungen gut–sehr gut; DE B2; 18,33€ brutto/h; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
+    "summary": "Studium: (Master) der Informatik, Robotik, Data Science, Mathematik, Physik, Ingenieurwissenschaften oder vergl. Fächer; DE UND EN B2; mindestens 6 Monate; Praktikum/Abschlussarbeit: aktueller Mindestlohn; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
     "summary_language": "de",
     "tags": [],
-    "location": "Baunatal, DE, 34225",
+    "location": "Wolfsburg, DE, 38436",
     "deadline": null,
     "language": "de",
-    "category": "jobs",
+    "category": "internships",
     "categories": [
-      "jobs"
+      "internships"
     ],
     "kind": "individual-opportunity",
     "host_countries": [
@@ -2206,27 +2418,33 @@
       "method": "publisher-native-fields",
       "status": "classified",
       "evidence": [
-        "https://jobs.volkswagen-group.com/Volkswagen/job/Baunatal-Werkstudentin-Werkstudent-Arbeitsordnung-%28wmd%29-34225/1432221533/",
-        "Actual publisher Karrierelevel: Studierende",
-        "Actual publisher JobID: 29827"
+        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Abschlussarbeit-%28Master%29-Generative-KI-f%C3%BCr-autonomes-Fahren-%28wmd%29-38436/1415180933/",
+        "Actual publisher Karrierelevel: Praktikanten",
+        "Actual publisher JobID: 28504",
+        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-InternshipMaster&apos;s-Thesis-Generative-AI-for-Autonomous-Driving-%28fmd%29-38436/1415181033/"
       ]
     },
     "status": "unknown",
     "requirements": [
-      "Qualifikation: Studium: (auch im Gap Year) Arbeits- oder Wirtschaftsrecht oder vergl. Fächer",
-      "Qualifikation: Studienleistungen gut–sehr gut",
-      "Qualifikation: gute Kenntnisse: Umgang mit MS Office",
-      "Qualifikation: Strukturierte und eigenverantwortliche Arbeit sowie die Bereitschaft, Aufgaben proaktiv und im Team voranzubringen",
-      "Qualifikation: DE B2",
-      "Dokument: Lebenslauf",
+      "Qualifikation: Studium: (Master) der Informatik, Robotik, Data Science, Mathematik, Physik, Ingenieurwissenschaften oder vergl. Fächer",
+      "Qualifikation: Sehr gute bis gute akademische Leistungen",
+      "Qualifikation: starke analytische und konzeptionelle Fähigkeiten, Vertrautheit mit wissenschaftlichen Methoden",
+      "Qualifikation: Fähigkeit zur selbstständigen Arbeit sowie zur Arbeit in interdisziplinären Teams, hohe Motivation",
+      "Qualifikation: gute Kenntnisse einer objektorientierten Programmiersprache, bevorzugt Python, sowie von Deep-Learning-Methoden",
+      "Qualifikation: Umfangreiche Erfahrung im Umgang mit Deep-Learning-Bibliotheken wie z.B. PyTorch in Forschungsprojekten",
+      "Qualifikation: bevorzugt praktische Erfahrung von Fahrerassistenzsystemen oder automatisiertem Fahren",
+      "Qualifikation: DE UND EN B2",
+      "Dokument: Anschreiben+CV",
       "Dokument: aktuelle Immatrikulation",
-      "Dokument: aktueller Notenspiegel"
+      "Dokument: aktueller Notenspiegel",
+      "Dokument: Pflichtpraktikum: Hochschulnachweis",
+      "Dokument: Nicht-EU: Arbeitserlaubnis"
     ],
-    "created_at": "2026-10-10T21:13:53.755Z",
-    "updated_at": "2026-10-14T22:32:28.267Z",
-    "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "created_at": "2026-12-26T00:08:19.000Z",
+    "updated_at": "2026-12-26T00:45:20.486Z",
+    "first_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-66c553bffb6f5436a94e8bf5",
@@ -2277,8 +2495,8 @@
     "created_at": "2026-12-01T15:58:32.053Z",
     "updated_at": "2026-12-01T16:43:30.283Z",
     "first_seen_at": "2026-12-01T15:58:32.053Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-66dccda183379bcda45af348",
@@ -2326,8 +2544,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-69bc01aa56a54554ecb55b36",
@@ -2375,57 +2593,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
-  },
-  {
-    "id": "volkswagen-group-6b54481d97da61f3c18e0b87",
-    "title": "Masterabschlussarbeit Cybersecurity (w/m/d)",
-    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Masterabschlussarbeit-Cybersecurity-%28wmd%29-38436/1432396533/",
-    "source": "volkswagen-group",
-    "source_url": "https://www.volkswagen-karriere.de/",
-    "published_at": null,
-    "summary": "Master; Studienleistung gut–sehr gut: Informatik, Cybersicherheit, Mathematik, Ingenieurwesen oder vergl. Fächer; EN B2; Praktikum/Abschlussarbeit: aktueller Mindestlohn; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
-    "summary_language": "de",
-    "tags": [],
-    "location": "Wolfsburg, DE, 38436",
-    "deadline": null,
-    "language": "de",
-    "category": "internships",
-    "categories": [
-      "internships"
-    ],
-    "kind": "individual-opportunity",
-    "host_countries": [
-      "DE"
-    ],
-    "eligible_countries": [],
-    "publisher_country": "DE",
-    "classification": {
-      "method": "publisher-native-fields",
-      "status": "classified",
-      "evidence": [
-        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Masterabschlussarbeit-Cybersecurity-%28wmd%29-38436/1432396533/",
-        "Actual publisher Karrierelevel: Praktikanten",
-        "Actual publisher JobID: 28770"
-      ]
-    },
-    "status": "unknown",
-    "requirements": [
-      "Qualifikation: Master; Studienleistung gut–sehr gut: Informatik, Cybersicherheit, Mathematik, Ingenieurwesen oder vergl. Fächer",
-      "Qualifikation: gute Kenntnisse der Cybersicherheit von Embedded Systems oder Methoden des maschinellen Lernens mit Hintergrundwissen über (sichere) Softwaretests (insbesondere Fuzzing)",
-      "Qualifikation: Programmierkenntnisse in Python oder C/C++",
-      "Qualifikation: EN B2",
-      "Dokument: Lebenslauf",
-      "Dokument: aktuelle Immatrikulation",
-      "Dokument: Aktuelle Notenübersicht",
-      "Dokument: ggf. Nicht-EU: Arbeits-/Aufenthaltserlaubnis+Zusatzblatt"
-    ],
-    "created_at": "2026-10-10T21:13:53.755Z",
-    "updated_at": "2026-10-14T22:32:28.267Z",
-    "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-744ad79a6330e148762bf5eb",
@@ -2475,8 +2644,8 @@
     "created_at": "2026-11-20T07:06:21.011Z",
     "updated_at": "2026-11-20T07:46:42.033Z",
     "first_seen_at": "2026-11-20T07:06:21.011Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-75099558273beddf4407496b",
@@ -2524,8 +2693,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-75eff99cfd35665d5a6845fa",
@@ -2575,8 +2744,8 @@
     "created_at": "2026-11-20T07:06:21.011Z",
     "updated_at": "2026-11-20T07:46:42.033Z",
     "first_seen_at": "2026-11-20T07:06:21.011Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-77e8512f30a357e9f0eafd5d",
@@ -2624,8 +2793,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-783c441badc079042a674aab",
@@ -2673,8 +2842,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-783d87bf0d08b6d16b668626",
@@ -2723,8 +2892,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-78d0032e2e41c448bed55f67",
@@ -2777,57 +2946,8 @@
     "created_at": "2026-11-18T06:31:15.861Z",
     "updated_at": "2026-11-18T07:11:58.259Z",
     "first_seen_at": "2026-11-18T06:31:15.861Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
-  },
-  {
-    "id": "volkswagen-group-79bbf54a375612d79943828e",
-    "title": "Duales Studium Ingenieurinformatik (w/m/d) 2027",
-    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Hannover-Duales-Studium-Ingenieurinformatik-%28wmd%29-2027-30419/1415752133/",
-    "source": "volkswagen-group",
-    "source_url": "https://www.volkswagen-karriere.de/",
-    "published_at": null,
-    "summary": "Abitur-Schnitt mindestens 2,7; DE B2 (Auswahl/Ausbildung/Prüfung DE); Bewerbung ab 2026-08-01; Start: August 2027; 1.401,50€/Monat; 22 Urlaubstage+24./31.12. frei; 35h/W; Betriebsrente; Fahrzeugkauf/-leasing: Sonderkond.; Radleasing; Übernahme bei Abschluss möglich; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
-    "summary_language": "de",
-    "tags": [],
-    "location": "Hannover, DE, 30419",
-    "deadline": "2027-04-30",
-    "language": "de",
-    "category": "training",
-    "categories": [
-      "training",
-      "jobs"
-    ],
-    "kind": "individual-opportunity",
-    "host_countries": [
-      "DE"
-    ],
-    "eligible_countries": [],
-    "publisher_country": "DE",
-    "classification": {
-      "method": "publisher-native-fields",
-      "status": "classified",
-      "evidence": [
-        "https://jobs.volkswagen-group.com/Volkswagen/job/Hannover-Duales-Studium-Ingenieurinformatik-%28wmd%29-2027-30419/1415752133/",
-        "Actual publisher Karrierelevel: Dual Studierende",
-        "Actual publisher JobID: 26980"
-      ]
-    },
-    "status": "open",
-    "requirements": [
-      "Qualifikation: Abitur-Schnitt mindestens 2,7",
-      "Qualifikation: gute fachnahe Leistungskursnoten",
-      "Qualifikation: Interesse: Programmiersprachen, Coding UND IT-Sicherheit",
-      "Qualifikation: logisch UND analytisch sowie innovatives Problemlösen",
-      "Qualifikation: DE B2 (Auswahl/Ausbildung/Prüfung DE)",
-      "Dokument: CV aktuell/vollständig",
-      "Dokument: letztes Zeugnis alle Seiten+alle Schulabschlüsse; ausländisch: beglaubigte DE-Übersetzung"
-    ],
-    "created_at": "2026-10-10T21:13:53.755Z",
-    "updated_at": "2026-10-14T22:32:28.267Z",
-    "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-7c03f867a949f462ba87c34c",
@@ -2874,8 +2994,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-7c73db32897a66e0951d31e2",
@@ -2923,17 +3043,17 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
-    "id": "volkswagen-group-838a7989cc65ad26253512cd",
-    "title": "Praktikum Datengetriebene Werkstoffentwicklung Karosseriebau (w/m/d)",
-    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Datengetriebene-Werkstoffentwicklung-Karosseriebau-%28wmd%29-38436/1454163733/",
+    "id": "volkswagen-group-848bfee11c70cc045898046f",
+    "title": "Praktikum Retail Strategy (w/m/d)",
+    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Retail-Strategy-%28wmd%29-38436/1467592733/",
     "source": "volkswagen-group",
     "source_url": "https://www.volkswagen-karriere.de/",
     "published_at": null,
-    "summary": "Studium: Werkstoffwissenschaften, Oberflächentechnik, Maschinenbau oder vergl. Fächer; DE UND EN B2; Praktikum/Abschlussarbeit: aktueller Mindestlohn; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
+    "summary": "Studium: (auch im Gap Year) eines wirtschaftswissenschaftlichen Studiengangs (z.B. digitale Geschäftsmmodelle, IT) oder vergl. Fächer; DE UND EN B2; Praktikum/Abschlussarbeit: aktueller Mindestlohn; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
     "summary_language": "de",
     "tags": [],
     "location": "Wolfsburg, DE, 38436",
@@ -2953,30 +3073,32 @@
       "method": "publisher-native-fields",
       "status": "classified",
       "evidence": [
-        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Datengetriebene-Werkstoffentwicklung-Karosseriebau-%28wmd%29-38436/1454163733/",
+        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Retail-Strategy-%28wmd%29-38436/1467592733/",
         "Actual publisher Karrierelevel: Praktikanten",
-        "Actual publisher JobID: 31810"
+        "Actual publisher JobID: 34210"
       ]
     },
     "status": "unknown",
     "requirements": [
-      "Qualifikation: Studium: Werkstoffwissenschaften, Oberflächentechnik, Maschinenbau oder vergl. Fächer",
-      "Qualifikation: Kenntnisse: der Werkstoffprüfung von Stählen",
-      "Qualifikation: Interesse an der Schweißtechnik sowie praktische Veranlagung und Freude an experimenteller Arbeit im Labor",
+      "Qualifikation: Studium: (auch im Gap Year) eines wirtschaftswissenschaftlichen Studiengangs (z.B. digitale Geschäftsmmodelle, IT) oder vergl. Fächer",
+      "Qualifikation: Grundlagen: Unternehmensstrategie wünschenswert",
+      "Qualifikation: Gute Anwenderkenntnisse KI (AI)",
+      "Qualifikation: Gute analytische Fähigkeiten und strategische Denkweise",
+      "Qualifikation: Gute Kommunikation und Organisationsfähigkeiten",
+      "Qualifikation: Interesse an Automobilhandel und automobilen Geschäftsmodellen",
       "Qualifikation: DE UND EN B2",
-      "Qualifikation: Selbstständige, strukturierte Arbeit und Teamarbeit",
-      "Qualifikation: Grundlagen: Datenanalyse (z. B. Python, MATLAB oder Excel) sowie Interesse an statistischen Methoden und maschinellem Lernen",
+      "Qualifikation: Sehr sicherer Umgang in MS Office (PowerPoint, Excel, CoPilot, etc.)",
       "Dokument: Lebenslauf",
       "Dokument: aktuelle Immatrikulation",
       "Dokument: aktueller Notenspiegel",
-      "Dokument: Pflichtpraktikum: Hochschulnachweis",
-      "Dokument: Nicht-EU: Arbeits-/Aufenthaltserlaubnis"
+      "Dokument: Bei einem Pflichtpraktikum zusätzlich die Bescheinigung der Hochschule",
+      "Dokument: Ggf. Arbeits- und Aufenthaltserlaubnis inkl. Zusatzblatt"
     ],
-    "created_at": "2026-11-18T06:31:15.861Z",
-    "updated_at": "2026-11-18T07:11:58.259Z",
-    "first_seen_at": "2026-11-18T06:31:15.861Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "created_at": "2026-12-26T00:08:19.000Z",
+    "updated_at": "2026-12-26T00:45:20.486Z",
+    "first_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-85968fc52e536a632fff5749",
@@ -3024,8 +3146,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-86935b467a5b5228a9b0d8a6",
@@ -3075,59 +3197,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
-  },
-  {
-    "id": "volkswagen-group-874f90e1ce183e331b718db8",
-    "title": "Praktikum FAS Entwicklung (w/m/d)",
-    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-FAS-Entwicklung-%28wmd%29-38436/1452193833/",
-    "source": "volkswagen-group",
-    "source_url": "https://www.volkswagen-karriere.de/",
-    "published_at": null,
-    "summary": "Studium: (auch im Gap Year ) eines technischen Studiengangs oder vergl. Studien richtungen; Studienleistungen gut–sehr gut; DE B2; Praktikum/Abschlussarbeit: aktueller Mindestlohn; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
-    "summary_language": "de",
-    "tags": [],
-    "location": "Wolfsburg, DE, 38436",
-    "deadline": null,
-    "language": "de",
-    "category": "internships",
-    "categories": [
-      "internships"
-    ],
-    "kind": "individual-opportunity",
-    "host_countries": [
-      "DE"
-    ],
-    "eligible_countries": [],
-    "publisher_country": "DE",
-    "classification": {
-      "method": "publisher-native-fields",
-      "status": "classified",
-      "evidence": [
-        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-FAS-Entwicklung-%28wmd%29-38436/1452193833/",
-        "Actual publisher Karrierelevel: Praktikanten",
-        "Actual publisher JobID: 32094"
-      ]
-    },
-    "status": "unknown",
-    "requirements": [
-      "Qualifikation: Studium: (auch im Gap Year ) eines technischen Studiengangs oder vergl. Studien richtungen",
-      "Qualifikation: Studienleistungen gut–sehr gut",
-      "Qualifikation: Grundlagen: Fahrerassistenzsystemen (ADAS) und Fahrzeugarchitektur",
-      "Qualifikation: Verständnis für die Funktionsweise von ADAS und Sensorik (Radar, Kamera, Lidar) wünschenswert",
-      "Qualifikation: DE B2",
-      "Dokument: Lebenslauf",
-      "Dokument: aktuelle Immatrikulation (außer im Gap Year)",
-      "Dokument: aktueller Notenspiegel",
-      "Dokument: Pflichtpraktikum: Hochschulnachweis",
-      "Dokument: Nicht-EU: Arbeits-/Aufenthaltserlaubnis"
-    ],
-    "created_at": "2026-11-18T06:31:15.861Z",
-    "updated_at": "2026-11-18T07:11:58.259Z",
-    "first_seen_at": "2026-11-18T06:31:15.861Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-88d365afc48697ceb7d35559",
@@ -3175,8 +3246,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-88de89121aad968e48b0251c",
@@ -3224,8 +3295,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-89bcc930d910e9d30ff86009",
@@ -3273,8 +3344,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-89f03d0b5066c6dcc943be8b",
@@ -3323,8 +3394,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-8a40fce3fb9f68b4ec5d74cf",
@@ -3372,8 +3443,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-8a88da8ae28b61267853cf86",
@@ -3421,8 +3492,113 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
+  },
+  {
+    "id": "volkswagen-group-8e068ae57e3441f00d4242b7",
+    "title": "Werkstudentin / Werkstudent Versuchs- und Messtechnik (w/m/d)",
+    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Werkstudentin-Werkstudent-Versuchs-und-Messtechnik-%28wmd%29-38436/1464125933/",
+    "source": "volkswagen-group",
+    "source_url": "https://www.volkswagen-karriere.de/",
+    "published_at": null,
+    "summary": "Studium: (Bachelor mindestens 89 CP oder Master) Maschinenbau, Wirtschaftsingenieurwesen, Informatik, Mechatronik, Fahrzeugbau oder vergl. Fächer; Studienleistungen gut–sehr gut; 18,33€ brutto/h; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
+    "summary_language": "de",
+    "tags": [],
+    "location": "Wolfsburg, DE, 38436",
+    "deadline": null,
+    "language": "de",
+    "category": "jobs",
+    "categories": [
+      "jobs"
+    ],
+    "kind": "individual-opportunity",
+    "host_countries": [
+      "DE"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "DE",
+    "classification": {
+      "method": "publisher-native-fields",
+      "status": "classified",
+      "evidence": [
+        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Werkstudentin-Werkstudent-Versuchs-und-Messtechnik-%28wmd%29-38436/1464125933/",
+        "Actual publisher Karrierelevel: Studierende",
+        "Actual publisher JobID: 33255"
+      ]
+    },
+    "status": "unknown",
+    "requirements": [
+      "Qualifikation: Studium: (Bachelor mindestens 89 CP oder Master) Maschinenbau, Wirtschaftsingenieurwesen, Informatik, Mechatronik, Fahrzeugbau oder vergl. Fächer",
+      "Qualifikation: Studienleistungen gut–sehr gut",
+      "Qualifikation: Praktische Erfahrung oder ausgeprägtes Interesse an Versuchs- und Messtechnik",
+      "Qualifikation: Grundlagen: Python zur Datenaufbereitung und -visualisierung, z. B. CSV‑Handling, Pandas, NumPy, Matplotlib",
+      "Qualifikation: Sorgfältige, strukturierte und zuverlässige Arbeit sowie hohes Qualitätsbewusstsein im Umgang mit Messdaten",
+      "Qualifikation: Ausdauer bei wiederkehrenden Versuchsreihen sowie klare und präzise Kommunikation im Labor‑ und Entwicklungsumfeld",
+      "Dokument: Lebenslauf",
+      "Dokument: aktuelle Immatrikulation",
+      "Dokument: aktueller Notenspiegel",
+      "Dokument: ggf. Nicht-EU: Arbeits-/Aufenthaltserlaubnis+Zusatzblatt"
+    ],
+    "created_at": "2026-12-26T00:08:19.000Z",
+    "updated_at": "2026-12-26T00:45:20.486Z",
+    "first_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
+  },
+  {
+    "id": "volkswagen-group-8fc476726bf7e658a1b7e24e",
+    "title": "Praktikum Batteriestrategie (w/m/d)",
+    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Salzgitter-Praktikum-Batteriestrategie-%28wmd%29-38231/1467284633/",
+    "source": "volkswagen-group",
+    "source_url": "https://www.volkswagen-karriere.de/",
+    "published_at": null,
+    "summary": "Hoch-/Fachhochschulstudium mit technischem und/oder wirtschaftswissenschaftlichem Hintergrund oder vergl. Qualifikation; EN B2; DE B2; Praktikum/Abschlussarbeit: aktueller Mindestlohn; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
+    "summary_language": "de",
+    "tags": [],
+    "location": "Salzgitter, DE, 38231",
+    "deadline": null,
+    "language": "de",
+    "category": "internships",
+    "categories": [
+      "internships"
+    ],
+    "kind": "individual-opportunity",
+    "host_countries": [
+      "DE"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "DE",
+    "classification": {
+      "method": "publisher-native-fields",
+      "status": "classified",
+      "evidence": [
+        "https://jobs.volkswagen-group.com/Volkswagen/job/Salzgitter-Praktikum-Batteriestrategie-%28wmd%29-38231/1467284633/",
+        "Actual publisher Karrierelevel: Praktikanten",
+        "Actual publisher JobID: 34057"
+      ]
+    },
+    "status": "unknown",
+    "requirements": [
+      "Qualifikation: Hoch-/Fachhochschulstudium mit technischem und/oder wirtschaftswissenschaftlichem Hintergrund oder vergl. Qualifikation",
+      "Qualifikation: Erste Erfahrungen im Projektmanagement sowie technisches Verständnis und Begeisterung für E-Mobilität",
+      "Qualifikation: Eigenverantwortliche und strukturierte Arbeit",
+      "Qualifikation: Sicheres Auftreten in Vorträgen und Präsentationen, Kommunikationsstärke",
+      "Qualifikation: EN B2",
+      "Qualifikation: DE B2",
+      "Qualifikation: Sichere MS-Office Kenntnisse (besonders Powerpoint und Excel)",
+      "Qualifikation: Erste Erfahrungen mit Softwareentwicklung und AI von Vorteil",
+      "Dokument: Lebenslauf",
+      "Dokument: aktuelle Immatrikulation",
+      "Dokument: Aktueller Notendurchschnitt",
+      "Dokument: Pflichtpraktikum: Hochschulnachweis",
+      "Dokument: Nicht-EU: Arbeitserlaubnis"
+    ],
+    "created_at": "2026-12-26T00:08:19.000Z",
+    "updated_at": "2026-12-26T00:45:20.486Z",
+    "first_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-914c745b8b8d12514aaf64b7",
@@ -3470,8 +3646,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-9278615921674c1f43fd869d",
@@ -3519,8 +3695,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-9369b6d06c5514020159e4ec",
@@ -3568,8 +3744,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-9464ec6548331c75a0f5b9f8",
@@ -3617,8 +3793,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-95882987c16d505db6a36af1",
@@ -3667,8 +3843,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-98400260437365e72ae982f0",
@@ -3716,8 +3892,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-9ca49fae4c3bc502c91e88a6",
@@ -3767,8 +3943,8 @@
     "created_at": "2026-11-18T06:31:15.861Z",
     "updated_at": "2026-11-18T07:11:58.259Z",
     "first_seen_at": "2026-11-18T06:31:15.861Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-9e75c17aae3be94e51da597a",
@@ -3816,8 +3992,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-9ef6beffcb33bd26cd37b8d5",
@@ -3869,17 +4045,17 @@
     "created_at": "2026-11-28T07:39:37.879Z",
     "updated_at": "2026-11-28T08:18:56.639Z",
     "first_seen_at": "2026-11-28T07:39:37.879Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
-    "id": "volkswagen-group-a0e233800c85a5229b132c44",
-    "title": "Praktikum Konzernbeschaffung Nachhaltigkeit (w/m/d)",
-    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Konzernbeschaffung-Nachhaltigkeit-%28wmd%29-38436/1161416401/",
+    "id": "volkswagen-group-a0603912fbfdbd14590c0b81",
+    "title": "Praktikum Platform Business (w/m/d)",
+    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Platform-Business-%28wmd%29-38436/1463336833/",
     "source": "volkswagen-group",
     "source_url": "https://www.volkswagen-karriere.de/",
     "published_at": null,
-    "summary": "Studium: Sozial-, Politik-, Wirtschafts-, Rechtwissenschaften, Betriebswirtschaftslehre, Volkswirtschaftslehre, Umweltmanagement oder vergl. Fächer; Studienleistungen gut–sehr gut; DE UND EN B2; mindestens 5 Monate; Praktikum/Abschlussarbeit: aktueller Mindestlohn; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
+    "summary": "Studium: (auch im Gap Year) Wirtschaftsingenieurwesen, Automotive Systems Engineering, Fahrzeugtechnik, Digital Engineering oder vergl. Fächer; Studienleistungen gut–sehr gut sowie Interesse an digitalen Fahrzeugfunktionen und automobilen Updateprozessen; DE UND EN B2; Praktikum/Abschlussarbeit: aktueller Mindestlohn; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
     "summary_language": "de",
     "tags": [],
     "location": "Wolfsburg, DE, 38436",
@@ -3899,28 +4075,31 @@
       "method": "publisher-native-fields",
       "status": "classified",
       "evidence": [
-        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Konzernbeschaffung-Nachhaltigkeit-%28wmd%29-38436/1161416401/",
+        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Platform-Business-%28wmd%29-38436/1463336833/",
         "Actual publisher Karrierelevel: Praktikanten",
-        "Actual publisher JobID: 11635"
+        "Actual publisher JobID: 33237"
       ]
     },
     "status": "unknown",
     "requirements": [
-      "Qualifikation: Studium: Sozial-, Politik-, Wirtschafts-, Rechtwissenschaften, Betriebswirtschaftslehre, Volkswirtschaftslehre, Umweltmanagement oder vergl. Fächer",
-      "Qualifikation: Studienleistungen gut–sehr gut",
-      "Qualifikation: Sehr gute Kenntnisse: Microsoft Excel und PowerPoint",
+      "Qualifikation: Studium: (auch im Gap Year) Wirtschaftsingenieurwesen, Automotive Systems Engineering, Fahrzeugtechnik, Digital Engineering oder vergl. Fächer",
+      "Qualifikation: Studienleistungen gut–sehr gut sowie Interesse an digitalen Fahrzeugfunktionen und automobilen Updateprozessen",
+      "Qualifikation: Erste Kenntnisse: Projektmanagement, Prozessmanagement, Softwareentwicklung oder Fahrzeugvernetzung vorteilhaft",
+      "Qualifikation: sicher: Microsoft Office, insbesondere PowerPoint und Excel; Kenntnisse: Power BI, Jira oder Confluence sind ein Plus",
+      "Qualifikation: Affinität zur Automobilindustrie sowie Interesse an Software, Backend-Systemen und vernetzten Fahrzeugen",
+      "Qualifikation: Strukturierte, zuverlässige und sorgfältig sowie Freude an bereichsübergreifender Zusammenarbeit",
+      "Qualifikation: Gute Kommunikations- und Präsentationsfähigkeit",
       "Qualifikation: DE UND EN B2",
-      "Qualifikation: Interesse an Themen der Nachhaltigkeit",
       "Dokument: Lebenslauf",
-      "Dokument: aktuelle Immatrikulation (außer im Gap Year)",
+      "Dokument: aktuelle Immatrikulation",
       "Dokument: aktueller Notenspiegel",
-      "Dokument: Pflichtpraktikum: Hochschulnachweis"
+      "Dokument: Arbeitserlaubnis für Nicht-EU-Bürgerinnen / -Bürger"
     ],
-    "created_at": "2026-11-18T06:31:15.861Z",
-    "updated_at": "2026-11-18T07:11:58.259Z",
-    "first_seen_at": "2026-11-18T06:31:15.861Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "created_at": "2026-12-26T00:08:19.000Z",
+    "updated_at": "2026-12-26T00:45:20.486Z",
+    "first_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-a1c9c83b4c921ed21f098194",
@@ -3972,8 +4151,8 @@
     "created_at": "2026-11-27T08:18:39.654Z",
     "updated_at": "2026-11-27T08:58:47.653Z",
     "first_seen_at": "2026-11-27T08:18:39.654Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-a1fc5b1f4f676dfa572725ad",
@@ -4021,8 +4200,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-a233d19831d4435008e6c2eb",
@@ -4070,8 +4249,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-a25060436599ff547a2f74e0",
@@ -4119,8 +4298,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-a267ca70677f18fa5ebb24b0",
@@ -4168,8 +4347,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-a3545730428a253f29efd920",
@@ -4217,8 +4396,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-a5bb8e7bf4447cac8479cf6c",
@@ -4270,8 +4449,8 @@
     "created_at": "2026-11-18T06:31:15.861Z",
     "updated_at": "2026-11-25T09:04:28.357Z",
     "first_seen_at": "2026-11-18T06:31:15.861Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-a835bfaa7afe0b505cc6bb54",
@@ -4319,8 +4498,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-a9f307b55691059bbe57c68d",
@@ -4371,8 +4550,59 @@
     "created_at": "2026-11-18T06:31:15.861Z",
     "updated_at": "2026-11-18T07:11:58.259Z",
     "first_seen_at": "2026-11-18T06:31:15.861Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
+  },
+  {
+    "id": "volkswagen-group-adf3ade748995e0ad24ae1d3",
+    "title": "Praktikum Analyse Sensordaten (w/m/d)",
+    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Analyse-Sensordaten-%28wmd%29-38436/1464689533/",
+    "source": "volkswagen-group",
+    "source_url": "https://www.volkswagen-karriere.de/",
+    "published_at": null,
+    "summary": "Studium: Physik, Data Science, Elektrotechnik, Informatik oder vergl. Fächer; Praktikum/Abschlussarbeit: aktueller Mindestlohn; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
+    "summary_language": "de",
+    "tags": [],
+    "location": "Wolfsburg, DE, 38436",
+    "deadline": null,
+    "language": "de",
+    "category": "internships",
+    "categories": [
+      "internships"
+    ],
+    "kind": "individual-opportunity",
+    "host_countries": [
+      "DE"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "DE",
+    "classification": {
+      "method": "publisher-native-fields",
+      "status": "classified",
+      "evidence": [
+        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Analyse-Sensordaten-%28wmd%29-38436/1464689533/",
+        "Actual publisher Karrierelevel: Praktikanten",
+        "Actual publisher JobID: 33528"
+      ]
+    },
+    "status": "unknown",
+    "requirements": [
+      "Qualifikation: Studium: Physik, Data Science, Elektrotechnik, Informatik oder vergl. Fächer",
+      "Qualifikation: Kenntnisse einer gängigen Datenverarbeitungssprache (z.B. Python)",
+      "Qualifikation: Kenntnisse der Funktionsweise von Kameras",
+      "Qualifikation: Bildverarbeitungskenntnisse",
+      "Qualifikation: Programmierkenntnisse",
+      "Dokument: Lebenslauf",
+      "Dokument: aktuelle Immatrikulation",
+      "Dokument: aktueller Notenspiegel",
+      "Dokument: Pflichtpraktikum: Hochschulnachweis",
+      "Dokument: Arbeitserlaubnis für Nicht-EU-Bürgerinnen / -Bürger"
+    ],
+    "created_at": "2026-12-26T00:08:19.000Z",
+    "updated_at": "2026-12-26T00:45:20.486Z",
+    "first_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-ae64e8218a7c9b055bb5dcec",
@@ -4418,8 +4648,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-aeedd9993cedd9d062136d7b",
@@ -4467,8 +4697,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-aeff31575f7a403e582c1f19",
@@ -4516,8 +4746,57 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
+  },
+  {
+    "id": "volkswagen-group-af967099786cd7107d5d2683",
+    "title": "Abschlussarbeit (Master) Robustheitsbewertung KI-basierter Trajektorienplanung (w/m/d)",
+    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Abschlussarbeit-%28Master%29-Robustheitsbewertung-KI-basierter-Trajektorienplanung-%28wmd%29-38436/1466672633/",
+    "source": "volkswagen-group",
+    "source_url": "https://www.volkswagen-karriere.de/",
+    "published_at": null,
+    "summary": "Studium: Informatik, Data Science, Elektrotechnik oder vergl. Fächer; Praktikum/Abschlussarbeit: aktueller Mindestlohn; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
+    "summary_language": "de",
+    "tags": [],
+    "location": "Wolfsburg, DE, 38436",
+    "deadline": null,
+    "language": "de",
+    "category": "internships",
+    "categories": [
+      "internships"
+    ],
+    "kind": "individual-opportunity",
+    "host_countries": [
+      "DE"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "DE",
+    "classification": {
+      "method": "publisher-native-fields",
+      "status": "classified",
+      "evidence": [
+        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Abschlussarbeit-%28Master%29-Robustheitsbewertung-KI-basierter-Trajektorienplanung-%28wmd%29-38436/1466672633/",
+        "Actual publisher Karrierelevel: Praktikanten",
+        "Actual publisher JobID: 34014"
+      ]
+    },
+    "status": "unknown",
+    "requirements": [
+      "Qualifikation: Studium: Informatik, Data Science, Elektrotechnik oder vergl. Fächer",
+      "Qualifikation: Interesse an Datenbanken und Datenverarbeitung sowie Erfahrung im Umgang damit",
+      "Qualifikation: Kenntnisse: der Programmierung mit Python",
+      "Qualifikation: Ausgeprägtes technisches Verständnis",
+      "Dokument: Lebenslauf",
+      "Dokument: aktuelle Immatrikulation",
+      "Dokument: aktueller Notenspiegel",
+      "Dokument: Arbeitserlaubnis für Nicht-EU-Bürgerinnen / -Bürger"
+    ],
+    "created_at": "2026-12-26T00:08:19.000Z",
+    "updated_at": "2026-12-26T00:45:20.486Z",
+    "first_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-b0172d98e11b64b7a878d7d9",
@@ -4564,8 +4843,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-b2a921e6cfa695aead6b499e",
@@ -4613,109 +4892,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
-  },
-  {
-    "id": "volkswagen-group-b6a0ea694c8d2906235e507f",
-    "title": "Werkstudentin / Werkstudent Projektmanagement Testkoordination Elektroantriebe (w/m/d)",
-    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Baunatal-Werkstudentin-Werkstudent-Projektmanagement-Testkoordination-Elektroantriebe-%28wmd%29-34225/1448890233/",
-    "source": "volkswagen-group",
-    "source_url": "https://www.volkswagen-karriere.de/",
-    "published_at": null,
-    "summary": "Studium: Informatik, Wirtschaftsinformatik, Elektrotechnik, Wirtschaftsingenieurwesen oder eines vergleichbaren Studiengangs; Studienleistungen gut–sehr gut; DE C1 und/oder EN B2; 18,33€ brutto/h; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
-    "summary_language": "de",
-    "tags": [],
-    "location": "Baunatal, DE, 34225",
-    "deadline": null,
-    "language": "de",
-    "category": "jobs",
-    "categories": [
-      "jobs"
-    ],
-    "kind": "individual-opportunity",
-    "host_countries": [
-      "DE"
-    ],
-    "eligible_countries": [],
-    "publisher_country": "DE",
-    "classification": {
-      "method": "publisher-native-fields",
-      "status": "classified",
-      "evidence": [
-        "https://jobs.volkswagen-group.com/Volkswagen/job/Baunatal-Werkstudentin-Werkstudent-Projektmanagement-Testkoordination-Elektroantriebe-%28wmd%29-34225/1448890233/",
-        "Actual publisher Karrierelevel: Studierende",
-        "Actual publisher JobID: 31301"
-      ]
-    },
-    "status": "unknown",
-    "requirements": [
-      "Qualifikation: Studium: Informatik, Wirtschaftsinformatik, Elektrotechnik, Wirtschaftsingenieurwesen oder eines vergleichbaren Studiengangs",
-      "Qualifikation: Studienleistungen gut–sehr gut",
-      "Qualifikation: Interesse an Projektmanagement, Prozessoptimierung, Digitalisierung, Künstlicher Intelligenz und Automatisierung",
-      "Qualifikation: Erste Erfahrungen mit Jira, cPlace und Confluence von Vorteil",
-      "Qualifikation: gute Kenntnisse: Microsoft 365, insbesondere Excel, PowerPoint und Teams",
-      "Qualifikation: Strukturierte, eigenverantwortliche und lösungsorientierte Arbeit",
-      "Qualifikation: DE C1 und/oder EN B2",
-      "Dokument: Lebenslauf",
-      "Dokument: aktuelle Immatrikulation",
-      "Dokument: aktueller Notenspiegel",
-      "Dokument: Nicht-EU: Arbeitserlaubnis"
-    ],
-    "created_at": "2026-11-24T09:47:39.268Z",
-    "updated_at": "2026-12-02T22:10:12.734Z",
-    "first_seen_at": "2026-11-24T09:47:39.268Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
-  },
-  {
-    "id": "volkswagen-group-b6f79c73853906f88877d3a9",
-    "title": "Praktikum Produktmanagement / Baureihe (w/m/d)",
-    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Produktmanagement-Baureihe-%28wmd%29-38436/1451981233/",
-    "source": "volkswagen-group",
-    "source_url": "https://www.volkswagen-karriere.de/",
-    "published_at": null,
-    "summary": "Studium: (auch im Gap Year) Maschinenbau, Wirtschaftsingenieurwesen, Elektrotechnik oder vergl. Fächer; Studienleistungen gut–sehr gut; DE UND EN B2; Praktikum/Abschlussarbeit: aktueller Mindestlohn; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
-    "summary_language": "de",
-    "tags": [],
-    "location": "Wolfsburg, DE, 38436",
-    "deadline": null,
-    "language": "de",
-    "category": "internships",
-    "categories": [
-      "internships"
-    ],
-    "kind": "individual-opportunity",
-    "host_countries": [
-      "DE"
-    ],
-    "eligible_countries": [],
-    "publisher_country": "DE",
-    "classification": {
-      "method": "publisher-native-fields",
-      "status": "classified",
-      "evidence": [
-        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Produktmanagement-Baureihe-%28wmd%29-38436/1451981233/",
-        "Actual publisher Karrierelevel: Praktikanten",
-        "Actual publisher JobID: 32010"
-      ]
-    },
-    "status": "unknown",
-    "requirements": [
-      "Qualifikation: Studium: (auch im Gap Year) Maschinenbau, Wirtschaftsingenieurwesen, Elektrotechnik oder vergl. Fächer",
-      "Qualifikation: Studienleistungen gut–sehr gut",
-      "Qualifikation: DE UND EN B2",
-      "Dokument: Lebenslauf",
-      "Dokument: aktuelle Immatrikulation (außer im Gap Year)",
-      "Dokument: aktueller Notenspiegel",
-      "Dokument: Pflichtpraktikum: Hochschulnachweis",
-      "Dokument: Nicht-EU: Arbeits-/Aufenthaltserlaubnis"
-    ],
-    "created_at": "2026-11-18T06:31:15.861Z",
-    "updated_at": "2026-11-18T07:11:58.259Z",
-    "first_seen_at": "2026-11-18T06:31:15.861Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-b7d96296aeb1203424d43c98",
@@ -4763,8 +4941,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-b8334502bcb5d5a569c25687",
@@ -4812,8 +4990,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-b86c538564d9ef8295147ba2",
@@ -4861,8 +5039,59 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
+  },
+  {
+    "id": "volkswagen-group-bde20a2fb3460da8b0d6dc82",
+    "title": "Praktikum Battery-Core Applikation (w/m/d)",
+    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Battery-Core-Applikation-%28wmd%29-38436/1463771733/",
+    "source": "volkswagen-group",
+    "source_url": "https://www.volkswagen-karriere.de/",
+    "published_at": null,
+    "summary": "Studium: (auch im Gap Year) mit gut–sehr guten Studienleistungen Elektrotechnik, Mechatronik, Fahrzeugtechnik oder vergl. Fächer; DE UND EN B2; Führerschein Klasse B; Praktikum/Abschlussarbeit: aktueller Mindestlohn; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
+    "summary_language": "de",
+    "tags": [],
+    "location": "Wolfsburg, DE, 38436",
+    "deadline": null,
+    "language": "de",
+    "category": "internships",
+    "categories": [
+      "internships"
+    ],
+    "kind": "individual-opportunity",
+    "host_countries": [
+      "DE"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "DE",
+    "classification": {
+      "method": "publisher-native-fields",
+      "status": "classified",
+      "evidence": [
+        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Battery-Core-Applikation-%28wmd%29-38436/1463771733/",
+        "Actual publisher Karrierelevel: Praktikanten",
+        "Actual publisher JobID: 33385"
+      ]
+    },
+    "status": "unknown",
+    "requirements": [
+      "Qualifikation: Studium: (auch im Gap Year) mit gut–sehr guten Studienleistungen Elektrotechnik, Mechatronik, Fahrzeugtechnik oder vergl. Fächer",
+      "Qualifikation: Grundkenntnisse über HV-Batterien",
+      "Qualifikation: DE UND EN B2",
+      "Qualifikation: Führerschein Klasse B",
+      "Qualifikation: Verantwortungsbewusstes Arbeiten in einem hochmotivierten Team",
+      "Dokument: Lebenslauf",
+      "Dokument: aktuelle Immatrikulation",
+      "Dokument: aktueller Notenspiegel",
+      "Dokument: Bei einem Pflichtpraktikum zusätzlich die Bescheinigung der Hochschule",
+      "Dokument: ggf. Nicht-EU: Arbeits-/Aufenthaltserlaubnis+Zusatzblatt"
+    ],
+    "created_at": "2026-12-26T00:08:19.000Z",
+    "updated_at": "2026-12-26T00:45:20.486Z",
+    "first_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-bf7d0217d5477792151b6fb1",
@@ -4913,17 +5142,17 @@
     "created_at": "2026-11-28T07:39:37.879Z",
     "updated_at": "2026-11-28T08:18:56.639Z",
     "first_seen_at": "2026-11-28T07:39:37.879Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
-    "id": "volkswagen-group-c2f126a86b6f4fe140e96272",
-    "title": "Abschlussarbeit Aerodynamik (w/m/d)",
-    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Abschlussarbeit-Aerodynamik-%28wmd%29-38436/1391398833/",
+    "id": "volkswagen-group-c061669e07f82ffdefae47ba",
+    "title": "Praktikum Elektrischer Antrieb & Steuergeräteentwicklung (w/m/d)",
+    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Elektrischer-Antrieb-&-Steuerger%C3%A4teentwicklung-%28wmd%29-38436/1467185533/",
     "source": "volkswagen-group",
     "source_url": "https://www.volkswagen-karriere.de/",
     "published_at": null,
-    "summary": "Masterstudierende der Fach Ingenieurwesen oder vergl. Qualifikation; Studienleistungen gut–sehr gut; DE B2; Praktikum/Abschlussarbeit: aktueller Mindestlohn; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
+    "summary": "Studium: (auch im Gap Year) Elektrotechnik, Mechatronik, Fahrzeugtechnik, Informatik oder vergl. Fächer; Studienleistungen gut–sehr gut; DE UND EN B2; Praktikum/Abschlussarbeit: aktueller Mindestlohn; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
     "summary_language": "de",
     "tags": [],
     "location": "Wolfsburg, DE, 38436",
@@ -4943,31 +5172,30 @@
       "method": "publisher-native-fields",
       "status": "classified",
       "evidence": [
-        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Abschlussarbeit-Aerodynamik-%28wmd%29-38436/1391398833/",
+        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Elektrischer-Antrieb-&-Steuerger%C3%A4teentwicklung-%28wmd%29-38436/1467185533/",
         "Actual publisher Karrierelevel: Praktikanten",
-        "Actual publisher JobID: 25579"
+        "Actual publisher JobID: 34169"
       ]
     },
     "status": "unknown",
     "requirements": [
-      "Qualifikation: Masterstudierende der Fach Ingenieurwesen oder vergl. Qualifikation",
+      "Qualifikation: Studium: (auch im Gap Year) Elektrotechnik, Mechatronik, Fahrzeugtechnik, Informatik oder vergl. Fächer",
       "Qualifikation: Studienleistungen gut–sehr gut",
-      "Qualifikation: Fundierte Programmierkenntnisse in mindestens einer Programmiersprache, z. B. MATLAB, Python",
-      "Qualifikation: Kenntnisse: optischer Strömungsmesstechnik z.B. PSP, PIV",
-      "Qualifikation: Sehr gute Kenntnisse: der Aerodynamik und im Umgang mit messtechnischen Versuchen",
-      "Qualifikation: Erfahrung beim Auswerten von Messdaten",
-      "Qualifikation: DE B2",
-      "Qualifikation: starke analytische Fähigkeiten, eine strukturierte und selbstständige Arbeit sowie ein hohes Maß an Eigeninitiative",
+      "Qualifikation: DE UND EN B2",
+      "Qualifikation: Grundlagen: Elektrotechnik und technischen Systemzusammenhängen",
+      "Qualifikation: Interesse an elektrischen Antriebssystemen, Fahrzeugelektronik und Softwareentwicklung",
+      "Qualifikation: Erste Erfahrungen mit MATLAB/Simulink, Git/GitHub, Kenntnisse: der Fahrzeugkommunikation oder Steuergerätetechnik bzw. Erfahrungen aus dem Formula-Student-Wettbewerb erwünscht",
       "Dokument: Lebenslauf",
-      "Dokument: aktuelle Immatrikulation",
+      "Dokument: aktuelle Immatrikulation (außer im Gap Year)",
       "Dokument: aktueller Notenspiegel",
-      "Dokument: Nicht-EU: Arbeitserlaubnis"
+      "Dokument: Pflichtpraktikum: Hochschulnachweis",
+      "Dokument: Nicht-EU: Arbeits-/Aufenthaltserlaubnis"
     ],
-    "created_at": "2026-10-10T21:13:53.755Z",
-    "updated_at": "2026-10-14T22:32:28.267Z",
-    "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "created_at": "2026-12-26T00:08:19.000Z",
+    "updated_at": "2026-12-26T00:45:20.486Z",
+    "first_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-c330b8c05fa9f7201d465739",
@@ -5018,57 +5246,8 @@
     "created_at": "2026-11-28T07:39:37.879Z",
     "updated_at": "2026-11-28T08:18:56.639Z",
     "first_seen_at": "2026-11-28T07:39:37.879Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
-  },
-  {
-    "id": "volkswagen-group-c41da9b348044d1b90961006",
-    "title": "Duales Studium Wirtschaftsingenieur Logistik (w/m/d) 2027",
-    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Duales-Studium-Wirtschaftsingenieur-Logistik-%28wmd%29-2027-38436/1415778433/",
-    "source": "volkswagen-group",
-    "source_url": "https://www.volkswagen-karriere.de/",
-    "published_at": null,
-    "summary": "Abitur-Schnitt mindestens 2,7; DE B2 (Auswahl/Ausbildung/Prüfung DE); Bewerbung ab 2026-08-01; Start: August 2027; >1.401,50€/Monat; 22 Urlaubstage+24./31.12. frei; 35h/W; Betriebsrente; Fahrzeugkauf/-leasing: Sonderkond.; Radleasing; Übernahme bei Abschluss möglich; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
-    "summary_language": "de",
-    "tags": [],
-    "location": "Wolfsburg, DE, 38436",
-    "deadline": "2027-04-30",
-    "language": "de",
-    "category": "training",
-    "categories": [
-      "training",
-      "jobs"
-    ],
-    "kind": "individual-opportunity",
-    "host_countries": [
-      "DE"
-    ],
-    "eligible_countries": [],
-    "publisher_country": "DE",
-    "classification": {
-      "method": "publisher-native-fields",
-      "status": "classified",
-      "evidence": [
-        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Duales-Studium-Wirtschaftsingenieur-Logistik-%28wmd%29-2027-38436/1415778433/",
-        "Actual publisher Karrierelevel: Dual Studierende",
-        "Actual publisher JobID: 27894"
-      ]
-    },
-    "status": "open",
-    "requirements": [
-      "Qualifikation: Abitur-Schnitt mindestens 2,7",
-      "Qualifikation: gute fachnahe Leistungskursnoten",
-      "Qualifikation: Interesse: Automobillogistik UND moderner Technik",
-      "Qualifikation: gute Teamarbeit sowie sorgfältig und Organisation",
-      "Qualifikation: DE B2 (Auswahl/Ausbildung/Prüfung DE)",
-      "Dokument: CV aktuell/vollständig",
-      "Dokument: letztes Zeugnis alle Seiten+alle Schulabschlüsse; ausländisch: beglaubigte DE-Übersetzung"
-    ],
-    "created_at": "2026-10-10T21:13:53.755Z",
-    "updated_at": "2026-10-14T22:32:28.267Z",
-    "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-c4c50863cc0b01467df239a5",
@@ -5116,8 +5295,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-c7b95a856164291d47f31c52",
@@ -5165,8 +5344,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-c9a55832dbd836d6f257911e",
@@ -5214,8 +5393,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-c9b34d558b3d810ed658aa73",
@@ -5263,8 +5442,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-cb055b642140ac9cdacbb787",
@@ -5312,8 +5491,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-cb9bec94fc22a0138c696673",
@@ -5361,8 +5540,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-cc6bb5a815f1d6c011638d9c",
@@ -5412,25 +5591,25 @@
     "created_at": "2026-11-18T06:31:15.861Z",
     "updated_at": "2026-11-18T07:11:58.259Z",
     "first_seen_at": "2026-11-18T06:31:15.861Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
-    "id": "volkswagen-group-cdfa53a8ec762074adc36840",
-    "title": "Werkstudentin / Werkstudent Qualitätssicherung (w/m/d)",
-    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Hannover-Werkstudentin-Werkstudent-Qualit%C3%A4tssicherung-%28wmd%29-30419/1460603133/",
+    "id": "volkswagen-group-cc9053d438bfb7199f9878ad",
+    "title": "Praktikum Bereich Coaching & Change (w/m/d)",
+    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Bereich-Coaching-&-Change-%28wmd%29-38436/1468600933/",
     "source": "volkswagen-group",
     "source_url": "https://www.volkswagen-karriere.de/",
     "published_at": null,
-    "summary": "Bachelor mit mindestens 89 CP oder im Masterstudium Fahrzeugtechnik, Elektrotechnik, Maschinenbau, Wirtschaftsingenieurwesen, Wirtschaftsinformatik, Produktion/Logistik oder vergl. Fächer; Studienleistungen gut–sehr gut; DE C1; 18,33€ brutto/h; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
+    "summary": "Studium: (auch im Gap Year) der Wirtschafts-, Sozial-, Organisationswissenschaften oder vergl. Fächer (gerne mit Schwerpunkt Change Management, Organisations- oder Wirtschaftspsychologie); DE UND EN B2; mindestens 6 Monate; Praktikum/Abschlussarbeit: aktueller Mindestlohn; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
     "summary_language": "de",
     "tags": [],
-    "location": "Hannover, DE, 30419",
+    "location": "Wolfsburg, DE, 38436",
     "deadline": null,
     "language": "de",
-    "category": "jobs",
+    "category": "internships",
     "categories": [
-      "jobs"
+      "internships"
     ],
     "kind": "individual-opportunity",
     "host_countries": [
@@ -5442,28 +5621,81 @@
       "method": "publisher-native-fields",
       "status": "classified",
       "evidence": [
-        "https://jobs.volkswagen-group.com/Volkswagen/job/Hannover-Werkstudentin-Werkstudent-Qualit%C3%A4tssicherung-%28wmd%29-30419/1460603133/",
-        "Actual publisher Karrierelevel: Studierende",
-        "Actual publisher JobID: 32911"
+        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Bereich-Coaching-&-Change-%28wmd%29-38436/1468600933/",
+        "Actual publisher Karrierelevel: Praktikanten",
+        "Actual publisher JobID: 34325"
       ]
     },
     "status": "unknown",
     "requirements": [
-      "Qualifikation: Bachelor mit mindestens 89 CP oder im Masterstudium Fahrzeugtechnik, Elektrotechnik, Maschinenbau, Wirtschaftsingenieurwesen, Wirtschaftsinformatik, Produktion/Logistik oder vergl. Fächer",
-      "Qualifikation: Studienleistungen gut–sehr gut",
-      "Qualifikation: DE C1",
-      "Qualifikation: Erweiterte Kenntnisse: der Automobiltechnik",
-      "Qualifikation: Ausgeprägtes Verständnis für betriebswirtschaftliche und volkswirtschaftliche Zusammenhänge",
+      "Qualifikation: Studium: (auch im Gap Year) der Wirtschafts-, Sozial-, Organisationswissenschaften oder vergl. Fächer (gerne mit Schwerpunkt Change Management, Organisations- oder Wirtschaftspsychologie)",
+      "Qualifikation: Starkes Interesse an Unternehmenskultur, Change, Führung, Strategieumsetzung und organisationalen Zusammenhängen",
+      "Qualifikation: Interesse an konzeptioneller Arbeit (z. B. Präsentationen, Workshop-Formate, Lernformate)",
+      "Qualifikation: erste Kenntnisse oder Praxiserfahrung Datenanalyse und Befragungen (z.B. SPSS) von Vorteil",
+      "Qualifikation: Interesse oder Erfahrung im Einsatz von KI, insbesondere Prompt-Design, Agentenlogiken oder Automatisierungsideen wünschenswert",
+      "Qualifikation: DE UND EN B2",
+      "Qualifikation: gute Kenntnisse: MS-Office",
       "Dokument: Lebenslauf",
-      "Dokument: aktuelle Immatrikulation",
+      "Dokument: aktuelle Immatrikulation (außer im Gap Year)",
       "Dokument: aktueller Notenspiegel",
-      "Dokument: Nicht-EU: Arbeits-/Aufenthaltserlaubnis"
+      "Dokument: Pflichtpraktikum: Hochschulnachweis",
+      "Dokument: Arbeitserlaubnis für Nicht-EU-Bürgerinnen / -Bürger"
     ],
-    "created_at": "2026-11-26T08:08:31.440Z",
-    "updated_at": "2026-11-26T08:49:09.212Z",
-    "first_seen_at": "2026-11-26T08:08:31.440Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "created_at": "2026-12-26T00:08:19.000Z",
+    "updated_at": "2026-12-26T00:45:20.486Z",
+    "first_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
+  },
+  {
+    "id": "volkswagen-group-cd86188c74376610d0b034b9",
+    "title": "Praktikum / Abschlussarbeit CFD-Simulation Bremsenentwicklung (w/m/d)",
+    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Abschlussarbeit-CFD-Simulation-Bremsenentwicklung-%28wmd%29-38436/1464128033/",
+    "source": "volkswagen-group",
+    "source_url": "https://www.volkswagen-karriere.de/",
+    "published_at": null,
+    "summary": "Studium: (auch im Gap Year) Ingenieurwissenschaft oder vergl. Fächer; Studienleistungen gut–sehr gut; DE C1; Praktikum/Abschlussarbeit: aktueller Mindestlohn; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
+    "summary_language": "de",
+    "tags": [],
+    "location": "Wolfsburg, DE, 38436",
+    "deadline": null,
+    "language": "de",
+    "category": "internships",
+    "categories": [
+      "internships"
+    ],
+    "kind": "individual-opportunity",
+    "host_countries": [
+      "DE"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "DE",
+    "classification": {
+      "method": "publisher-native-fields",
+      "status": "classified",
+      "evidence": [
+        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Abschlussarbeit-CFD-Simulation-Bremsenentwicklung-%28wmd%29-38436/1464128033/",
+        "Actual publisher Karrierelevel: Praktikanten",
+        "Actual publisher JobID: 33168"
+      ]
+    },
+    "status": "unknown",
+    "requirements": [
+      "Qualifikation: Studium: (auch im Gap Year) Ingenieurwissenschaft oder vergl. Fächer",
+      "Qualifikation: Studienleistungen gut–sehr gut",
+      "Qualifikation: Grundkenntnisse CFD-Simulation",
+      "Qualifikation: DE C1",
+      "Dokument: Lebenslauf",
+      "Dokument: aktuelle Immatrikulation (außer im Gap Year)",
+      "Dokument: aktueller Notenspiegel",
+      "Dokument: Pflichtpraktikum: Hochschulnachweis",
+      "Dokument: ggf. Nicht-EU: Arbeits-/Aufenthaltserlaubnis+Zusatzblatt"
+    ],
+    "created_at": "2026-12-26T00:08:19.000Z",
+    "updated_at": "2026-12-26T00:45:20.486Z",
+    "first_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-d08f9d9828ad7098a7a40bb9",
@@ -5511,8 +5743,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-d274e05515d290b62aadc415",
@@ -5560,8 +5792,60 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
+  },
+  {
+    "id": "volkswagen-group-d7d5764bb71375b8012e3853",
+    "title": "Werkstudentin / Werkstudent After Sales Supply Chain (w/m/d)",
+    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Kassel-Werkstudentin-Werkstudent-After-Sales-Supply-Chain-%28wmd%29-34219/1445550633/",
+    "source": "volkswagen-group",
+    "source_url": "https://www.volkswagen-karriere.de/",
+    "published_at": null,
+    "summary": "Studium: (auch im Gap Year) mit der Wirtschaftsinformatik, Wirtschaftswissenschaften, Projektmanagement oder vergl. Fächer; Studienleistungen gut–sehr gut; DE C1; EN B2; 18,33€ brutto/h; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
+    "summary_language": "de",
+    "tags": [],
+    "location": "Kassel, DE, 34219",
+    "deadline": null,
+    "language": "de",
+    "category": "jobs",
+    "categories": [
+      "jobs"
+    ],
+    "kind": "individual-opportunity",
+    "host_countries": [
+      "DE"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "DE",
+    "classification": {
+      "method": "publisher-native-fields",
+      "status": "classified",
+      "evidence": [
+        "https://jobs.volkswagen-group.com/Volkswagen/job/Kassel-Werkstudentin-Werkstudent-After-Sales-Supply-Chain-%28wmd%29-34219/1445550633/",
+        "Actual publisher Karrierelevel: Studierende",
+        "Actual publisher JobID: 31180"
+      ]
+    },
+    "status": "unknown",
+    "requirements": [
+      "Qualifikation: Studium: (auch im Gap Year) mit der Wirtschaftsinformatik, Wirtschaftswissenschaften, Projektmanagement oder vergl. Fächer",
+      "Qualifikation: Studienleistungen gut–sehr gut",
+      "Qualifikation: gut–sehr gute MS Office Kenntnisse",
+      "Qualifikation: Kreativität und Teamarbeit",
+      "Qualifikation: Kommunikationsstärke und sicheres Auftreten",
+      "Qualifikation: Eigenverantwortliches Arbeiten sowie Eigeninitiative",
+      "Qualifikation: DE C1",
+      "Qualifikation: EN B2",
+      "Dokument: Lebenslauf",
+      "Dokument: aktuelle Immatrikulation",
+      "Dokument: aktueller Notenspiegel"
+    ],
+    "created_at": "2026-12-26T00:08:19.000Z",
+    "updated_at": "2026-12-26T00:45:20.486Z",
+    "first_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-d804ec1b8a67fa6633caa235",
@@ -5613,8 +5897,8 @@
     "created_at": "2026-11-18T06:31:15.861Z",
     "updated_at": "2026-11-18T07:11:58.259Z",
     "first_seen_at": "2026-11-18T06:31:15.861Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-db1df18131db9ff3ad191201",
@@ -5662,8 +5946,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-ddcdaef74d8b76f17c1bf402",
@@ -5708,8 +5992,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-dec2e49b7315b92d84527dfa",
@@ -5757,8 +6041,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-e154224338a3f41f1e54a648",
@@ -5806,8 +6090,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-e3b0f3aed06e815f703386c4",
@@ -5855,26 +6139,25 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
-    "id": "volkswagen-group-e3e9dc501ac0f455677cc042",
-    "title": "Ausbildung Gießereimechanikerin / Gießereimechaniker für Druck- und Kokillenguss (w/m/d) 2027",
-    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Ausbildung-Gie%C3%9Fereimechanikerin-Gie%C3%9Fereimechaniker-f%C3%BCr-Druck-und-Kokillenguss-%28wmd%29-2027-38436/1413688333/",
+    "id": "volkswagen-group-e663e4dbfef6d8191b1bfd26",
+    "title": "Praktikum KI-gestützte Achsen- & Fahrwerksentwicklung (w/m/d)",
+    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-KI-gest%C3%BCtzte-Achsen-&-Fahrwerksentwicklung-%28wmd%29-38436/1467219933/",
     "source": "volkswagen-group",
     "source_url": "https://www.volkswagen-karriere.de/",
     "published_at": null,
-    "summary": "Schule abgeschlossen; DE B2 (Auswahl/Ausbildung/Prüfung DE); Bewerbung ab 2026-08-01; Start: 01.09.2027; 1.327,00€/Monat; 30 Urlaubstage+24./31.12. frei; 35h/W; Betriebsrente; Fahrzeugkauf/-leasing: Sonderkond.; Radleasing; Übernahme bei Abschluss möglich; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
+    "summary": "Studium: (auch im Gap Year) Maschinenbau, Fahrzeugtechnik, Mechatronik oder vergl. Fächer; Studienleistungen gut–sehr gut; DE UND EN B2; Praktikum/Abschlussarbeit: aktueller Mindestlohn; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
     "summary_language": "de",
     "tags": [],
     "location": "Wolfsburg, DE, 38436",
-    "deadline": "2027-04-30",
+    "deadline": null,
     "language": "de",
-    "category": "training",
+    "category": "internships",
     "categories": [
-      "training",
-      "jobs"
+      "internships"
     ],
     "kind": "individual-opportunity",
     "host_countries": [
@@ -5886,26 +6169,31 @@
       "method": "publisher-native-fields",
       "status": "classified",
       "evidence": [
-        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Ausbildung-Gie%C3%9Fereimechanikerin-Gie%C3%9Fereimechaniker-f%C3%BCr-Druck-und-Kokillenguss-%28wmd%29-2027-38436/1413688333/",
-        "Actual publisher Karrierelevel: Auszubildende",
-        "Actual publisher JobID: 27047"
+        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-KI-gest%C3%BCtzte-Achsen-&-Fahrwerksentwicklung-%28wmd%29-38436/1467219933/",
+        "Actual publisher Karrierelevel: Praktikanten",
+        "Actual publisher JobID: 34185"
       ]
     },
-    "status": "open",
+    "status": "unknown",
     "requirements": [
-      "Qualifikation: Schule abgeschlossen",
-      "Qualifikation: Interesse: Mathematik, Physik und Deutsch",
-      "Qualifikation: Lust, Hallenluft zu schnuppern und sich mit Handwerkskunst sowie feinmotorischen Arbeiten",
-      "Qualifikation: hohes Bewusstsein für Genauigkeit, Sorgfalt sowie Qualität für langlebige Produkte",
-      "Qualifikation: DE B2 (Auswahl/Ausbildung/Prüfung DE)",
-      "Dokument: CV aktuell/vollständig",
-      "Dokument: letztes Zeugnis alle Seiten+alle Schulabschlüsse; ausländisch: beglaubigte DE-Übersetzung"
+      "Qualifikation: Studium: (auch im Gap Year) Maschinenbau, Fahrzeugtechnik, Mechatronik oder vergl. Fächer",
+      "Qualifikation: Studienleistungen gut–sehr gut",
+      "Qualifikation: DE UND EN B2",
+      "Qualifikation: Grundlagen: technischer Mechanik, Achskinematik und Fahrwerkstechnik",
+      "Qualifikation: Erste Erfahrungen mit CAD-Werkzeugen, bevorzugt CATIA",
+      "Qualifikation: Interesse an Simulation, digitaler Fahrzeugentwicklung und künstlicher Intelligenz",
+      "Qualifikation: Erfahrungen mit Python, MATLAB, Mehrkörpersimulation, KI-Assistenten oder aus dem Formula-Student-Wettbewerb wünschenswert",
+      "Dokument: Lebenslauf",
+      "Dokument: aktuelle Immatrikulation (außer im Gap Year)",
+      "Dokument: aktueller Notenspiegel",
+      "Dokument: Pflichtpraktikum: Hochschulnachweis",
+      "Dokument: Nicht-EU: Arbeits-/Aufenthaltserlaubnis"
     ],
-    "created_at": "2026-10-10T21:13:53.755Z",
-    "updated_at": "2026-10-14T22:32:28.267Z",
-    "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "created_at": "2026-12-26T00:08:19.000Z",
+    "updated_at": "2026-12-26T00:45:20.486Z",
+    "first_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-e6854e9781682e39f3bf1ef4",
@@ -5958,8 +6246,8 @@
     "created_at": "2026-11-28T07:39:37.879Z",
     "updated_at": "2026-11-28T08:18:56.639Z",
     "first_seen_at": "2026-11-28T07:39:37.879Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-e688b045ea55cea94d9c6a6b",
@@ -6007,8 +6295,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-e7037825fed0827d1c1e512a",
@@ -6056,8 +6344,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-e82871b4ba47e64cd913d041",
@@ -6105,8 +6393,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-e82eb8287a55644c5218f00f",
@@ -6154,59 +6442,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
-  },
-  {
-    "id": "volkswagen-group-e8eb6500a246112525771f6a",
-    "title": "Praktikum Sportkommunikation (w/m/d)",
-    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Sportkommunikation-%28wmd%29-38436/1456412733/",
-    "source": "volkswagen-group",
-    "source_url": "https://www.volkswagen-karriere.de/",
-    "published_at": null,
-    "summary": "Studium: (auch im Gap Year) Sportmanagement, Sportwissenschaft, Journalistik, Kommunikations-, Medien-, Geistes- oder Wirtschaftswissenschaften oder vergl. Fächer; DE UND EN B2; mindestens 6 Monate; Praktikum/Abschlussarbeit: aktueller Mindestlohn; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
-    "summary_language": "de",
-    "tags": [],
-    "location": "Wolfsburg, DE, 38436",
-    "deadline": null,
-    "language": "de",
-    "category": "internships",
-    "categories": [
-      "internships"
-    ],
-    "kind": "individual-opportunity",
-    "host_countries": [
-      "DE"
-    ],
-    "eligible_countries": [],
-    "publisher_country": "DE",
-    "classification": {
-      "method": "publisher-native-fields",
-      "status": "classified",
-      "evidence": [
-        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Sportkommunikation-%28wmd%29-38436/1456412733/",
-        "Actual publisher Karrierelevel: Praktikanten",
-        "Actual publisher JobID: 32429"
-      ]
-    },
-    "status": "unknown",
-    "requirements": [
-      "Qualifikation: Studium: (auch im Gap Year) Sportmanagement, Sportwissenschaft, Journalistik, Kommunikations-, Medien-, Geistes- oder Wirtschaftswissenschaften oder vergl. Fächer",
-      "Qualifikation: Erfahrung: Kommunikation, Öffentlichkeitsarbeit oder Journalismus bzw. in der kommunikativen Nutzung von Social-Media-Kanälen wünschenswert",
-      "Qualifikation: Sehr guter schriftlicher und mündlicher Ausdruck",
-      "Qualifikation: DE UND EN B2",
-      "Qualifikation: Sehr gute Kenntnisse: MS-Office",
-      "Dokument: Lebenslauf",
-      "Dokument: aktuelle Immatrikulation (außer bei Gap Year)",
-      "Dokument: aktueller Notenspiegel",
-      "Dokument: Pflichtpraktikum: Hochschulnachweis",
-      "Dokument: Nicht-EU: Arbeitserlaubnis"
-    ],
-    "created_at": "2026-11-18T06:31:15.861Z",
-    "updated_at": "2026-11-18T07:11:58.259Z",
-    "first_seen_at": "2026-11-18T06:31:15.861Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-e99aaa460c25f26d69f6f875",
@@ -6254,8 +6491,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-ebd6c266fc1fdb4a8f5eacf9",
@@ -6303,8 +6540,59 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
+  },
+  {
+    "id": "volkswagen-group-f25db8fbef6fa63be05c7620",
+    "title": "Werkstudentin / Werkstudent Bestandsmanagement & Logistik (w/m/d)",
+    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Kassel-Werkstudentin-Werkstudent-Bestandsmanagement-&-Logistik-%28wmd%29-34219/1467863633/",
+    "source": "volkswagen-group",
+    "source_url": "https://www.volkswagen-karriere.de/",
+    "published_at": null,
+    "summary": "Studium: der Wirtschaftswissenschaften mit Schwerpunkt Logistik oder vergl. Fächer; Studienleistungen gut–sehr gut; DE UND EN B2; 18,33€ brutto/h; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
+    "summary_language": "de",
+    "tags": [],
+    "location": "Kassel, DE, 34219",
+    "deadline": null,
+    "language": "de",
+    "category": "jobs",
+    "categories": [
+      "jobs"
+    ],
+    "kind": "individual-opportunity",
+    "host_countries": [
+      "DE"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "DE",
+    "classification": {
+      "method": "publisher-native-fields",
+      "status": "classified",
+      "evidence": [
+        "https://jobs.volkswagen-group.com/Volkswagen/job/Kassel-Werkstudentin-Werkstudent-Bestandsmanagement-&-Logistik-%28wmd%29-34219/1467863633/",
+        "Actual publisher Karrierelevel: Studierende",
+        "Actual publisher JobID: 33490"
+      ]
+    },
+    "status": "unknown",
+    "requirements": [
+      "Qualifikation: Studium: der Wirtschaftswissenschaften mit Schwerpunkt Logistik oder vergl. Fächer",
+      "Qualifikation: Studienleistungen gut–sehr gut",
+      "Qualifikation: Erste Kenntnisse: Supply Chain Management, ERP-Systemen (z. B. SAP) oder Lagerverwaltung von Vorteil",
+      "Qualifikation: sicher: MS Office",
+      "Qualifikation: Analytisches Denken, Organisationstalent und hohe Eigeninitiative",
+      "Qualifikation: starke Teamarbeit, Selbstständigkeit und Kommunikationsstärke",
+      "Qualifikation: DE UND EN B2",
+      "Dokument: Lebenslauf",
+      "Dokument: aktuelle Immatrikulation",
+      "Dokument: aktueller Notenspiegel"
+    ],
+    "created_at": "2026-12-26T00:08:19.000Z",
+    "updated_at": "2026-12-26T00:45:20.486Z",
+    "first_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-f40c881a1c09d148bb339250",
@@ -6355,8 +6643,8 @@
     "created_at": "2026-11-18T06:31:15.861Z",
     "updated_at": "2026-11-18T07:11:58.259Z",
     "first_seen_at": "2026-11-18T06:31:15.861Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-f548eac1599893047aa1baad",
@@ -6404,8 +6692,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-f5e3173331493d45e1e6f655",
@@ -6453,26 +6741,25 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
-    "id": "volkswagen-group-fb67ecab0ce5c9916660f88b",
-    "title": "Doktorandin / Doktorand Entwicklung AI‑Native Entwicklungsmodelle & virtuelle KI‑Agenten (w/m/d)",
-    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Doktorandin-Doktorand-Entwicklung-AI%E2%80%91Native-Entwicklungsmodelle-&-virtuelle-KI%E2%80%91Agenten-%28wmd%29-38436/1406590533/",
+    "id": "volkswagen-group-fb8bc46049b9c60486f602d2",
+    "title": "Werkstudentin / Werkstudent Projektmanagement Logistik & Supply Chain (w/m/d)",
+    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Kassel-Werkstudentin-Werkstudent-Projektmanagement-Logistik-&-Supply-Chain-%28wmd%29-34219/1467681733/",
     "source": "volkswagen-group",
     "source_url": "https://www.volkswagen-karriere.de/",
     "published_at": null,
-    "summary": "Gut bis sehr gut abgeschlossenes Hochschulstudium mit Promotionsberechtigung Informatik, Wirtschafts-/Ingenieurwissenschaften mit KI-Schwerpunkt, Mensch-Maschine-Interaktion oder vergl. Fächer; DE C1 und EN B2; 30 Urlaubstage+24./31.12. frei; 35h/W; flexibel/mobil; Fahrzeugkauf/-leasing: Sonderkond.; Wissenschafts-/Qualifizierungsseminare; Doktorandenkolleg; Jahr1/2/3: 3.030/3.194/3.497€ brutto/Monat+167€ Zulage; 49% variabler Bonus; 35h/W; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
+    "summary": "Studium: der Fachrichtungen Wirtschaftsingenieurwesen, Wirtschaftswissenschaften, Logistik, Wirtschaftsinformatik oder vergl. Fächer; Studienleistungen gut–sehr gut; DE UND EN B2; 18,33€ brutto/h; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
     "summary_language": "de",
     "tags": [],
-    "location": "Wolfsburg, DE, 38436",
+    "location": "Kassel, DE, 34219",
     "deadline": null,
     "language": "de",
     "category": "jobs",
     "categories": [
-      "jobs",
-      "training"
+      "jobs"
     ],
     "kind": "individual-opportunity",
     "host_countries": [
@@ -6484,31 +6771,29 @@
       "method": "publisher-native-fields",
       "status": "classified",
       "evidence": [
-        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Doktorandin-Doktorand-Entwicklung-AI%E2%80%91Native-Entwicklungsmodelle-&-virtuelle-KI%E2%80%91Agenten-%28wmd%29-38436/1406590533/",
-        "Actual publisher Karrierelevel: Doktoranden",
-        "Actual publisher JobID: 26153",
-        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-PhD-Student-Development-AI%E2%80%91Native-Development-Models-&-Virtual-AI-Agents-%28fmd%29-38436/1406590633/"
+        "https://jobs.volkswagen-group.com/Volkswagen/job/Kassel-Werkstudentin-Werkstudent-Projektmanagement-Logistik-&-Supply-Chain-%28wmd%29-34219/1467681733/",
+        "Actual publisher Karrierelevel: Studierende",
+        "Actual publisher JobID: 33446"
       ]
     },
     "status": "unknown",
     "requirements": [
-      "Qualifikation: Gut bis sehr gut abgeschlossenes Hochschulstudium mit Promotionsberechtigung Informatik, Wirtschafts-/Ingenieurwissenschaften mit KI-Schwerpunkt, Mensch-Maschine-Interaktion oder vergl. Fächer",
-      "Qualifikation: Fundierte Kenntnisse: Künstlicher Intelligenz (z.B. ML/Deep Learning, LLM-Grundlagen oder Multi-Agent-Ansätze) sowie Interesse an deren Anwendung in soziotechnischen Systemen",
-      "Qualifikation: Verständnis von Software und Entwicklungsprozessen (z.B. CI/CD, MLOps, Prozessmodellierung), bevorzugt mit Bezug zu komplexen Produkt-/Systemlandschaften",
-      "Qualifikation: Interesse an der Gestaltung KI-gestützter Organisations- und Entwicklungsprozesse sowie bevorzugt erste praktische Erfahrungen: der digitalen Transformation, Prozessentwicklung oder bereichsübergreifenden Zusammenarbeit in komplexen Organisationen",
-      "Qualifikation: Fähigkeit, technische, organisatorische und menschliche Perspektiven zusammenzuführen und mit unterschiedlichen Stakeholdern zielgerichtet zusammenzuarbeiten",
-      "Qualifikation: Erste Kenntnisse: einem oder mehreren der folgenden Bereiche vorteilhaft: Digitalisierungs- und Transformationsmethoden, Fahrzeugentwicklungsprozesse, agile Methoden oder Change-Management",
-      "Qualifikation: Analytisches Denkvermögen, strukturierte und selbstständige Arbeit sowie hohe Eigeninitiative",
-      "Qualifikation: DE C1 und EN B2",
+      "Qualifikation: Studium: der Fachrichtungen Wirtschaftsingenieurwesen, Wirtschaftswissenschaften, Logistik, Wirtschaftsinformatik oder vergl. Fächer",
+      "Qualifikation: Studienleistungen gut–sehr gut",
+      "Qualifikation: sicher: Microsoft PowerPoint und Excel",
+      "Qualifikation: Interesse an Projektmanagement, Supply Chain und digitalen Arbeitn",
+      "Qualifikation: Eigenverantwortliche und strukturierte Arbeit",
+      "Qualifikation: Zuverlässigkeit und ausgeprägte Teamarbeit",
+      "Qualifikation: DE UND EN B2",
       "Dokument: Lebenslauf",
-      "Dokument: Anschreiben mit der Motivation für einen Doktorgrad und dem gewünschten Forschungsschwerpunkt",
-      "Dokument: aktueller Notenspiegel / Master- oder Diplomzeugnis"
+      "Dokument: aktuelle Immatrikulation",
+      "Dokument: aktueller Notenspiegel"
     ],
-    "created_at": "2026-10-10T21:13:53.755Z",
-    "updated_at": "2026-10-14T22:32:28.267Z",
-    "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "created_at": "2026-12-26T00:08:19.000Z",
+    "updated_at": "2026-12-26T00:45:20.486Z",
+    "first_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-fce0edf65c0141e92c20a472",
@@ -6556,8 +6841,8 @@
     "created_at": "2026-10-10T21:13:53.755Z",
     "updated_at": "2026-10-14T22:32:28.267Z",
     "first_seen_at": "2026-10-10T21:13:53.755Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
     "id": "volkswagen-group-fde3baa03ad6b57877ecf55e",
@@ -6611,20 +6896,20 @@
     "created_at": "2026-11-20T07:06:21.011Z",
     "updated_at": "2026-11-27T08:58:47.653Z",
     "first_seen_at": "2026-11-20T07:06:21.011Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   },
   {
-    "id": "volkswagen-group-fea822c2c834d38af842a582",
-    "title": "Pflichtpraktikum / Abschlussarbeit Fleet Strategy, AI & International Business (w/m/d)",
-    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Braunschweig-Pflichtpraktikum-Abschlussarbeit-Fleet-Strategy%2C-AI-&-International-Business-%28wmd%29-38112/1459633733/",
+    "id": "volkswagen-group-fdf3a80d3189a3abf3abad36",
+    "title": "Visiting Consultant Volkswagen Group Consulting (w/m/d)",
+    "url": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Visiting-Consultant-Volkswagen-Group-Consulting-%28wmd%29-38436/1129477601/",
     "source": "volkswagen-group",
     "source_url": "https://www.volkswagen-karriere.de/",
     "published_at": null,
-    "summary": "Studium: (auch im Gap Year) Betriebswirtschaftslehre, Wirtschaftsinformatik, International Business oder vergl. Fachrichtung; Studienleistungen gut–sehr gut; DE UND EN B2; Praktikum/Abschlussarbeit: aktueller Mindestlohn; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
+    "summary": "Studium: (Bachelor mindestens 90 CP oder Master) mit sehr guten Studienleistungen; DE C1 und EN B2; mindestens 10 Wochen; Praktikum/Abschlussarbeit: aktueller Mindestlohn; Weitere Fach-/Dokumentanforderungen: offizielle Ausschreibung prüfen.",
     "summary_language": "de",
     "tags": [],
-    "location": "Braunschweig, DE, 38112",
+    "location": "Wolfsburg, DE, 38436",
     "deadline": null,
     "language": "de",
     "category": "internships",
@@ -6641,29 +6926,27 @@
       "method": "publisher-native-fields",
       "status": "classified",
       "evidence": [
-        "https://jobs.volkswagen-group.com/Volkswagen/job/Braunschweig-Pflichtpraktikum-Abschlussarbeit-Fleet-Strategy%2C-AI-&-International-Business-%28wmd%29-38112/1459633733/",
+        "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Visiting-Consultant-Volkswagen-Group-Consulting-%28wmd%29-38436/1129477601/",
         "Actual publisher Karrierelevel: Praktikanten",
-        "Actual publisher JobID: 30695"
+        "Actual publisher JobID: 10163"
       ]
     },
     "status": "unknown",
     "requirements": [
-      "Qualifikation: Studium: (auch im Gap Year) Betriebswirtschaftslehre, Wirtschaftsinformatik, International Business oder vergl. Fachrichtung",
-      "Qualifikation: Studienleistungen gut–sehr gut",
-      "Qualifikation: Besonderes Interesse an Strategien, internationalen Märkten, künstlicher Intelligenz und der Transformation der Automobil- und Mobilitätsbranche",
-      "Qualifikation: starke analytische und konzeptionelle Fähigkeiten sowie die Fähigkeit, komplexe Informationen verständlich aufzubereiten",
-      "Qualifikation: sicher: Microsoft 365, insbesondere PowerPoint und Excel; Erfahrungen mit AI-Tools, Datenanalyse oder Datenvisualisierung erwünscht",
-      "Qualifikation: Strukturierte und sorgfältig sowie Eigeninitiative, Teamarbeit und Freude an der Zusammenarbeit in einem internationalen Umfeld",
-      "Qualifikation: DE UND EN B2",
-      "Dokument: Lebenslauf",
-      "Dokument: aktuelle Immatrikulation (außer im Gap Year)",
+      "Qualifikation: Studium: (Bachelor mindestens 90 CP oder Master) mit sehr guten Studienleistungen",
+      "Qualifikation: Relevante Erfahrungen: der Beratung, Automobilbranche oder Industrie",
+      "Qualifikation: DE C1 und EN B2",
+      "Qualifikation: Mobilitätsinteresse",
+      "Dokument: Anschreiben+CV",
+      "Dokument: aktuelle Immatrikulation",
       "Dokument: aktueller Notenspiegel",
-      "Dokument: Pflichtpraktikum: Hochschulnachweis"
+      "Dokument: Pflichtpraktikum: Hochschulnachweis",
+      "Dokument: Nicht-EU: Arbeitserlaubnis"
     ],
-    "created_at": "2026-11-24T09:47:39.268Z",
-    "updated_at": "2026-11-24T10:29:27.964Z",
-    "first_seen_at": "2026-11-24T09:47:39.268Z",
-    "last_seen_at": "2026-12-02T21:29:20.608Z",
-    "last_checked_at": "2026-12-02T22:10:12.734Z"
+    "created_at": "2026-12-26T00:08:19.000Z",
+    "updated_at": "2026-12-26T00:45:20.486Z",
+    "first_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_seen_at": "2026-12-26T00:08:19.000Z",
+    "last_checked_at": "2026-12-26T00:45:20.486Z"
   }
 ]
