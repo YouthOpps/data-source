@@ -10,11 +10,11 @@
   "attribution": "Google — official student and early-career programme information",
   "status": "success",
   "state": "success",
-  "last_attempt_at": "2026-12-26T10:51:58.382Z",
-  "last_success_at": "2026-12-26T10:57:40.861Z",
-  "last_checked_at": "2026-12-26T10:57:40.861Z",
+  "last_attempt_at": "2026-12-26T20:03:46.709Z",
+  "last_success_at": "2026-12-26T20:09:30.865Z",
+  "last_checked_at": "2026-12-26T20:09:30.865Z",
   "record_count": 11,
   "error": null,
   "message": "Google programme inventory contains 11 records",
-  "retry_at": 1798282690.2580092
+  "retry_at": 1798315800.0709023
 }
