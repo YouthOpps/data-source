@@ -7,14 +7,19 @@
   "publisher_country": "AT",
   "publisher_type": "university",
   "attribution": "University of Klagenfurt",
-  "state": "failed",
+  "state": "blocked",
   "status": "fail",
-  "last_attempt_at": "2026-12-26T01:00:28.255323Z",
+  "last_attempt_at": "2026-12-26T01:05:11.678178Z",
   "last_success_at": "2026-11-19T01:33:27.945502Z",
   "last_checked_at": "2026-11-19T01:34:46.354589Z",
   "record_count": 2,
   "message": "Last good data retained",
-  "error": "The MSc International Management heading is missing",
+  "error": "Known publisher security check remains active; no publisher requests made",
   "failure_stage": "get_data",
-  "retry_at": 1798246873.494015
+  "publisher_refusal": {
+    "state": "active",
+    "kind": "security_check",
+    "observed_at": "2026-12-26T01:00:43.494037Z",
+    "evidence": "https://github.com/YouthOpps/data-pipeline/actions/runs/51874435166/job/160378978765"
+  }
 }
