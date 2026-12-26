@@ -7,12 +7,14 @@
   "publisher_country": "AT",
   "publisher_type": "university",
   "attribution": "University of Klagenfurt",
+  "state": "failed",
   "status": "fail",
-  "last_attempt_at": "2026-12-25T23:36:45.851845Z",
+  "last_attempt_at": "2026-12-26T01:00:28.255323Z",
   "last_success_at": "2026-11-19T01:33:27.945502Z",
   "last_checked_at": "2026-11-19T01:34:46.354589Z",
   "record_count": 2,
-  "message": "Collection failed; retained the last successful dataset",
-  "failure_stage": "collection",
-  "error": "The source could not produce a validated current intake"
+  "message": "Last good data retained",
+  "error": "The MSc International Management heading is missing",
+  "failure_stage": "get_data",
+  "retry_at": 1798246873.494015
 }
