@@ -7,12 +7,12 @@
   "publisher_type": "university",
   "publisher_country": "IT",
   "attribution": "Source: Università degli Studi di Napoli Federico II, Apple Developer Academy",
-  "status": "success",
+  "status": "fail",
   "record_count": 2,
-  "last_attempt_at": "2026-12-25T21:37:44.842Z",
+  "last_attempt_at": "2026-12-26T20:28:58.505Z",
   "last_success_at": "2026-12-25T21:39:10.169Z",
   "last_checked_at": "2026-12-25T21:39:10.169Z",
-  "message": "Collected and checked the official four-cohort Foundation scope",
-  "failure_stage": null,
-  "error": null
+  "message": "Collection failed; retained the last successful dataset",
+  "failure_stage": "collection",
+  "error": "Source could not produce a validated programme announcement"
 }
