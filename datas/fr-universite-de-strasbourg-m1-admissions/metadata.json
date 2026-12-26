@@ -7,12 +7,14 @@
   "publisher_type": "university",
   "publisher_country": "FR",
   "attribution": "Source: Université de Strasbourg, Faculty of Mathematics and Computer Science",
+  "state": "failed",
   "status": "fail",
   "record_count": 3,
-  "last_attempt_at": "2026-12-25T14:55:17.071Z",
+  "last_attempt_at": "2026-12-26T01:19:37.781Z",
   "last_success_at": "2026-12-08T19:39:40.704Z",
   "last_checked_at": "2026-12-08T19:39:40.704Z",
-  "message": "Collection failed; retained the last successful dataset",
-  "failure_stage": "collection",
-  "error": "Source could not produce a validated programme announcement"
+  "message": "Last good data retained",
+  "error": "No readable admissions section for c47978",
+  "failure_stage": "get_data",
+  "retry_at": 1798248021.2928517
 }
