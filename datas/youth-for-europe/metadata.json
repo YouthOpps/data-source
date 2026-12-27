@@ -1,19 +1,27 @@
 {
-  "display_name": "Associazione Joint",
   "source": "youth-for-europe",
+  "display_name": "Associazione Joint",
   "source_url": "https://youthforeurope.eu/explore/?type=general&sort=latest",
   "website_url": "https://youthforeurope.eu/",
   "language": "en",
   "publisher_country": null,
   "publisher_type": "aggregator",
-  "status": "fail",
-  "last_attempt_at": "2026-12-27T12:05:29.744Z",
-  "last_success_at": "2026-12-26T11:56:30.993Z",
-  "last_checked_at": "2026-12-26T11:56:30.993Z",
-  "record_count": 6,
-  "inventory_scope": "complete-publisher-browse-opportunities",
-  "message": "Collection failed; last-good data preserved",
-  "error": "Expected one native inventory configuration; found 0 on general page 1 (decoded HTML SHA-256 24f23e05164f9f7df26b5ade7ff7fa432859a20d3ca9a60bfe6fb1279e39d227)",
   "attribution": "Youth for Europe / Associazione Joint",
-  "failure_stage": "parse"
+  "inventory_scope": "complete-publisher-browse-opportunities",
+  "state": "success",
+  "status": "success",
+  "last_attempt_at": "2026-12-27T22:06:57.214Z",
+  "record_count": 6,
+  "message": "Complete global Explore inventory",
+  "timing": {
+    "retry_at": 1798409418.4835453,
+    "strikes": 0,
+    "physical_gap": 12.2,
+    "inventory_gap": 30,
+    "inventory_at": 1798409436.2835453,
+    "quota_interval": null,
+    "quota_until": 0
+  },
+  "last_checked_at": "2026-12-27T22:06:57.214Z",
+  "last_success_at": "2026-12-27T22:06:57.214Z"
 }
