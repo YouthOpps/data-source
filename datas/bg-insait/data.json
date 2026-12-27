@@ -24,8 +24,8 @@
     "created_at": "2026-10-10T07:23:37.735Z",
     "updated_at": "2026-10-14T03:46:01.316Z",
     "first_seen_at": "2026-10-10T07:23:37.735Z",
-    "last_seen_at": "2026-12-26T11:12:11.116Z",
-    "last_checked_at": "2026-12-26T11:23:59.591Z",
+    "last_seen_at": "2026-12-27T11:20:32.220Z",
+    "last_checked_at": "2026-12-27T11:38:56.922Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -33,6 +33,43 @@
       "evidence": [
         "INSAIT at Sofia University https://insait.ai/ and its EXPLORER programme https://explorer.insait.ai/ with DeepMind for the named scholarship",
         "Current programme content: https://insait.ai/mit/"
+      ]
+    }
+  },
+  {
+    "id": "226d2c24b40a04cfc39e5d06",
+    "title": "INSAIT Launches Applications for SURF 2025 – A Premier Summer Research Internship Program",
+    "url": "https://insait.ai/insait-launches-applications-for-surf-2025-a-premier-summer-research-internship-program/",
+    "source": "bg-insait",
+    "source_url": "https://insait.ai/insait-opens-applications-for-surf-2026-summer-research-internship-program/",
+    "published_at": null,
+    "summary": "INSAIT is thrilled to announce that applications are now open for the Summer Undergraduate Research Fellowship (SURF) 2025. Now in its third edition, SURF has already established itself as a leading platform for nurturing top talent in artificial intelligence (AI) and computing, attracting participants from over 60 countries in its previous editions. The SURF program offers students the unique opportunity to engage in cutting-edge research under the guidance of world-class mentors at INSAIT. Participants tackle some of the most exciting challenges in AI today, gaining invaluable experience...",
+    "tags": [],
+    "location": null,
+    "deadline": null,
+    "language": "en",
+    "category": "internships",
+    "categories": [
+      "internships"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "BG"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "BG",
+    "created_at": "2026-12-27T11:20:32.220Z",
+    "updated_at": "2026-12-27T11:20:32.220Z",
+    "first_seen_at": "2026-12-27T11:20:32.220Z",
+    "last_seen_at": "2026-12-27T11:20:32.220Z",
+    "last_checked_at": "2026-12-27T11:38:56.922Z",
+    "status": "unknown",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "INSAIT at Sofia University https://insait.ai/ and its EXPLORER programme https://explorer.insait.ai/ with DeepMind for the named scholarship",
+        "Current programme content: https://insait.ai/insait-launches-applications-for-surf-2025-a-premier-summer-research-internship-program/"
       ]
     }
   },
@@ -59,8 +96,8 @@
     "created_at": "2026-10-10T07:23:37.735Z",
     "updated_at": "2026-10-14T03:46:01.316Z",
     "first_seen_at": "2026-10-10T07:23:37.735Z",
-    "last_seen_at": "2026-12-26T11:12:11.116Z",
-    "last_checked_at": "2026-12-26T11:23:59.591Z",
+    "last_seen_at": "2026-12-27T11:20:32.220Z",
+    "last_checked_at": "2026-12-27T11:38:56.922Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -96,8 +133,8 @@
     "created_at": "2026-10-10T07:23:37.735Z",
     "updated_at": "2026-10-14T03:46:01.316Z",
     "first_seen_at": "2026-10-10T07:23:37.735Z",
-    "last_seen_at": "2026-12-26T11:12:11.116Z",
-    "last_checked_at": "2026-12-26T11:23:59.591Z",
+    "last_seen_at": "2026-12-27T11:20:32.220Z",
+    "last_checked_at": "2026-12-27T11:38:56.922Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -133,8 +170,8 @@
     "created_at": "2026-10-10T07:23:37.735Z",
     "updated_at": "2026-10-14T03:46:01.316Z",
     "first_seen_at": "2026-10-10T07:23:37.735Z",
-    "last_seen_at": "2026-12-26T11:12:11.116Z",
-    "last_checked_at": "2026-12-26T11:23:59.591Z",
+    "last_seen_at": "2026-12-27T11:20:32.220Z",
+    "last_checked_at": "2026-12-27T11:38:56.922Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -168,8 +205,8 @@
     "created_at": "2026-10-10T07:23:37.735Z",
     "updated_at": "2026-10-14T03:46:01.316Z",
     "first_seen_at": "2026-10-10T07:23:37.735Z",
-    "last_seen_at": "2026-12-26T11:12:11.116Z",
-    "last_checked_at": "2026-12-26T11:23:59.591Z",
+    "last_seen_at": "2026-12-27T11:20:32.220Z",
+    "last_checked_at": "2026-12-27T11:38:56.922Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -203,8 +240,8 @@
     "created_at": "2026-10-10T07:23:37.735Z",
     "updated_at": "2026-10-14T03:46:01.316Z",
     "first_seen_at": "2026-10-10T07:23:37.735Z",
-    "last_seen_at": "2026-12-26T11:12:11.116Z",
-    "last_checked_at": "2026-12-26T11:23:59.591Z",
+    "last_seen_at": "2026-12-27T11:20:32.220Z",
+    "last_checked_at": "2026-12-27T11:38:56.922Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -240,8 +277,8 @@
     "created_at": "2026-10-10T07:23:37.735Z",
     "updated_at": "2026-10-14T03:46:01.316Z",
     "first_seen_at": "2026-10-10T07:23:37.735Z",
-    "last_seen_at": "2026-12-26T11:12:11.116Z",
-    "last_checked_at": "2026-12-26T11:23:59.591Z",
+    "last_seen_at": "2026-12-27T11:20:32.220Z",
+    "last_checked_at": "2026-12-27T11:38:56.922Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
