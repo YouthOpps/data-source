@@ -7,19 +7,13 @@
   "publisher_country": "EE",
   "publisher_type": "government",
   "attribution": "Estonian Education and Youth Board (Harno)",
-  "state": "blocked",
-  "status": "fail",
-  "last_attempt_at": "2026-12-27T11:31:23.657Z",
-  "last_success_at": "2026-10-20T09:45:25.909Z",
-  "last_checked_at": "2026-10-20T09:45:25.909Z",
-  "record_count": 21,
-  "message": "Last good Harno records retained",
-  "error": "Retained Harno HTTP 403 on content. No publisher requests.",
-  "failure_stage": "http",
-  "publisher_refusal": {
-    "state": "active",
-    "kind": "content_http_403",
-    "observed_at": "2026-10-21T09:53:16.375Z",
-    "evidence": "https://github.com/YouthOpps/data-pipeline/actions/runs/39579458718/job/119153148873"
-  }
+  "state": "success",
+  "status": "success",
+  "last_attempt_at": "2026-12-27T13:23:46.186Z",
+  "last_success_at": "2026-12-27T13:30:30.707Z",
+  "last_checked_at": "2026-12-27T13:30:30.707Z",
+  "record_count": 13,
+  "message": "Collected 13 current Harno records",
+  "error": null,
+  "retry_at": 1798378349.9601777
 }
