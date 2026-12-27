@@ -6,13 +6,14 @@
   "language": "en",
   "publisher_country": null,
   "publisher_type": "aggregator",
-  "status": "success",
-  "last_attempt_at": "2026-12-26T11:56:30.993Z",
+  "status": "fail",
+  "last_attempt_at": "2026-12-27T12:05:29.744Z",
   "last_success_at": "2026-12-26T11:56:30.993Z",
   "last_checked_at": "2026-12-26T11:56:30.993Z",
   "record_count": 6,
   "inventory_scope": "complete-publisher-browse-opportunities",
-  "message": "Validated refresh retains 6 records",
-  "error": null,
-  "attribution": "Youth for Europe / Associazione Joint"
+  "message": "Collection failed; last-good data preserved",
+  "error": "Expected one native inventory configuration; found 0 on general page 1 (decoded HTML SHA-256 24f23e05164f9f7df26b5ade7ff7fa432859a20d3ca9a60bfe6fb1279e39d227)",
+  "attribution": "Youth for Europe / Associazione Joint",
+  "failure_stage": "parse"
 }
