@@ -1,14 +1,14 @@
 [
   {
-    "id": "485b2d3aa0229e9ef46bf646",
-    "title": "Ole Golubjatnikovi mälestusstipendium bakalaureuseõppe üliõpilastele meditsiinifüüsika ja -tehnika edendamiseks Eestis",
-    "url": "https://haldus.taltech.ee/sites/default/files/2026-11/Ole%20Golubjatnikovi%20BA%20ma%CC%88lestusstipendium%20_statuut%202026%20%281%29.pdf",
+    "id": "004e6fa621d7c72c08c3290f",
+    "title": "Mihkel Aitsami nimeline mälestusstipendium",
+    "url": "https://haldus.taltech.ee/sites/default/files/2026-02/M.Aitsami%20stipendium_stauut%20K26%20%281%29.pdf",
     "source": "ee-taltech",
-    "source_url": "https://taltech.ee/arengufond/stipendiumid/2026-sugis",
+    "source_url": "https://taltech.ee/arengufond/stipendiumid/2026-kevad",
     "published_at": null,
-    "summary": "Ole Golubjatnikovi mälestusstipendium bakalaureuseõppe üliõpilastele meditsiinifüüsika ja -tehnika edendamiseks Eestis (edaspidi stipendium) on ette nähtud toetama üliõpilast, kes plaanib asuda õppima Tallinna Tehnikaülikooli meditsiinitehnika ja -füüsika magistriõppekavale.",
+    "summary": "Mihkel Aitsami mälestusstipendiumi eesmärgiks on M. Aitsami elutööst lähtuvalt eelkõige toetada ja soodustada erivajadusega Tallinna Tehnikaülikooli üliõpilaste õppimist ülikooli tasemeõppes.",
     "tags": [
-      "STIPENDIUMID 2026 SÜGIS",
+      "stipendiumid 2026 kevad",
       "Erikonkurss"
     ],
     "location": null,
@@ -24,58 +24,18 @@
     ],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-11-20T00:44:36.586303Z",
-    "updated_at": "2026-11-20T00:44:36.586303Z",
-    "first_seen_at": "2026-11-20T00:44:36.586303Z",
-    "last_seen_at": "2026-12-27T22:33:39.195483Z",
-    "last_checked_at": "2026-12-27T22:33:39.195483Z",
+    "created_at": "2026-12-28T12:07:27.781482Z",
+    "updated_at": "2026-12-28T12:07:27.781482Z",
+    "first_seen_at": "2026-12-28T12:07:27.781482Z",
+    "last_seen_at": "2026-12-28T12:07:27.781482Z",
+    "last_checked_at": "2026-12-28T12:07:27.781482Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-award-html",
       "status": "classified",
       "evidence": [
-        "https://taltech.ee/arengufond/stipendiumid/2026-sugis#p13733289_0",
-        "https://haldus.taltech.ee/sites/default/files/2026-11/Ole%20Golubjatnikovi%20BA%20ma%CC%88lestusstipendium%20_statuut%202026%20%281%29.pdf"
-      ]
-    }
-  },
-  {
-    "id": "7aa7a0e7f7cf4b8502ee9a66",
-    "title": "Ole Golubjatnikovi mälestusstipendium magistriõppe üliõpilasele meditsiinitehnika ja -füüsika edendamiseks Eestis",
-    "url": "https://haldus.taltech.ee/sites/default/files/2026-11/Ole%20Golubjatnikovi%20MA%20ma%CC%88lestusstipendium%20_statuut%202026_0.pdf",
-    "source": "ee-taltech",
-    "source_url": "https://taltech.ee/arengufond/stipendiumid/2026-sugis",
-    "published_at": null,
-    "summary": "Ole Golubjatnikovi mälestusstipendium meditsiinitehnika ja -füüsika edendamiseks Eestis (edaspidi stipendium) on ette nähtud erialaseks arenguks meditsiinitehnika ja -füüsika magistriõppe tudengitele erialaseks enesetäiendamiseks ja vajalike oskuste omandamiseks suvekoolides, täienduskoolitustel, erialakursustel või konverentsidel.",
-    "tags": [
-      "STIPENDIUMID 2026 SÜGIS",
-      "Erikonkurss"
-    ],
-    "location": null,
-    "deadline": null,
-    "language": "et/en",
-    "category": "scholarships",
-    "categories": [
-      "scholarships"
-    ],
-    "kind": "opportunity",
-    "host_countries": [
-      "EE"
-    ],
-    "eligible_countries": [],
-    "publisher_country": "EE",
-    "created_at": "2026-11-10T23:35:54.967265Z",
-    "updated_at": "2026-11-10T23:35:54.967265Z",
-    "first_seen_at": "2026-11-10T23:35:54.967265Z",
-    "last_seen_at": "2026-12-27T22:33:39.195483Z",
-    "last_checked_at": "2026-12-27T22:33:39.195483Z",
-    "status": "unknown",
-    "classification": {
-      "method": "publisher-award-html",
-      "status": "classified",
-      "evidence": [
-        "https://taltech.ee/arengufond/stipendiumid/2026-sugis#p13733289_1",
-        "https://haldus.taltech.ee/sites/default/files/2026-11/Ole%20Golubjatnikovi%20MA%20ma%CC%88lestusstipendium%20_statuut%202026_0.pdf"
+        "https://taltech.ee/arengufond/stipendiumid/2026-kevad#p11257491_0",
+        "https://haldus.taltech.ee/sites/default/files/2026-02/M.Aitsami%20stipendium_stauut%20K26%20%281%29.pdf"
       ]
     }
   },
@@ -107,8 +67,8 @@
     "created_at": "2026-10-08T18:15:09.935Z",
     "updated_at": "2026-10-08T18:15:09.935Z",
     "first_seen_at": "2026-10-08T18:15:09.935Z",
-    "last_seen_at": "2026-12-27T22:33:39.195483Z",
-    "last_checked_at": "2026-12-27T22:33:39.195483Z",
+    "last_seen_at": "2026-12-28T12:07:27.781482Z",
+    "last_checked_at": "2026-12-28T12:07:27.781482Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-award-html",
@@ -148,8 +108,8 @@
     "created_at": "2026-10-08T18:15:09.935Z",
     "updated_at": "2026-10-08T18:15:09.935Z",
     "first_seen_at": "2026-10-08T18:15:09.935Z",
-    "last_seen_at": "2026-12-27T22:33:39.195483Z",
-    "last_checked_at": "2026-12-27T22:33:39.195483Z",
+    "last_seen_at": "2026-12-28T12:07:27.781482Z",
+    "last_checked_at": "2026-12-28T12:07:27.781482Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-award-html",
@@ -189,8 +149,8 @@
     "created_at": "2026-10-08T18:15:09.935Z",
     "updated_at": "2026-10-08T18:15:09.935Z",
     "first_seen_at": "2026-10-08T18:15:09.935Z",
-    "last_seen_at": "2026-12-27T22:33:39.195483Z",
-    "last_checked_at": "2026-12-27T22:33:39.195483Z",
+    "last_seen_at": "2026-12-28T12:07:27.781482Z",
+    "last_checked_at": "2026-12-28T12:07:27.781482Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-award-html",
@@ -231,8 +191,8 @@
     "created_at": "2026-10-08T18:15:09.935Z",
     "updated_at": "2026-10-08T18:15:09.935Z",
     "first_seen_at": "2026-10-08T18:15:09.935Z",
-    "last_seen_at": "2026-12-27T22:33:39.195483Z",
-    "last_checked_at": "2026-12-27T22:33:39.195483Z",
+    "last_seen_at": "2026-12-28T12:07:27.781482Z",
+    "last_checked_at": "2026-12-28T12:07:27.781482Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-award-html",
@@ -271,8 +231,8 @@
     "created_at": "2026-10-08T18:15:09.935Z",
     "updated_at": "2026-10-08T18:15:09.935Z",
     "first_seen_at": "2026-10-08T18:15:09.935Z",
-    "last_seen_at": "2026-12-27T22:33:39.195483Z",
-    "last_checked_at": "2026-12-27T22:33:39.195483Z",
+    "last_seen_at": "2026-12-28T12:07:27.781482Z",
+    "last_checked_at": "2026-12-28T12:07:27.781482Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-award-html",
@@ -312,8 +272,8 @@
     "created_at": "2026-10-08T18:15:09.935Z",
     "updated_at": "2026-10-08T18:15:09.935Z",
     "first_seen_at": "2026-10-08T18:15:09.935Z",
-    "last_seen_at": "2026-12-27T22:33:39.195483Z",
-    "last_checked_at": "2026-12-27T22:33:39.195483Z",
+    "last_seen_at": "2026-12-28T12:07:27.781482Z",
+    "last_checked_at": "2026-12-28T12:07:27.781482Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-award-html",
@@ -353,8 +313,8 @@
     "created_at": "2026-10-08T18:15:09.935Z",
     "updated_at": "2026-10-08T18:15:09.935Z",
     "first_seen_at": "2026-10-08T18:15:09.935Z",
-    "last_seen_at": "2026-12-27T22:33:39.195483Z",
-    "last_checked_at": "2026-12-27T22:33:39.195483Z",
+    "last_seen_at": "2026-12-28T12:07:27.781482Z",
+    "last_checked_at": "2026-12-28T12:07:27.781482Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-award-html",

@@ -1,17 +1,27 @@
 {
   "display_name": "TalTech Development Fund",
   "source": "ee-taltech",
-  "source_url": "https://taltech.ee/arengufond/stipendiumid/2026-sugis",
+  "source_url": "https://taltech.ee/arengufond",
   "website_url": "https://taltech.ee/en/scholarships",
   "language": "et/en",
   "publisher_country": "EE",
   "publisher_type": "university",
+  "attribution": "Tallinn University of Technology Development Fund",
   "status": "success",
-  "last_attempt_at": "2026-12-27T22:33:39.195483Z",
-  "last_success_at": "2026-12-27T22:33:39.195483Z",
-  "last_checked_at": "2026-12-27T22:33:39.195483Z",
-  "record_count": 9,
-  "message": "Collected and validated 9 records",
+  "state": "success",
+  "last_attempt_at": "2026-12-28T12:03:38.685379+00:00",
+  "last_success_at": "2026-12-28T12:03:38.685379+00:00",
+  "last_checked_at": "2026-12-28T12:03:38.685379+00:00",
+  "record_count": 8,
+  "message": "Checked 348 awards, retained 8",
   "error": null,
-  "attribution": "Tallinn University of Technology Development Fund"
+  "timing": {
+    "retry_at": 1798459659.8921912,
+    "strikes": 0,
+    "physical_gap": 12.2,
+    "inventory_gap": 30,
+    "inventory_at": 1798459647.6921911,
+    "quota_interval": null,
+    "quota_until": 0
+  }
 }
