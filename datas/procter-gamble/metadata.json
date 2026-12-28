@@ -6,10 +6,20 @@
   "publisher_country": "US",
   "attribution": "Procter & Gamble official early-career listings",
   "status": "success",
-  "last_attempt_at": "2026-12-27T21:03:21.922Z",
-  "last_success_at": "2026-12-27T21:03:21.922Z",
-  "last_checked_at": "2026-12-27T21:03:21.922Z",
-  "record_count": 44,
-  "message": "Validated complete US early-career inventory retains 44 opportunities",
-  "error": null
+  "state": "success",
+  "last_attempt_at": "2026-12-28T12:23:50.622Z",
+  "last_checked_at": "2026-12-28T13:10:19.709Z",
+  "last_success_at": "2026-12-28T12:23:50.622Z",
+  "record_count": 134,
+  "message": "Complete US inventory retains 134 opportunities",
+  "error": null,
+  "timing": {
+    "retry_at": 1798463429.076595,
+    "strikes": 0,
+    "physical_gap": 12.2,
+    "inventory_gap": 30,
+    "inventory_at": 1798463416.876595,
+    "quota_interval": null,
+    "quota_until": 0
+  }
 }
