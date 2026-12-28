@@ -6,7 +6,7 @@
     "source": "us-nasa-internships",
     "source_url": "https://www.nasa.gov/learning-resources/internship-programs/",
     "published_at": "2023-01-23T16:57:52.000Z",
-    "summary": "",
+    "summary": "NASA offers paid internships for U.S. citizens. OSTEM students work on short-term projects and apply via NASA STEM Gateway (GPA 3.0). Pathways prepares students for federal careers and accepts applications via USA Jobs (GPA 2.9). OSTEM deadlines: Summer 2027 by March 1, 2027 at 11:59 p.m. EST; Fall 2027 by May 24, 2027 at 11:59 p.m. EST. Pathways dates and positions will be announced.",
     "tags": [
       "programme-overview"
     ],
@@ -19,20 +19,23 @@
     ],
     "kind": "programme-overview",
     "host_countries": [],
-    "eligible_countries": [],
+    "eligible_countries": [
+      "US"
+    ],
     "publisher_country": "US",
-    "created_at": "2026-10-08T09:14:00.354Z",
-    "updated_at": "2026-10-08T09:14:00.354Z",
-    "first_seen_at": "2026-10-08T09:14:00.354Z",
-    "last_seen_at": "2026-12-27T13:02:22.329Z",
-    "last_checked_at": "2026-12-27T13:02:22.329Z",
     "status": "unknown",
     "classification": {
       "method": "editorial-review",
       "status": "classified",
       "evidence": [
-        "https://www.nasa.gov/learning-resources/internship-programs/"
+        "https://www.nasa.gov/learning-resources/internship-programs/",
+        "https://www.nasa.gov/careers/pathways/"
       ]
-    }
+    },
+    "created_at": "2026-10-08T09:14:00.354Z",
+    "first_seen_at": "2026-10-08T09:14:00.354Z",
+    "updated_at": "2026-12-28T10:53:23.809Z",
+    "last_seen_at": "2026-12-28T10:53:23.809Z",
+    "last_checked_at": "2026-12-28T10:53:23.809Z"
   }
 ]
