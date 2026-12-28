@@ -2,14 +2,24 @@
   "source": "us-ford",
   "display_name": "Ford US early-career vacancies",
   "source_url": "https://www.careers.ford.com/en/search-jobs?k=intern",
-  "website_url": "https://www.careers.ford.com/en/students",
+  "website_url": "https://www.careers.ford.com/en/students-graduates",
   "publisher_country": "US",
   "attribution": "Ford official student and early-career job listings",
   "status": "success",
-  "last_attempt_at": "2026-12-27T23:11:06.989Z",
-  "last_success_at": "2026-12-27T23:11:06.989Z",
-  "last_checked_at": "2026-12-27T23:11:06.989Z",
+  "state": "success",
+  "last_attempt_at": "2026-12-28T12:05:02.171Z",
+  "last_success_at": "2026-12-28T12:05:02.171Z",
+  "last_checked_at": "2026-12-28T12:05:02.171Z",
   "record_count": 1,
-  "message": "Validated US youth records from complete intern-keyword inventory retain 1 vacancies",
-  "error": null
+  "message": "Complete Ford search retained 1 US vacancies",
+  "error": null,
+  "timing": {
+    "retry_at": 1798459513.8085387,
+    "strikes": 0,
+    "physical_gap": 12.2,
+    "inventory_gap": 30,
+    "inventory_at": 1798459531.6085386,
+    "quota_interval": null,
+    "quota_until": 0
+  }
 }
