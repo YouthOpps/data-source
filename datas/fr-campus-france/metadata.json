@@ -7,12 +7,22 @@
   "language": "und",
   "publisher_country": "FR",
   "publisher_type": "public-institution",
+  "attribution": "Source: CampusBourses / Campus France",
+  "state": "success",
   "status": "success",
-  "last_attempt_at": "2026-12-27T19:05:40.375Z",
-  "last_success_at": "2026-12-27T19:05:40.375Z",
-  "last_checked_at": "2026-12-27T19:08:31.320Z",
-  "record_count": 378,
-  "message": "Validated refresh retains 378 CampusBourses financial-support programme records",
+  "last_attempt_at": "2026-12-28T11:38:58.937Z",
+  "last_success_at": "2026-12-28T11:41:05.131Z",
+  "last_checked_at": "2026-12-28T11:41:05.131Z",
+  "record_count": 30,
+  "message": "Validated 30 CampusBourses programmes",
   "error": null,
-  "attribution": "Source: CampusBourses / Campus France"
+  "timing": {
+    "retry_at": 1798458076.8517425,
+    "strikes": 0,
+    "physical_gap": 12.2,
+    "inventory_gap": 30,
+    "inventory_at": 1798458064.6517425,
+    "quota_interval": null,
+    "quota_until": 0
+  }
 }
