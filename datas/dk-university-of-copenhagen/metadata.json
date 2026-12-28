@@ -6,12 +6,22 @@
   "language": "en",
   "publisher_country": "DK",
   "publisher_type": "university",
+  "attribution": "University of Copenhagen",
+  "state": "success",
   "status": "success",
-  "last_attempt_at": "2026-12-27T13:56:41.088Z",
-  "last_success_at": "2026-12-27T13:56:41.088Z",
-  "last_checked_at": "2026-12-27T13:56:41.088Z",
+  "last_attempt_at": "2026-12-28T11:47:59.464Z",
+  "last_success_at": "2026-12-28T11:47:59.464Z",
+  "last_checked_at": "2026-12-28T11:47:59.464Z",
   "record_count": 21,
-  "message": "Validated refresh retains 21 records",
+  "message": "Complete refresh retains 21 records",
   "error": null,
-  "attribution": "University of Copenhagen"
+  "timing": {
+    "retry_at": 1798458490.3369849,
+    "strikes": 0,
+    "physical_gap": 12.2,
+    "inventory_gap": 30,
+    "inventory_at": 1798458478.1369848,
+    "quota_interval": null,
+    "quota_until": 0
+  }
 }
