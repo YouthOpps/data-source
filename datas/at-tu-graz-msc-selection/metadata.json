@@ -7,12 +7,22 @@
   "publisher_country": "AT",
   "publisher_type": "university",
   "attribution": "Graz University of Technology",
-  "status": "success",
-  "last_attempt_at": "2026-12-27T23:20:04.062295Z",
+  "status": "fail",
+  "state": "failed",
+  "last_attempt_at": "2026-12-28T10:44:48.046416Z",
   "last_success_at": "2026-12-27T23:20:04.062295Z",
   "last_checked_at": "2026-12-27T23:21:23.220388Z",
   "record_count": 1,
-  "message": "Collected and validated 1 current TU Graz MSc selection records",
-  "failure_stage": null,
-  "error": null
+  "message": "/robots.txt: RemoteDisconnected",
+  "failure_stage": "collection",
+  "error": "/robots.txt: RemoteDisconnected",
+  "timing": {
+    "retry_at": 1798454713.9929004,
+    "strikes": 0,
+    "physical_gap": 12.2,
+    "inventory_gap": 30,
+    "inventory_at": 0,
+    "quota_interval": null,
+    "quota_until": 0
+  }
 }
