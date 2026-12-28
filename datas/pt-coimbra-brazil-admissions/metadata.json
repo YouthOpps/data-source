@@ -7,12 +7,22 @@
   "publisher_country": "PT",
   "publisher_type": "university",
   "attribution": "University of Coimbra",
+  "state": "success",
   "status": "success",
-  "last_attempt_at": "2026-12-27T23:17:12.760209Z",
-  "last_success_at": "2026-12-27T23:17:12.760209Z",
-  "last_checked_at": "2026-12-27T23:19:12.813502Z",
-  "record_count": 4,
-  "message": "Collected and validated 4 current Coimbra undergraduate admissions records",
+  "last_attempt_at": "2026-12-28T10:56:01.149082+00:00",
+  "last_success_at": "2026-12-28T10:56:01.149082+00:00",
+  "last_checked_at": "2026-12-28T10:56:16.286534+00:00",
+  "timing": {
+    "retry_at": 1798455386.9635,
+    "strikes": 0,
+    "physical_gap": 12.2,
+    "inventory_gap": 30,
+    "inventory_at": 1798455404.7635,
+    "quota_interval": null,
+    "quota_until": 0
+  },
   "failure_stage": null,
-  "error": null
+  "error": null,
+  "message": "Collected 4 current undergraduate rounds",
+  "record_count": 4
 }
