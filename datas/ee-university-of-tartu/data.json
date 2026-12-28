@@ -1,6 +1,5 @@
 [
   {
-    "id": "034848a55bc35b4333824b6b",
     "title": "Exchange studies: Mayor University",
     "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-0336477e-18f3-40c9-8bbc-ef47a81df682",
     "source": "ee-university-of-tartu",
@@ -24,11 +23,6 @@
     ],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-12-19T15:24:06.595Z",
-    "updated_at": "2026-12-19T15:24:06.595Z",
-    "first_seen_at": "2026-12-19T15:24:06.595Z",
-    "last_seen_at": "2026-12-27T17:58:49.844Z",
-    "last_checked_at": "2026-12-27T17:58:49.844Z",
     "status": "open",
     "classification": {
       "method": "tartu-current-call-and-dated-partner",
@@ -37,10 +31,15 @@
         "https://ut.ee/en/open-calls",
         "https://ut.ee/en/competitions-ut-partner-universities#accordion-0336477e-18f3-40c9-8bbc-ef47a81df682"
       ]
-    }
+    },
+    "id": "034848a55bc35b4333824b6b",
+    "last_checked_at": "2026-12-28T12:33:55.204Z",
+    "last_seen_at": "2026-12-28T12:33:55.204Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "created_at": "2026-12-19T15:24:06.595Z"
   },
   {
-    "id": "326cea161b30fbedec4eb36f",
     "title": "Upcoming exchange round: Utrecht Network Young Researcher's Grant",
     "url": "https://ut.ee/en/node/115099",
     "source": "ee-university-of-tartu",
@@ -62,11 +61,6 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-11-30T12:14:10.733Z",
-    "updated_at": "2026-11-30T12:14:10.733Z",
-    "first_seen_at": "2026-11-30T12:14:10.733Z",
-    "last_seen_at": "2026-12-27T17:58:49.844Z",
-    "last_checked_at": "2026-12-27T17:58:49.844Z",
     "status": "unknown",
     "classification": {
       "method": "tartu-announced-application-round",
@@ -75,10 +69,15 @@
         "https://ut.ee/en/open-calls",
         "https://ut.ee/en/node/115099"
       ]
-    }
+    },
+    "id": "326cea161b30fbedec4eb36f",
+    "last_checked_at": "2026-12-28T12:33:55.204Z",
+    "last_seen_at": "2026-12-28T12:33:55.204Z",
+    "updated_at": "2026-11-30T12:14:10.733Z",
+    "first_seen_at": "2026-11-30T12:14:10.733Z",
+    "created_at": "2026-11-30T12:14:10.733Z"
   },
   {
-    "id": "3402e5206bb45a2bd2eff14b",
     "title": "Upcoming exchange round: Erasmus+ Programme studies at the partner university",
     "url": "https://ut.ee/en/node/112791",
     "source": "ee-university-of-tartu",
@@ -100,11 +99,6 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-11-30T12:14:10.733Z",
-    "updated_at": "2026-11-30T12:14:10.733Z",
-    "first_seen_at": "2026-11-30T12:14:10.733Z",
-    "last_seen_at": "2026-12-27T17:58:49.844Z",
-    "last_checked_at": "2026-12-27T17:58:49.844Z",
     "status": "unknown",
     "classification": {
       "method": "tartu-announced-application-round",
@@ -113,10 +107,15 @@
         "https://ut.ee/en/open-calls",
         "https://ut.ee/en/node/112791"
       ]
-    }
+    },
+    "id": "3402e5206bb45a2bd2eff14b",
+    "last_checked_at": "2026-12-28T12:33:55.204Z",
+    "last_seen_at": "2026-12-28T12:33:55.204Z",
+    "updated_at": "2026-11-30T12:14:10.733Z",
+    "first_seen_at": "2026-11-30T12:14:10.733Z",
+    "created_at": "2026-11-30T12:14:10.733Z"
   },
   {
-    "id": "3a09352c4c0c3b2f9cc1bb62",
     "title": "Exchange studies: Chung-Ang University",
     "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-f4ac1025-ccf7-42bb-9a36-f785d6749f8e",
     "source": "ee-university-of-tartu",
@@ -140,11 +139,6 @@
     ],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-12-19T15:24:06.595Z",
-    "updated_at": "2026-12-19T15:24:06.595Z",
-    "first_seen_at": "2026-12-19T15:24:06.595Z",
-    "last_seen_at": "2026-12-27T17:58:49.844Z",
-    "last_checked_at": "2026-12-27T17:58:49.844Z",
     "status": "open",
     "classification": {
       "method": "tartu-current-call-and-dated-partner",
@@ -153,10 +147,15 @@
         "https://ut.ee/en/open-calls",
         "https://ut.ee/en/competitions-ut-partner-universities#accordion-f4ac1025-ccf7-42bb-9a36-f785d6749f8e"
       ]
-    }
+    },
+    "id": "3a09352c4c0c3b2f9cc1bb62",
+    "last_checked_at": "2026-12-28T12:33:55.204Z",
+    "last_seen_at": "2026-12-28T12:33:55.204Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "created_at": "2026-12-19T15:24:06.595Z"
   },
   {
-    "id": "3e7aa154f3d771d245fb807c",
     "title": "Exchange studies: Salisbury University (SU)",
     "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-22bc23df-6bc4-4db5-b41b-9217853f8c5c",
     "source": "ee-university-of-tartu",
@@ -180,11 +179,6 @@
     ],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-12-19T15:24:06.595Z",
-    "updated_at": "2026-12-19T15:24:06.595Z",
-    "first_seen_at": "2026-12-19T15:24:06.595Z",
-    "last_seen_at": "2026-12-27T17:58:49.844Z",
-    "last_checked_at": "2026-12-27T17:58:49.844Z",
     "status": "open",
     "classification": {
       "method": "tartu-current-call-and-dated-partner",
@@ -193,10 +187,15 @@
         "https://ut.ee/en/open-calls",
         "https://ut.ee/en/competitions-ut-partner-universities#accordion-22bc23df-6bc4-4db5-b41b-9217853f8c5c"
       ]
-    }
+    },
+    "id": "3e7aa154f3d771d245fb807c",
+    "last_checked_at": "2026-12-28T12:33:55.204Z",
+    "last_seen_at": "2026-12-28T12:33:55.204Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "created_at": "2026-12-19T15:24:06.595Z"
   },
   {
-    "id": "4002bf11f4b55f01ea24c43f",
     "title": "Exchange studies: University of North Carolina at Greensboro (UNCG)",
     "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-52e1901c-cb23-43fb-b92e-a9b2c1dac4c7",
     "source": "ee-university-of-tartu",
@@ -220,11 +219,6 @@
     ],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-12-19T15:24:06.595Z",
-    "updated_at": "2026-12-19T15:24:06.595Z",
-    "first_seen_at": "2026-12-19T15:24:06.595Z",
-    "last_seen_at": "2026-12-27T17:58:49.844Z",
-    "last_checked_at": "2026-12-27T17:58:49.844Z",
     "status": "open",
     "classification": {
       "method": "tartu-current-call-and-dated-partner",
@@ -233,10 +227,15 @@
         "https://ut.ee/en/open-calls",
         "https://ut.ee/en/competitions-ut-partner-universities#accordion-52e1901c-cb23-43fb-b92e-a9b2c1dac4c7"
       ]
-    }
+    },
+    "id": "4002bf11f4b55f01ea24c43f",
+    "last_checked_at": "2026-12-28T12:33:55.204Z",
+    "last_seen_at": "2026-12-28T12:33:55.204Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "created_at": "2026-12-19T15:24:06.595Z"
   },
   {
-    "id": "44e0230b02c9689d0b91a26b",
     "title": "Exchange studies: Gakushuin University",
     "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-a71c29b3-1f82-4496-a7b6-069831cb817b",
     "source": "ee-university-of-tartu",
@@ -260,11 +259,6 @@
     ],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-12-19T15:24:06.595Z",
-    "updated_at": "2026-12-19T15:24:06.595Z",
-    "first_seen_at": "2026-12-19T15:24:06.595Z",
-    "last_seen_at": "2026-12-27T17:58:49.844Z",
-    "last_checked_at": "2026-12-27T17:58:49.844Z",
     "status": "open",
     "classification": {
       "method": "tartu-current-call-and-dated-partner",
@@ -273,10 +267,15 @@
         "https://ut.ee/en/open-calls",
         "https://ut.ee/en/competitions-ut-partner-universities#accordion-a71c29b3-1f82-4496-a7b6-069831cb817b"
       ]
-    }
+    },
+    "id": "44e0230b02c9689d0b91a26b",
+    "last_checked_at": "2026-12-28T12:33:55.204Z",
+    "last_seen_at": "2026-12-28T12:33:55.204Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "created_at": "2026-12-19T15:24:06.595Z"
   },
   {
-    "id": "453f3f319e176c342fff167f",
     "title": "Exchange studies: Pusan National University",
     "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-2ce6f715-6c98-4f56-bb75-34b972a8e63e",
     "source": "ee-university-of-tartu",
@@ -300,11 +299,6 @@
     ],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-12-19T15:24:06.595Z",
-    "updated_at": "2026-12-19T15:24:06.595Z",
-    "first_seen_at": "2026-12-19T15:24:06.595Z",
-    "last_seen_at": "2026-12-27T17:58:49.844Z",
-    "last_checked_at": "2026-12-27T17:58:49.844Z",
     "status": "open",
     "classification": {
       "method": "tartu-current-call-and-dated-partner",
@@ -313,10 +307,15 @@
         "https://ut.ee/en/open-calls",
         "https://ut.ee/en/competitions-ut-partner-universities#accordion-2ce6f715-6c98-4f56-bb75-34b972a8e63e"
       ]
-    }
+    },
+    "id": "453f3f319e176c342fff167f",
+    "last_checked_at": "2026-12-28T12:33:55.204Z",
+    "last_seen_at": "2026-12-28T12:33:55.204Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "created_at": "2026-12-19T15:24:06.595Z"
   },
   {
-    "id": "4ddf45f69be1a4ddbb66cd61",
     "title": "Exchange studies: University of Melbourne",
     "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-4b21fa6c-63bc-43b0-947a-a3f927b6d1d3",
     "source": "ee-university-of-tartu",
@@ -340,11 +339,6 @@
     ],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-12-19T15:24:06.595Z",
-    "updated_at": "2026-12-19T15:24:06.595Z",
-    "first_seen_at": "2026-12-19T15:24:06.595Z",
-    "last_seen_at": "2026-12-27T17:58:49.844Z",
-    "last_checked_at": "2026-12-27T17:58:49.844Z",
     "status": "open",
     "classification": {
       "method": "tartu-current-call-and-dated-partner",
@@ -353,10 +347,15 @@
         "https://ut.ee/en/open-calls",
         "https://ut.ee/en/competitions-ut-partner-universities#accordion-4b21fa6c-63bc-43b0-947a-a3f927b6d1d3"
       ]
-    }
+    },
+    "id": "4ddf45f69be1a4ddbb66cd61",
+    "last_checked_at": "2026-12-28T12:33:55.204Z",
+    "last_seen_at": "2026-12-28T12:33:55.204Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "created_at": "2026-12-19T15:24:06.595Z"
   },
   {
-    "id": "5f063b7cc4001725c8caa34a",
     "title": "Exchange round: ISEP Programme",
     "url": "https://ut.ee/en/isep",
     "source": "ee-university-of-tartu",
@@ -377,11 +376,6 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-11-30T12:14:10.733Z",
-    "updated_at": "2026-12-19T15:24:06.595Z",
-    "first_seen_at": "2026-11-30T12:14:10.733Z",
-    "last_seen_at": "2026-12-27T17:58:49.844Z",
-    "last_checked_at": "2026-12-27T17:58:49.844Z",
     "status": "open",
     "classification": {
       "method": "tartu-current-application-round",
@@ -390,10 +384,15 @@
         "https://ut.ee/en/open-calls",
         "https://ut.ee/en/isep"
       ]
-    }
+    },
+    "id": "5f063b7cc4001725c8caa34a",
+    "last_checked_at": "2026-12-28T12:33:55.204Z",
+    "last_seen_at": "2026-12-28T12:33:55.204Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-11-30T12:14:10.733Z",
+    "created_at": "2026-11-30T12:14:10.733Z"
   },
   {
-    "id": "5ffad098e221523fa90e3da4",
     "title": "Exchange studies: Kanagawa University",
     "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-8ee1b1b4-4a40-4351-afb2-924580c20402",
     "source": "ee-university-of-tartu",
@@ -417,11 +416,6 @@
     ],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-12-19T15:24:06.595Z",
-    "updated_at": "2026-12-19T15:24:06.595Z",
-    "first_seen_at": "2026-12-19T15:24:06.595Z",
-    "last_seen_at": "2026-12-27T17:58:49.844Z",
-    "last_checked_at": "2026-12-27T17:58:49.844Z",
     "status": "open",
     "classification": {
       "method": "tartu-current-call-and-dated-partner",
@@ -430,10 +424,15 @@
         "https://ut.ee/en/open-calls",
         "https://ut.ee/en/competitions-ut-partner-universities#accordion-8ee1b1b4-4a40-4351-afb2-924580c20402"
       ]
-    }
+    },
+    "id": "5ffad098e221523fa90e3da4",
+    "last_checked_at": "2026-12-28T12:33:55.204Z",
+    "last_seen_at": "2026-12-28T12:33:55.204Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "created_at": "2026-12-19T15:24:06.595Z"
   },
   {
-    "id": "6285c8003e5b853df2f060f4",
     "title": "Exchange studies: Hokkaido University",
     "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-fe4693b6-474a-4ff8-8a2c-27dbfca605e5",
     "source": "ee-university-of-tartu",
@@ -457,11 +456,6 @@
     ],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-12-19T15:24:06.595Z",
-    "updated_at": "2026-12-19T15:24:06.595Z",
-    "first_seen_at": "2026-12-19T15:24:06.595Z",
-    "last_seen_at": "2026-12-27T17:58:49.844Z",
-    "last_checked_at": "2026-12-27T17:58:49.844Z",
     "status": "open",
     "classification": {
       "method": "tartu-current-call-and-dated-partner",
@@ -470,10 +464,15 @@
         "https://ut.ee/en/open-calls",
         "https://ut.ee/en/competitions-ut-partner-universities#accordion-fe4693b6-474a-4ff8-8a2c-27dbfca605e5"
       ]
-    }
+    },
+    "id": "6285c8003e5b853df2f060f4",
+    "last_checked_at": "2026-12-28T12:33:55.204Z",
+    "last_seen_at": "2026-12-28T12:33:55.204Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "created_at": "2026-12-19T15:24:06.595Z"
   },
   {
-    "id": "7091e5d549921b4d722bc931",
     "title": "Exchange studies: National Autonomous University of Mexico",
     "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-1610e8f4-35ae-48eb-b752-e234a763cfba",
     "source": "ee-university-of-tartu",
@@ -497,11 +496,6 @@
     ],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-12-19T15:24:06.595Z",
-    "updated_at": "2026-12-19T15:24:06.595Z",
-    "first_seen_at": "2026-12-19T15:24:06.595Z",
-    "last_seen_at": "2026-12-27T17:58:49.844Z",
-    "last_checked_at": "2026-12-27T17:58:49.844Z",
     "status": "open",
     "classification": {
       "method": "tartu-current-call-and-dated-partner",
@@ -510,10 +504,15 @@
         "https://ut.ee/en/open-calls",
         "https://ut.ee/en/competitions-ut-partner-universities#accordion-1610e8f4-35ae-48eb-b752-e234a763cfba"
       ]
-    }
+    },
+    "id": "7091e5d549921b4d722bc931",
+    "last_checked_at": "2026-12-28T12:33:55.204Z",
+    "last_seen_at": "2026-12-28T12:33:55.204Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "created_at": "2026-12-19T15:24:06.595Z"
   },
   {
-    "id": "82dfc0aa4eaa9ee7902e64c8",
     "title": "Exchange studies: Waseda University",
     "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-6e9e626f-aa53-4ce9-909b-9b9312508c6d",
     "source": "ee-university-of-tartu",
@@ -537,11 +536,6 @@
     ],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-12-19T15:24:06.595Z",
-    "updated_at": "2026-12-19T15:24:06.595Z",
-    "first_seen_at": "2026-12-19T15:24:06.595Z",
-    "last_seen_at": "2026-12-27T17:58:49.844Z",
-    "last_checked_at": "2026-12-27T17:58:49.844Z",
     "status": "open",
     "classification": {
       "method": "tartu-current-call-and-dated-partner",
@@ -550,10 +544,15 @@
         "https://ut.ee/en/open-calls",
         "https://ut.ee/en/competitions-ut-partner-universities#accordion-6e9e626f-aa53-4ce9-909b-9b9312508c6d"
       ]
-    }
+    },
+    "id": "82dfc0aa4eaa9ee7902e64c8",
+    "last_checked_at": "2026-12-28T12:33:55.204Z",
+    "last_seen_at": "2026-12-28T12:33:55.204Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "created_at": "2026-12-19T15:24:06.595Z"
   },
   {
-    "id": "968f84349b8182822d7436a8",
     "title": "Exchange studies: International Christian University",
     "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-3badfe5b-d0a6-4ad3-92c4-14b3d0e26b22",
     "source": "ee-university-of-tartu",
@@ -577,11 +576,6 @@
     ],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-12-19T15:24:06.595Z",
-    "updated_at": "2026-12-19T15:24:06.595Z",
-    "first_seen_at": "2026-12-19T15:24:06.595Z",
-    "last_seen_at": "2026-12-27T17:58:49.844Z",
-    "last_checked_at": "2026-12-27T17:58:49.844Z",
     "status": "open",
     "classification": {
       "method": "tartu-current-call-and-dated-partner",
@@ -590,10 +584,15 @@
         "https://ut.ee/en/open-calls",
         "https://ut.ee/en/competitions-ut-partner-universities#accordion-3badfe5b-d0a6-4ad3-92c4-14b3d0e26b22"
       ]
-    }
+    },
+    "id": "968f84349b8182822d7436a8",
+    "last_checked_at": "2026-12-28T12:33:55.204Z",
+    "last_seen_at": "2026-12-28T12:33:55.204Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "created_at": "2026-12-19T15:24:06.595Z"
   },
   {
-    "id": "974908f116b8e11b08dedde8",
     "title": "Exchange studies: Sophia University",
     "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-3d7581a9-00f7-4ce6-8141-c0c2ab4be804",
     "source": "ee-university-of-tartu",
@@ -617,11 +616,6 @@
     ],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-12-19T15:24:06.595Z",
-    "updated_at": "2026-12-19T15:24:06.595Z",
-    "first_seen_at": "2026-12-19T15:24:06.595Z",
-    "last_seen_at": "2026-12-27T17:58:49.844Z",
-    "last_checked_at": "2026-12-27T17:58:49.844Z",
     "status": "open",
     "classification": {
       "method": "tartu-current-call-and-dated-partner",
@@ -630,10 +624,15 @@
         "https://ut.ee/en/open-calls",
         "https://ut.ee/en/competitions-ut-partner-universities#accordion-3d7581a9-00f7-4ce6-8141-c0c2ab4be804"
       ]
-    }
+    },
+    "id": "974908f116b8e11b08dedde8",
+    "last_checked_at": "2026-12-28T12:33:55.204Z",
+    "last_seen_at": "2026-12-28T12:33:55.204Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "created_at": "2026-12-19T15:24:06.595Z"
   },
   {
-    "id": "ab85760d38e51c29f1d127f3",
     "title": "Exchange studies: Kansai Gaidai University",
     "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-eede832e-7444-4c84-9bcb-6cf1907b8c71",
     "source": "ee-university-of-tartu",
@@ -657,11 +656,6 @@
     ],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-12-19T15:24:06.595Z",
-    "updated_at": "2026-12-19T15:24:06.595Z",
-    "first_seen_at": "2026-12-19T15:24:06.595Z",
-    "last_seen_at": "2026-12-27T17:58:49.844Z",
-    "last_checked_at": "2026-12-27T17:58:49.844Z",
     "status": "open",
     "classification": {
       "method": "tartu-current-call-and-dated-partner",
@@ -670,10 +664,15 @@
         "https://ut.ee/en/open-calls",
         "https://ut.ee/en/competitions-ut-partner-universities#accordion-eede832e-7444-4c84-9bcb-6cf1907b8c71"
       ]
-    }
+    },
+    "id": "ab85760d38e51c29f1d127f3",
+    "last_checked_at": "2026-12-28T12:33:55.204Z",
+    "last_seen_at": "2026-12-28T12:33:55.204Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "created_at": "2026-12-19T15:24:06.595Z"
   },
   {
-    "id": "b1edcdfc58ab082776b9a8ab",
     "title": "Exchange studies: West Virginia University (WVU)",
     "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-9a1c995c-1558-4c6f-a6c6-4f6773f97206",
     "source": "ee-university-of-tartu",
@@ -697,11 +696,6 @@
     ],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-12-19T15:24:06.595Z",
-    "updated_at": "2026-12-19T15:24:06.595Z",
-    "first_seen_at": "2026-12-19T15:24:06.595Z",
-    "last_seen_at": "2026-12-27T17:58:49.844Z",
-    "last_checked_at": "2026-12-27T17:58:49.844Z",
     "status": "open",
     "classification": {
       "method": "tartu-current-call-and-dated-partner",
@@ -710,10 +704,15 @@
         "https://ut.ee/en/open-calls",
         "https://ut.ee/en/competitions-ut-partner-universities#accordion-9a1c995c-1558-4c6f-a6c6-4f6773f97206"
       ]
-    }
+    },
+    "id": "b1edcdfc58ab082776b9a8ab",
+    "last_checked_at": "2026-12-28T12:33:55.204Z",
+    "last_seen_at": "2026-12-28T12:33:55.204Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "created_at": "2026-12-19T15:24:06.595Z"
   },
   {
-    "id": "b911e8a45dcdc29de5628466",
     "title": "Upcoming exchange round: Erasmus+ Programme BIPs of the ENLIGHT network",
     "url": "https://ut.ee/en/blended-mobility",
     "source": "ee-university-of-tartu",
@@ -735,11 +734,6 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-11-30T12:14:10.733Z",
-    "updated_at": "2026-11-30T12:14:10.733Z",
-    "first_seen_at": "2026-11-30T12:14:10.733Z",
-    "last_seen_at": "2026-12-27T17:58:49.844Z",
-    "last_checked_at": "2026-12-27T17:58:49.844Z",
     "status": "unknown",
     "classification": {
       "method": "tartu-announced-application-round",
@@ -748,10 +742,15 @@
         "https://ut.ee/en/open-calls",
         "https://ut.ee/en/blended-mobility"
       ]
-    }
+    },
+    "id": "b911e8a45dcdc29de5628466",
+    "last_checked_at": "2026-12-28T12:33:55.204Z",
+    "last_seen_at": "2026-12-28T12:33:55.204Z",
+    "updated_at": "2026-11-30T12:14:10.733Z",
+    "first_seen_at": "2026-11-30T12:14:10.733Z",
+    "created_at": "2026-11-30T12:14:10.733Z"
   },
   {
-    "id": "cc7412932136a81877a51869",
     "title": "Exchange studies: Tbilisi State University",
     "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-b5ea22a8-1cc5-4ea4-b388-37b393882d67",
     "source": "ee-university-of-tartu",
@@ -775,11 +774,6 @@
     ],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-12-19T15:24:06.595Z",
-    "updated_at": "2026-12-19T15:24:06.595Z",
-    "first_seen_at": "2026-12-19T15:24:06.595Z",
-    "last_seen_at": "2026-12-27T17:58:49.844Z",
-    "last_checked_at": "2026-12-27T17:58:49.844Z",
     "status": "open",
     "classification": {
       "method": "tartu-current-call-and-dated-partner",
@@ -788,10 +782,15 @@
         "https://ut.ee/en/open-calls",
         "https://ut.ee/en/competitions-ut-partner-universities#accordion-b5ea22a8-1cc5-4ea4-b388-37b393882d67"
       ]
-    }
+    },
+    "id": "cc7412932136a81877a51869",
+    "last_checked_at": "2026-12-28T12:33:55.204Z",
+    "last_seen_at": "2026-12-28T12:33:55.204Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "created_at": "2026-12-19T15:24:06.595Z"
   },
   {
-    "id": "d3bb57c08b8219e7740e9edf",
     "title": "Exchange round: AEN , REARI-RJ and MAUI Programme",
     "url": "https://ut.ee/en/aen",
     "source": "ee-university-of-tartu",
@@ -812,11 +811,6 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-11-30T12:14:10.733Z",
-    "updated_at": "2026-12-19T15:24:06.595Z",
-    "first_seen_at": "2026-11-30T12:14:10.733Z",
-    "last_seen_at": "2026-12-27T17:58:49.844Z",
-    "last_checked_at": "2026-12-27T17:58:49.844Z",
     "status": "open",
     "classification": {
       "method": "tartu-current-application-round",
@@ -827,10 +821,15 @@
         "https://ut.ee/en/brazil-rearirj",
         "https://ut.ee/en/maui-1"
       ]
-    }
+    },
+    "id": "d3bb57c08b8219e7740e9edf",
+    "last_checked_at": "2026-12-28T12:33:55.204Z",
+    "last_seen_at": "2026-12-28T12:33:55.204Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-11-30T12:14:10.733Z",
+    "created_at": "2026-11-30T12:14:10.733Z"
   },
   {
-    "id": "db1ff89562dfc3938a94ad1e",
     "title": "Upcoming exchange round: Erasmus+ Programme traineeship abroad",
     "url": "https://ut.ee/en/content/erasmus-traineeship-grant",
     "source": "ee-university-of-tartu",
@@ -852,11 +851,6 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-11-30T12:14:10.733Z",
-    "updated_at": "2026-11-30T12:14:10.733Z",
-    "first_seen_at": "2026-11-30T12:14:10.733Z",
-    "last_seen_at": "2026-12-27T17:58:49.844Z",
-    "last_checked_at": "2026-12-27T17:58:49.844Z",
     "status": "unknown",
     "classification": {
       "method": "tartu-announced-application-round",
@@ -865,10 +859,15 @@
         "https://ut.ee/en/open-calls",
         "https://ut.ee/en/content/erasmus-traineeship-grant"
       ]
-    }
+    },
+    "id": "db1ff89562dfc3938a94ad1e",
+    "last_checked_at": "2026-12-28T12:33:55.204Z",
+    "last_seen_at": "2026-12-28T12:33:55.204Z",
+    "updated_at": "2026-11-30T12:14:10.733Z",
+    "first_seen_at": "2026-11-30T12:14:10.733Z",
+    "created_at": "2026-11-30T12:14:10.733Z"
   },
   {
-    "id": "e83a0fca5e6491b38650ba57",
     "title": "Exchange studies: Dongguk University",
     "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-164379b5-edaf-42ca-9d3e-3f8c9e5fb869",
     "source": "ee-university-of-tartu",
@@ -892,11 +891,6 @@
     ],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-12-19T15:24:06.595Z",
-    "updated_at": "2026-12-19T15:24:06.595Z",
-    "first_seen_at": "2026-12-19T15:24:06.595Z",
-    "last_seen_at": "2026-12-27T17:58:49.844Z",
-    "last_checked_at": "2026-12-27T17:58:49.844Z",
     "status": "open",
     "classification": {
       "method": "tartu-current-call-and-dated-partner",
@@ -905,10 +899,15 @@
         "https://ut.ee/en/open-calls",
         "https://ut.ee/en/competitions-ut-partner-universities#accordion-164379b5-edaf-42ca-9d3e-3f8c9e5fb869"
       ]
-    }
+    },
+    "id": "e83a0fca5e6491b38650ba57",
+    "last_checked_at": "2026-12-28T12:33:55.204Z",
+    "last_seen_at": "2026-12-28T12:33:55.204Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "created_at": "2026-12-19T15:24:06.595Z"
   },
   {
-    "id": "f1bed3b2723b567258d3aebf",
     "title": "Exchange studies: Soongsil University",
     "url": "https://ut.ee/en/competitions-ut-partner-universities#accordion-2027f5ae-c492-43b9-8520-788fce4b3fde",
     "source": "ee-university-of-tartu",
@@ -932,11 +931,6 @@
     ],
     "eligible_countries": [],
     "publisher_country": "EE",
-    "created_at": "2026-12-19T15:24:06.595Z",
-    "updated_at": "2026-12-19T15:24:06.595Z",
-    "first_seen_at": "2026-12-19T15:24:06.595Z",
-    "last_seen_at": "2026-12-27T17:58:49.844Z",
-    "last_checked_at": "2026-12-27T17:58:49.844Z",
     "status": "open",
     "classification": {
       "method": "tartu-current-call-and-dated-partner",
@@ -945,6 +939,12 @@
         "https://ut.ee/en/open-calls",
         "https://ut.ee/en/competitions-ut-partner-universities#accordion-2027f5ae-c492-43b9-8520-788fce4b3fde"
       ]
-    }
+    },
+    "id": "f1bed3b2723b567258d3aebf",
+    "last_checked_at": "2026-12-28T12:33:55.204Z",
+    "last_seen_at": "2026-12-28T12:33:55.204Z",
+    "updated_at": "2026-12-19T15:24:06.595Z",
+    "first_seen_at": "2026-12-19T15:24:06.595Z",
+    "created_at": "2026-12-19T15:24:06.595Z"
   }
 ]

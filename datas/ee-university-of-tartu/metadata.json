@@ -6,12 +6,22 @@
   "language": "en",
   "publisher_country": "EE",
   "publisher_type": "university",
+  "attribution": "University of Tartu",
+  "state": "success",
   "status": "success",
-  "last_attempt_at": "2026-12-27T17:58:49.844Z",
-  "last_success_at": "2026-12-27T17:58:49.844Z",
-  "last_checked_at": "2026-12-27T17:58:49.844Z",
+  "last_attempt_at": "2026-12-28T12:33:56.938Z",
+  "last_success_at": "2026-12-28T12:33:56.938Z",
+  "last_checked_at": "2026-12-28T12:33:56.938Z",
+  "message": "Collected 24 mobility opportunities",
+  "timing": {
+    "retry_at": 1798461247.1355665,
+    "strikes": 0,
+    "physical_gap": 12.2,
+    "inventory_gap": 30,
+    "inventory_at": 1798461180.5260665,
+    "quota_interval": null,
+    "quota_until": 0
+  },
   "record_count": 24,
-  "message": "Validated refresh retains 24 records",
-  "error": null,
-  "attribution": "University of Tartu"
+  "error": null
 }
