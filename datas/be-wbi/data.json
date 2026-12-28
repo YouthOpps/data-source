@@ -1,6 +1,5 @@
 [
   {
-    "id": "07e7877a14e70406d19891c4",
     "title": "Obtenir une bourse dans le cadre du projet pilote entre WBI et le Centre international de Recherche sur le Cancer (CIRC)",
     "url": "https://www.wbi.be/fr/aide-service/obtenir-bourse-cadre-du-projet-pilote-entre-wbi-centre-international-recherche-cancer",
     "source": "be-wbi",
@@ -19,11 +18,6 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "BE",
-    "created_at": "2026-10-09T01:23:05.620Z",
-    "updated_at": "2026-11-17T08:36:22.712Z",
-    "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-27T14:30:48.995Z",
-    "last_checked_at": "2026-12-27T14:37:19.977Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -32,10 +26,16 @@
         "Wallonie-Bruxelles International (WBI) – www.wbi.be",
         "Publisher article node 24604"
       ]
-    }
+    },
+    "id": "07e7877a14e70406d19891c4",
+    "summary_language": "en",
+    "created_at": "2026-10-09T01:23:05.620Z",
+    "first_seen_at": "2026-10-09T01:23:05.620Z",
+    "updated_at": "2026-12-28T09:38:25.975Z",
+    "last_seen_at": "2026-12-28T09:38:25.975Z",
+    "last_checked_at": "2026-12-28T09:44:23.681Z"
   },
   {
-    "id": "0f87df4b1618390240b45932",
     "title": "Obtenir une bourse dans le cadre d'un projet de recherche à l'international - Excellence WORLD — Doctoral research",
     "url": "https://www.wbi.be/fr/WBI-World",
     "source": "be-wbi",
@@ -54,11 +54,6 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "BE",
-    "created_at": "2026-10-09T01:23:05.620Z",
-    "updated_at": "2026-11-17T08:36:22.712Z",
-    "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-27T14:30:48.995Z",
-    "last_checked_at": "2026-12-27T14:37:19.977Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -67,10 +62,16 @@
         "Wallonie-Bruxelles International (WBI) – www.wbi.be",
         "Publisher article node 665"
       ]
-    }
+    },
+    "id": "0f87df4b1618390240b45932",
+    "summary_language": "en",
+    "created_at": "2026-10-09T01:23:05.620Z",
+    "first_seen_at": "2026-10-09T01:23:05.620Z",
+    "updated_at": "2026-12-28T09:38:25.975Z",
+    "last_seen_at": "2026-12-28T09:38:25.975Z",
+    "last_checked_at": "2026-12-28T09:44:23.681Z"
   },
   {
-    "id": "1e66f76d7e0d65609b2a1574",
     "title": "Obtenir une bourse dans le cadre d'un projet de recherche à l'international - Excellence WORLD — Short research stay",
     "url": "https://www.wbi.be/fr/WBI-World",
     "source": "be-wbi",
@@ -89,11 +90,6 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "BE",
-    "created_at": "2026-10-09T01:23:05.620Z",
-    "updated_at": "2026-11-17T08:36:22.712Z",
-    "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-27T14:30:48.995Z",
-    "last_checked_at": "2026-12-27T14:37:19.977Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -102,10 +98,16 @@
         "Wallonie-Bruxelles International (WBI) – www.wbi.be",
         "Publisher article node 665"
       ]
-    }
+    },
+    "id": "1e66f76d7e0d65609b2a1574",
+    "summary_language": "en",
+    "created_at": "2026-10-09T01:23:05.620Z",
+    "first_seen_at": "2026-10-09T01:23:05.620Z",
+    "updated_at": "2026-12-28T09:38:25.975Z",
+    "last_seen_at": "2026-12-28T09:38:25.975Z",
+    "last_checked_at": "2026-12-28T09:44:23.681Z"
   },
   {
-    "id": "276901a9e224f79300cda6bb",
     "title": "Bénéficier d'un soutien pour les frais de mobilité lors d’une manifestation en Allemagne, France, Grand-Duché de Luxembourg et Pays-Bas",
     "url": "https://www.wbi.be/fr/aide-service/beneficier-dun-soutien-frais-mobilite-lors-dune-manifestation-allemagne-france-grand",
     "source": "be-wbi",
@@ -124,11 +126,6 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "BE",
-    "created_at": "2026-10-09T01:23:05.620Z",
-    "updated_at": "2026-11-17T08:36:22.712Z",
-    "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-27T14:30:48.995Z",
-    "last_checked_at": "2026-12-27T14:37:19.977Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -137,10 +134,16 @@
         "Wallonie-Bruxelles International (WBI) – www.wbi.be",
         "Publisher article node 8277"
       ]
-    }
+    },
+    "id": "276901a9e224f79300cda6bb",
+    "summary_language": "en",
+    "created_at": "2026-10-09T01:23:05.620Z",
+    "first_seen_at": "2026-10-09T01:23:05.620Z",
+    "updated_at": "2026-12-28T09:38:25.975Z",
+    "last_seen_at": "2026-12-28T09:38:25.975Z",
+    "last_checked_at": "2026-12-28T09:44:23.681Z"
   },
   {
-    "id": "2882e944b79b864c73f5b86f",
     "title": "Bénéficier du Fonds de mobilité WBI — Incoming",
     "url": "https://www.wbi.be/fr/aide-service/beneficier-du-fonds-mobilite-wbi",
     "source": "be-wbi",
@@ -161,11 +164,6 @@
     ],
     "eligible_countries": [],
     "publisher_country": "BE",
-    "created_at": "2026-10-09T01:23:05.620Z",
-    "updated_at": "2026-11-17T08:36:22.712Z",
-    "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-27T14:30:48.995Z",
-    "last_checked_at": "2026-12-27T14:37:19.977Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -174,10 +172,16 @@
         "Wallonie-Bruxelles International (WBI) – www.wbi.be",
         "Publisher article node 5214"
       ]
-    }
+    },
+    "id": "2882e944b79b864c73f5b86f",
+    "summary_language": "en",
+    "created_at": "2026-10-09T01:23:05.620Z",
+    "first_seen_at": "2026-10-09T01:23:05.620Z",
+    "updated_at": "2026-12-28T09:38:25.975Z",
+    "last_seen_at": "2026-12-28T09:38:25.975Z",
+    "last_checked_at": "2026-12-28T09:44:23.681Z"
   },
   {
-    "id": "2b23523752f4e49aa6db47b2",
     "title": "Offre de bourse | Devenez auxiliaire de conversation en langue française à l'étranger",
     "url": "https://www.wbi.be/fr/actualites/offre-bourse-devenez-auxiliaire-conversation-langue-francaise-letranger",
     "source": "be-wbi",
@@ -196,11 +200,6 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "BE",
-    "created_at": "2026-11-20T16:09:25.049Z",
-    "updated_at": "2026-11-20T16:09:25.049Z",
-    "first_seen_at": "2026-11-20T16:09:25.049Z",
-    "last_seen_at": "2026-12-27T14:30:48.995Z",
-    "last_checked_at": "2026-12-27T14:37:19.977Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -209,10 +208,16 @@
         "Wallonie-Bruxelles International (WBI) – www.wbi.be",
         "Publisher article node 24575"
       ]
-    }
+    },
+    "id": "2b23523752f4e49aa6db47b2",
+    "summary_language": "en",
+    "created_at": "2026-11-20T16:09:25.049Z",
+    "first_seen_at": "2026-11-20T16:09:25.049Z",
+    "updated_at": "2026-12-28T09:38:25.975Z",
+    "last_seen_at": "2026-12-28T09:38:25.975Z",
+    "last_checked_at": "2026-12-28T09:44:23.681Z"
   },
   {
-    "id": "2f8f19da14b240bec61565f7",
     "title": "Obtenir une bourse d’excellence pour suivre une formation de haut niveau en Wallonie ou à Bruxelles — long postdoctoral stay",
     "url": "https://www.wbi.be/fr/aide-service/obtenir-bourse-dexcellence-suivre-formation-haut-niveau-wallonie-ou-bruxelles",
     "source": "be-wbi",
@@ -233,11 +238,6 @@
     ],
     "eligible_countries": [],
     "publisher_country": "BE",
-    "created_at": "2026-10-09T01:23:05.620Z",
-    "updated_at": "2026-11-17T08:36:22.712Z",
-    "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-27T14:30:48.995Z",
-    "last_checked_at": "2026-12-27T14:37:19.977Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -246,10 +246,16 @@
         "Wallonie-Bruxelles International (WBI) – www.wbi.be",
         "Publisher article node 1271"
       ]
-    }
+    },
+    "id": "2f8f19da14b240bec61565f7",
+    "summary_language": "en",
+    "created_at": "2026-10-09T01:23:05.620Z",
+    "first_seen_at": "2026-10-09T01:23:05.620Z",
+    "updated_at": "2026-12-28T09:38:25.975Z",
+    "last_seen_at": "2026-12-28T09:38:25.975Z",
+    "last_checked_at": "2026-12-28T09:44:23.681Z"
   },
   {
-    "id": "3d186b05c9e7cd5f13d103c1",
     "title": "Obtenir une bourse d’excellence pour suivre une formation de haut niveau en Wallonie ou à Bruxelles — short postdoctoral stay",
     "url": "https://www.wbi.be/fr/aide-service/obtenir-bourse-dexcellence-suivre-formation-haut-niveau-wallonie-ou-bruxelles",
     "source": "be-wbi",
@@ -270,11 +276,6 @@
     ],
     "eligible_countries": [],
     "publisher_country": "BE",
-    "created_at": "2026-10-09T01:23:05.620Z",
-    "updated_at": "2026-11-17T08:36:22.712Z",
-    "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-27T14:30:48.995Z",
-    "last_checked_at": "2026-12-27T14:37:19.977Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -283,10 +284,16 @@
         "Wallonie-Bruxelles International (WBI) – www.wbi.be",
         "Publisher article node 1271"
       ]
-    }
+    },
+    "id": "3d186b05c9e7cd5f13d103c1",
+    "summary_language": "en",
+    "created_at": "2026-10-09T01:23:05.620Z",
+    "first_seen_at": "2026-10-09T01:23:05.620Z",
+    "updated_at": "2026-12-28T09:38:25.975Z",
+    "last_seen_at": "2026-12-28T09:38:25.975Z",
+    "last_checked_at": "2026-12-28T09:44:23.681Z"
   },
   {
-    "id": "4bfa42209a034d483442ff82",
     "title": "Québec tuition fee exemption",
     "url": "https://www.wbi.be/fr/aide-service/obtenir-bourse-specialisation-letranger-wbi",
     "source": "be-wbi",
@@ -309,11 +316,6 @@
       "BE"
     ],
     "publisher_country": "BE",
-    "created_at": "2026-10-09T01:23:05.620Z",
-    "updated_at": "2026-11-17T08:36:22.712Z",
-    "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-27T14:30:48.995Z",
-    "last_checked_at": "2026-12-27T14:37:19.977Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -322,10 +324,16 @@
         "Wallonie-Bruxelles International (WBI) – www.wbi.be",
         "Publisher article node 705"
       ]
-    }
+    },
+    "id": "4bfa42209a034d483442ff82",
+    "summary_language": "en",
+    "created_at": "2026-10-09T01:23:05.620Z",
+    "first_seen_at": "2026-10-09T01:23:05.620Z",
+    "updated_at": "2026-12-28T09:38:25.975Z",
+    "last_seen_at": "2026-12-28T09:38:25.975Z",
+    "last_checked_at": "2026-12-28T09:44:23.681Z"
   },
   {
-    "id": "57560522ef4d0c4904284270",
     "title": "Bénéficier d'une formation en droit international à l’Académie de droit international de La Haye",
     "url": "https://www.wbi.be/fr/aide-service/beneficier-dune-formation-droit-international-lacademie-droit-international-haye",
     "source": "be-wbi",
@@ -344,11 +352,6 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "BE",
-    "created_at": "2026-12-21T16:51:21.292Z",
-    "updated_at": "2026-12-21T16:51:21.292Z",
-    "first_seen_at": "2026-12-21T16:51:21.292Z",
-    "last_seen_at": "2026-12-27T14:30:48.995Z",
-    "last_checked_at": "2026-12-27T14:37:19.977Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -357,10 +360,16 @@
         "Wallonie-Bruxelles International (WBI) – www.wbi.be",
         "Publisher article node 24526"
       ]
-    }
+    },
+    "id": "57560522ef4d0c4904284270",
+    "summary_language": "en",
+    "created_at": "2026-12-21T16:51:21.292Z",
+    "first_seen_at": "2026-12-21T16:51:21.292Z",
+    "updated_at": "2026-12-28T09:38:25.975Z",
+    "last_seen_at": "2026-12-28T09:38:25.975Z",
+    "last_checked_at": "2026-12-28T09:44:23.681Z"
   },
   {
-    "id": "59b16b06ce8c288248fc1277",
     "title": "Obtenir une bourse pour effectuer un séjour de recherche à l'étranger (WBI)",
     "url": "https://www.wbi.be/fr/aide-service/obtenir-bourse-effectuer-sejour-recherche-letranger-wbi",
     "source": "be-wbi",
@@ -379,11 +388,6 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "BE",
-    "created_at": "2026-10-09T01:23:05.620Z",
-    "updated_at": "2026-11-17T08:36:22.712Z",
-    "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-27T14:30:48.995Z",
-    "last_checked_at": "2026-12-27T14:37:19.977Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -392,10 +396,16 @@
         "Wallonie-Bruxelles International (WBI) – www.wbi.be",
         "Publisher article node 716"
       ]
-    }
+    },
+    "id": "59b16b06ce8c288248fc1277",
+    "summary_language": "en",
+    "created_at": "2026-10-09T01:23:05.620Z",
+    "first_seen_at": "2026-10-09T01:23:05.620Z",
+    "updated_at": "2026-12-28T09:38:25.975Z",
+    "last_seen_at": "2026-12-28T09:38:25.975Z",
+    "last_checked_at": "2026-12-28T09:44:23.681Z"
   },
   {
-    "id": "72b5a017223fa8af55789b1e",
     "title": "Appel à candidatures | Devenir Formateur.trice (enseignant.e) en Louisiane",
     "url": "https://www.wbi.be/fr/actualites/appel-candidatures-devenir-formateurtrice-enseignante-louisiane",
     "source": "be-wbi",
@@ -414,11 +424,6 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "BE",
-    "created_at": "2026-10-09T01:23:05.620Z",
-    "updated_at": "2026-11-17T08:36:22.712Z",
-    "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-27T14:30:48.995Z",
-    "last_checked_at": "2026-12-27T14:37:19.977Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -427,45 +432,56 @@
         "Wallonie-Bruxelles International (WBI) – www.wbi.be",
         "Publisher article node 24819"
       ]
-    }
+    },
+    "id": "72b5a017223fa8af55789b1e",
+    "summary_language": "en",
+    "created_at": "2026-10-09T01:23:05.620Z",
+    "first_seen_at": "2026-10-09T01:23:05.620Z",
+    "updated_at": "2026-12-28T09:38:25.975Z",
+    "last_seen_at": "2026-12-28T09:38:25.975Z",
+    "last_checked_at": "2026-12-28T09:44:23.681Z"
   },
   {
-    "id": "797a183e4bed4c5e31bbc179",
     "title": "Appel à candidatures | Contributeur.trice pour le projet Interreg Grande Région \"PasserelleAdminGR\"",
     "url": "https://www.wbi.be/fr/actualites/appel-candidatures-contributeurtrice-projet-interreg-grande-region-passerelleadmingr",
     "source": "be-wbi",
     "source_url": "https://www.wbi.be/en/bourses",
     "published_at": null,
-    "summary": "WBI publishes this opportunity in its official catalogue or calls index.",
+    "summary": "The project welcomes early-career applicants. The full-time role requires a relevant bachelor's degree or higher and strong French and German skills.",
     "tags": [],
     "location": null,
     "deadline": "2027-01-12",
     "language": "fr",
-    "category": "other",
+    "category": "jobs",
     "categories": [
-      "other"
+      "jobs"
     ],
-    "kind": "unknown",
+    "kind": "opportunity",
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "BE",
-    "created_at": "2026-12-21T16:51:21.292Z",
-    "updated_at": "2026-12-21T16:51:21.292Z",
-    "first_seen_at": "2026-12-21T16:51:21.292Z",
-    "last_seen_at": "2026-12-27T14:30:48.995Z",
-    "last_checked_at": "2026-12-27T14:37:19.977Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
-      "status": "unknown",
+      "status": "classified",
       "evidence": [
         "Wallonie-Bruxelles International (WBI) – www.wbi.be",
-        "Publisher article node 25199"
+        "Publisher article node 25199",
+        "poste s'adresse aussi bien à un profil en début de carrière",
+        "cdd de 24 mois",
+        "Bachelor minimum",
+        "Français et allemand"
       ]
-    }
+    },
+    "id": "797a183e4bed4c5e31bbc179",
+    "summary_language": "en",
+    "created_at": "2026-12-21T16:51:21.292Z",
+    "first_seen_at": "2026-12-21T16:51:21.292Z",
+    "updated_at": "2026-12-28T09:38:25.975Z",
+    "last_seen_at": "2026-12-28T09:38:25.975Z",
+    "last_checked_at": "2026-12-28T09:44:23.681Z"
   },
   {
-    "id": "89f9fd82db311d98fd6dfbd1",
     "title": "Appel DOCTIN 2026-2027",
     "url": "https://www.wbi.be/fr/actualites/appel-doctin-2026-2027",
     "source": "be-wbi",
@@ -484,11 +500,6 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "BE",
-    "created_at": "2026-11-17T08:36:22.712Z",
-    "updated_at": "2026-11-17T08:36:22.712Z",
-    "first_seen_at": "2026-11-17T08:36:22.712Z",
-    "last_seen_at": "2026-12-27T14:30:48.995Z",
-    "last_checked_at": "2026-12-27T14:37:19.977Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -497,10 +508,16 @@
         "Wallonie-Bruxelles International (WBI) – www.wbi.be",
         "Publisher article node 24928"
       ]
-    }
+    },
+    "id": "89f9fd82db311d98fd6dfbd1",
+    "summary_language": "en",
+    "created_at": "2026-11-17T08:36:22.712Z",
+    "first_seen_at": "2026-11-17T08:36:22.712Z",
+    "updated_at": "2026-12-28T09:38:25.975Z",
+    "last_seen_at": "2026-12-28T09:38:25.975Z",
+    "last_checked_at": "2026-12-28T09:44:23.681Z"
   },
   {
-    "id": "9d4d38febd5db110451c0f5a",
     "title": "Offre de stage | Stagiaire francophone en communication pour le Service de l’information de l’Office des Nations Unies à Genève",
     "url": "https://www.wbi.be/fr/actualites/offre-stage-stagiaire-francophone-communication-service-linformation-loffice-nations",
     "source": "be-wbi",
@@ -519,11 +536,6 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "BE",
-    "created_at": "2026-12-15T03:35:09.282Z",
-    "updated_at": "2026-12-15T03:35:09.282Z",
-    "first_seen_at": "2026-12-15T03:35:09.282Z",
-    "last_seen_at": "2026-12-27T14:30:48.995Z",
-    "last_checked_at": "2026-12-27T14:37:19.977Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -532,10 +544,16 @@
         "Wallonie-Bruxelles International (WBI) – www.wbi.be",
         "Publisher article node 25025"
       ]
-    }
+    },
+    "id": "9d4d38febd5db110451c0f5a",
+    "summary_language": "en",
+    "created_at": "2026-12-15T03:35:09.282Z",
+    "first_seen_at": "2026-12-15T03:35:09.282Z",
+    "updated_at": "2026-12-28T09:38:25.975Z",
+    "last_seen_at": "2026-12-28T09:38:25.975Z",
+    "last_checked_at": "2026-12-28T09:44:23.681Z"
   },
   {
-    "id": "9e2201bdfb6f275a1a19e91b",
     "title": "Obtenir une bourse dans le cadre d'un projet de recherche à l'international - Excellence WORLD — Postdoctoral research",
     "url": "https://www.wbi.be/fr/WBI-World",
     "source": "be-wbi",
@@ -554,11 +572,6 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "BE",
-    "created_at": "2026-10-09T01:23:05.620Z",
-    "updated_at": "2026-11-17T08:36:22.712Z",
-    "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-27T14:30:48.995Z",
-    "last_checked_at": "2026-12-27T14:37:19.977Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -567,10 +580,16 @@
         "Wallonie-Bruxelles International (WBI) – www.wbi.be",
         "Publisher article node 665"
       ]
-    }
+    },
+    "id": "9e2201bdfb6f275a1a19e91b",
+    "summary_language": "en",
+    "created_at": "2026-10-09T01:23:05.620Z",
+    "first_seen_at": "2026-10-09T01:23:05.620Z",
+    "updated_at": "2026-12-28T09:38:25.975Z",
+    "last_seen_at": "2026-12-28T09:38:25.975Z",
+    "last_checked_at": "2026-12-28T09:44:23.681Z"
   },
   {
-    "id": "a2d6827a548aed2a2d2c3258",
     "title": "Apprendre ou se perfectionner dans une langue étrangère (WBI)",
     "url": "https://www.wbi.be/fr/aide-service/apprendre-ou-se-perfectionner-langue-etrangere-wbi",
     "source": "be-wbi",
@@ -589,11 +608,6 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "BE",
-    "created_at": "2026-10-09T01:23:05.620Z",
-    "updated_at": "2026-11-17T08:36:22.712Z",
-    "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-27T14:30:48.995Z",
-    "last_checked_at": "2026-12-27T14:37:19.977Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -602,10 +616,16 @@
         "Wallonie-Bruxelles International (WBI) – www.wbi.be",
         "Publisher article node 715"
       ]
-    }
+    },
+    "id": "a2d6827a548aed2a2d2c3258",
+    "summary_language": "en",
+    "created_at": "2026-10-09T01:23:05.620Z",
+    "first_seen_at": "2026-10-09T01:23:05.620Z",
+    "updated_at": "2026-12-28T09:38:25.975Z",
+    "last_seen_at": "2026-12-28T09:38:25.975Z",
+    "last_checked_at": "2026-12-28T09:44:23.681Z"
   },
   {
-    "id": "b9b61bdac566c09293faf33d",
     "title": "Bénéficier du Fonds de mobilité WBI — Outgoing",
     "url": "https://www.wbi.be/fr/aide-service/beneficier-du-fonds-mobilite-wbi",
     "source": "be-wbi",
@@ -624,11 +644,6 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "BE",
-    "created_at": "2026-10-09T01:23:05.620Z",
-    "updated_at": "2026-11-17T08:36:22.712Z",
-    "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-27T14:30:48.995Z",
-    "last_checked_at": "2026-12-27T14:37:19.977Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -637,10 +652,16 @@
         "Wallonie-Bruxelles International (WBI) – www.wbi.be",
         "Publisher article node 5214"
       ]
-    }
+    },
+    "id": "b9b61bdac566c09293faf33d",
+    "summary_language": "en",
+    "created_at": "2026-10-09T01:23:05.620Z",
+    "first_seen_at": "2026-10-09T01:23:05.620Z",
+    "updated_at": "2026-12-28T09:38:25.975Z",
+    "last_seen_at": "2026-12-28T09:38:25.975Z",
+    "last_checked_at": "2026-12-28T09:44:23.681Z"
   },
   {
-    "id": "b9e1affd7e9a169a3b1dd77f",
     "title": "Obtenir une bourse de spécialisation pour l’étranger (WBI)",
     "url": "https://www.wbi.be/fr/aide-service/obtenir-bourse-specialisation-letranger-wbi",
     "source": "be-wbi",
@@ -659,11 +680,6 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "BE",
-    "created_at": "2026-10-09T01:23:05.620Z",
-    "updated_at": "2026-11-17T08:36:22.712Z",
-    "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-27T14:30:48.995Z",
-    "last_checked_at": "2026-12-27T14:37:19.977Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -672,10 +688,16 @@
         "Wallonie-Bruxelles International (WBI) – www.wbi.be",
         "Publisher article node 705"
       ]
-    }
+    },
+    "id": "b9e1affd7e9a169a3b1dd77f",
+    "summary_language": "en",
+    "created_at": "2026-10-09T01:23:05.620Z",
+    "first_seen_at": "2026-10-09T01:23:05.620Z",
+    "updated_at": "2026-12-28T09:38:25.975Z",
+    "last_seen_at": "2026-12-28T09:38:25.975Z",
+    "last_checked_at": "2026-12-28T09:44:23.681Z"
   },
   {
-    "id": "bb7b1e3b4ac25ec75651830a",
     "title": "Devenir auxiliaire de conversation en langue française à l’étranger (WBI)",
     "url": "https://www.wbi.be/fr/aide-service/devenir-auxiliaire-conversation-langue-francaise-letranger-wbi",
     "source": "be-wbi",
@@ -694,11 +716,6 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "BE",
-    "created_at": "2026-10-09T01:23:05.620Z",
-    "updated_at": "2026-11-17T08:36:22.712Z",
-    "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-27T14:30:48.995Z",
-    "last_checked_at": "2026-12-27T14:37:19.977Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -707,10 +724,16 @@
         "Wallonie-Bruxelles International (WBI) – www.wbi.be",
         "Publisher article node 1197"
       ]
-    }
+    },
+    "id": "bb7b1e3b4ac25ec75651830a",
+    "summary_language": "en",
+    "created_at": "2026-10-09T01:23:05.620Z",
+    "first_seen_at": "2026-10-09T01:23:05.620Z",
+    "updated_at": "2026-12-28T09:38:25.975Z",
+    "last_seen_at": "2026-12-28T09:38:25.975Z",
+    "last_checked_at": "2026-12-28T09:44:23.681Z"
   },
   {
-    "id": "bbce25852ad31899caaebdae",
     "title": "Effectuer un stage dans une Organisation Internationale Intergouvernementale d'intérêt public",
     "url": "https://www.wbi.be/fr/aide-service/effectuer-stage-organisation-internationale-intergouvernementale-dinteret-public",
     "source": "be-wbi",
@@ -729,11 +752,6 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "BE",
-    "created_at": "2026-10-09T01:23:05.620Z",
-    "updated_at": "2026-11-17T08:36:22.712Z",
-    "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-27T14:30:48.995Z",
-    "last_checked_at": "2026-12-27T14:37:19.977Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -742,10 +760,16 @@
         "Wallonie-Bruxelles International (WBI) – www.wbi.be",
         "Publisher article node 728"
       ]
-    }
+    },
+    "id": "bbce25852ad31899caaebdae",
+    "summary_language": "en",
+    "created_at": "2026-10-09T01:23:05.620Z",
+    "first_seen_at": "2026-10-09T01:23:05.620Z",
+    "updated_at": "2026-12-28T09:38:25.975Z",
+    "last_seen_at": "2026-12-28T09:38:25.975Z",
+    "last_checked_at": "2026-12-28T09:44:23.681Z"
   },
   {
-    "id": "be57ab6952486aad753163a6",
     "title": "Bénéficier d'un soutien pour projets de coopération scientifique avec la France - Programme Hubert Curien Tournesol",
     "url": "https://www.wbi.be/fr/aide-service/beneficier-dun-soutien-projets-cooperation-scientifique-france-programme-hubert-curien",
     "source": "be-wbi",
@@ -764,11 +788,6 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "BE",
-    "created_at": "2026-10-09T01:23:05.620Z",
-    "updated_at": "2026-11-17T08:36:22.712Z",
-    "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-27T14:30:48.995Z",
-    "last_checked_at": "2026-12-27T14:37:19.977Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -777,10 +796,16 @@
         "Wallonie-Bruxelles International (WBI) – www.wbi.be",
         "Publisher article node 8641"
       ]
-    }
+    },
+    "id": "be57ab6952486aad753163a6",
+    "summary_language": "en",
+    "created_at": "2026-10-09T01:23:05.620Z",
+    "first_seen_at": "2026-10-09T01:23:05.620Z",
+    "updated_at": "2026-12-28T09:38:25.975Z",
+    "last_seen_at": "2026-12-28T09:38:25.975Z",
+    "last_checked_at": "2026-12-28T09:44:23.681Z"
   },
   {
-    "id": "cd6d1fb34d11467354165a95",
     "title": "Appel à candidatures | Bénéficier d'une formation en droit international à l’ADI (La Haye)",
     "url": "https://www.wbi.be/fr/actualites/appel-candidatures-beneficier-dune-formation-droit-international-ladi-haye-2",
     "source": "be-wbi",
@@ -799,11 +824,6 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "BE",
-    "created_at": "2026-12-21T16:51:21.292Z",
-    "updated_at": "2026-12-21T16:51:21.292Z",
-    "first_seen_at": "2026-12-21T16:51:21.292Z",
-    "last_seen_at": "2026-12-27T14:30:48.995Z",
-    "last_checked_at": "2026-12-27T14:37:19.977Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -812,10 +832,16 @@
         "Wallonie-Bruxelles International (WBI) – www.wbi.be",
         "Publisher article node 25197"
       ]
-    }
+    },
+    "id": "cd6d1fb34d11467354165a95",
+    "summary_language": "en",
+    "created_at": "2026-12-21T16:51:21.292Z",
+    "first_seen_at": "2026-12-21T16:51:21.292Z",
+    "updated_at": "2026-12-28T09:38:25.975Z",
+    "last_seen_at": "2026-12-28T09:38:25.975Z",
+    "last_checked_at": "2026-12-28T09:44:23.681Z"
   },
   {
-    "id": "e778c0ff9d3fc6ad0cb37bee",
     "title": "Réaliser un stage dans une entreprise à l’étranger",
     "url": "https://www.wbi.be/fr/aide-service/realiser-stage-entreprise-letranger",
     "source": "be-wbi",
@@ -834,11 +860,6 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "BE",
-    "created_at": "2026-10-09T01:23:05.620Z",
-    "updated_at": "2026-11-17T08:36:22.712Z",
-    "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-27T14:30:48.995Z",
-    "last_checked_at": "2026-12-27T14:37:19.977Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -847,10 +868,16 @@
         "Wallonie-Bruxelles International (WBI) – www.wbi.be",
         "Publisher article node 729"
       ]
-    }
+    },
+    "id": "e778c0ff9d3fc6ad0cb37bee",
+    "summary_language": "en",
+    "created_at": "2026-10-09T01:23:05.620Z",
+    "first_seen_at": "2026-10-09T01:23:05.620Z",
+    "updated_at": "2026-12-28T09:38:25.975Z",
+    "last_seen_at": "2026-12-28T09:38:25.975Z",
+    "last_checked_at": "2026-12-28T09:44:23.681Z"
   },
   {
-    "id": "f64f0724e796dfb08940fe96",
     "title": "Apprendre les métiers liés à l’exportation et au développement de business à l’international avec \"EXPLORT\" (AWEX)",
     "url": "https://www.wbi.be/fr/aide-service/apprendre-metiers-lies-lexportation-au-developpement-business-linternational-explort",
     "source": "be-wbi",
@@ -869,11 +896,6 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "BE",
-    "created_at": "2026-10-09T01:23:05.620Z",
-    "updated_at": "2026-11-17T08:36:22.712Z",
-    "first_seen_at": "2026-10-09T01:23:05.620Z",
-    "last_seen_at": "2026-12-27T14:30:48.995Z",
-    "last_checked_at": "2026-12-27T14:37:19.977Z",
     "status": "unknown",
     "classification": {
       "method": "official-structured-facts",
@@ -882,6 +904,13 @@
         "Wallonie-Bruxelles International (WBI) – www.wbi.be",
         "Publisher article node 734"
       ]
-    }
+    },
+    "id": "f64f0724e796dfb08940fe96",
+    "summary_language": "en",
+    "created_at": "2026-10-09T01:23:05.620Z",
+    "first_seen_at": "2026-10-09T01:23:05.620Z",
+    "updated_at": "2026-12-28T09:38:25.975Z",
+    "last_seen_at": "2026-12-28T09:38:25.975Z",
+    "last_checked_at": "2026-12-28T09:44:23.681Z"
   }
 ]
