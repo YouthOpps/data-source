@@ -9,10 +9,20 @@
   "publisher_type": "company",
   "attribution": "IBM https://www.ibm.com/ ; original factual programme summaries and direct official links",
   "status": "success",
-  "last_attempt_at": "2026-12-27T18:35:18.472Z",
-  "last_success_at": "2026-12-27T18:35:18.472Z",
-  "last_checked_at": "2026-12-27T18:40:22.829Z",
+  "state": "success",
+  "last_attempt_at": "2026-12-28T12:13:37.324Z",
+  "last_checked_at": "2026-12-28T12:15:35.960Z",
+  "last_success_at": "2026-12-28T12:13:37.324Z",
   "record_count": 5,
-  "message": "Validated refresh retains 5 IBM programme records",
-  "error": null
+  "message": "Collected 5 IBM programmes",
+  "error": null,
+  "timing": {
+    "retry_at": 1798460148.1140578,
+    "strikes": 0,
+    "physical_gap": 12.2,
+    "inventory_gap": 30,
+    "inventory_at": 1798460059.8605664,
+    "quota_interval": null,
+    "quota_until": 0
+  }
 }

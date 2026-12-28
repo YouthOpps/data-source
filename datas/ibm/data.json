@@ -5,7 +5,7 @@
     "source": "ibm",
     "source_url": "https://www.ibm.com/careers",
     "published_at": null,
-    "summary": "IBM's Entry-Level Program is a global experience designed for those entering a role or discipline that typically requires less than one year of relevant professional experience. Programme features: Mentoring, Structured onboarding, Certifications, Hands-on work, Learning resources. Programme overview; current vacancies are not established.",
+    "summary": "IBM's Entry-Level Program is a global experience designed for those entering a role or discipline that typically requires less than one year of relevant professional experience. Programme features: Mentoring, Structured onboarding, Certifications, Hands-on work, Learning resources. Explore open roles and find the opportunity that aligns with your goals.",
     "tags": [],
     "location": null,
     "deadline": null,
@@ -22,6 +22,18 @@
     "eligible_countries": [],
     "publisher_country": "US",
     "status": "unknown",
+    "programme_cards": [
+      "Entry-Level Careers That Make a Difference If you’re motivated by solving problems, excited about technology, and ready to make a difference, this guide across our entry-level opportunities is for you. Learn more"
+    ],
+    "application_guidance": [
+      "Explore open roles and find the opportunity that aligns with your goals."
+    ],
+    "application_links": [
+      {
+        "label": "open roles",
+        "url": "https://www.ibm.com/careers/search?field_keyword_18%5b0%5d=Entry%20Level&source=WEB_Blog&tags=entry+level%7Ctalent+marketing%7Clikeanibmer"
+      }
+    ],
     "eligibility": [
       "IBM's Entry-Level Program is a global experience designed for those entering a role or discipline that typically requires less than one year of relevant professional experience.",
       "Whether you are a recent university or college graduate, a career switcher, or come from non-traditional or skills-based backgrounds, from the moment you join, you become part of a worldwide community of entry-level professionals who learn, grow, and innovate together."
@@ -49,16 +61,16 @@
       "method": "official-html-programme",
       "status": "classified",
       "evidence": [
-        "Official early-career programme discovery; not a vacancy inventory",
+        "Official early-career programme discovery",
         "https://www.ibm.com/careers/blog/discover-your-potential-entry-level-careers-that-make-a-difference"
       ]
     },
     "id": "ibm-0a3036a1ba9970ee7838fdd4",
     "created_at": "2026-10-10T19:42:52.294Z",
-    "updated_at": "2026-10-14T21:09:19.502Z",
     "first_seen_at": "2026-10-10T19:42:52.294Z",
-    "last_seen_at": "2026-12-27T18:35:18.472Z",
-    "last_checked_at": "2026-12-27T18:40:22.829Z"
+    "updated_at": "2026-12-28T12:15:35.918Z",
+    "last_seen_at": "2026-12-28T12:13:37.324Z",
+    "last_checked_at": "2026-12-28T12:15:35.918Z"
   },
   {
     "title": "The IBM Apprenticeship program: No Degree? No Problem!",
@@ -66,7 +78,7 @@
     "source": "ibm",
     "source_url": "https://www.ibm.com/careers",
     "published_at": null,
-    "summary": "The IBM Apprenticeship program is a full-time, earn-and-learn program for individuals who don't have a 4-year bachelor's degree in the field they're pursuing, but have acquired knowledge in the domain. Programme features: Mentoring, Digital credentials, Full-time. Programme overview; current vacancies are not established.",
+    "summary": "The IBM Apprenticeship program is a full-time, earn-and-learn program for individuals who don't have a 4-year bachelor's degree in the field they're pursuing, but have acquired knowledge in the domain. Programme features: Mentoring, Digital credentials, Full-time. See IBM for apprentice career opportunities.",
     "tags": [],
     "location": null,
     "deadline": null,
@@ -83,6 +95,16 @@
     "eligible_countries": [],
     "publisher_country": "US",
     "status": "unknown",
+    "programme_cards": [
+      "IBM Apprenticeship Program Don’t have a degree, but have experience in your field? This full-time program empowers you to earn credentials and develop your skills. Learn more"
+    ],
+    "application_guidance": [],
+    "application_links": [
+      {
+        "label": "Apprentice career opportunities",
+        "url": "https://www.ibm.com/careers/search?q=apprentice"
+      }
+    ],
     "eligibility": [
       "The IBM Apprenticeship program is a full-time, earn-and-learn program for individuals who don't have a 4-year bachelor's degree in the field they're pursuing, but have acquired knowledge in the domain."
     ],
@@ -108,16 +130,16 @@
       "method": "official-html-programme",
       "status": "classified",
       "evidence": [
-        "Official early-career programme discovery; not a vacancy inventory",
+        "Official early-career programme discovery",
         "https://www.ibm.com/careers/blog/the-ibm-apprenticeship-program-no-degree-no-problem"
       ]
     },
     "id": "ibm-4253ff12690a9fad10015b4c",
     "created_at": "2026-10-10T19:42:52.294Z",
-    "updated_at": "2026-10-14T21:09:19.502Z",
     "first_seen_at": "2026-10-10T19:42:52.294Z",
-    "last_seen_at": "2026-12-27T18:35:18.472Z",
-    "last_checked_at": "2026-12-27T18:40:22.829Z"
+    "updated_at": "2026-12-28T12:15:35.918Z",
+    "last_seen_at": "2026-12-28T12:13:37.324Z",
+    "last_checked_at": "2026-12-28T12:15:35.918Z"
   },
   {
     "title": "Internships",
@@ -125,7 +147,7 @@
     "source": "ibm",
     "source_url": "https://www.ibm.com/careers",
     "published_at": null,
-    "summary": "Both co-ops and internships offer on-the-job experience while students are actively pursuing a degree. IBMers have also committed to achieving at least 40 hours of personal learning annually through our skills programs. Programme features: Mentoring, Hands-on work, Learning resources. Programme overview; current vacancies are not established.",
+    "summary": "Both co-ops and internships offer on-the-job experience while students are actively pursuing a degree. IBMers have also committed to achieving at least 40 hours of personal learning annually through our skills programs. Programme features: Mentoring, Hands-on work, Learning resources. To view a list of current IBM internship openings across the globe, browse our Careers Website.",
     "tags": [],
     "location": null,
     "deadline": null,
@@ -141,6 +163,30 @@
     "eligible_countries": [],
     "publisher_country": "US",
     "status": "unknown",
+    "programme_cards": [
+      "IBM Internship Programs Be part of a network that gives thousands of interns the opportunity to be involved in projects that bring impact to industries around the world. Learn more"
+    ],
+    "application_guidance": [
+      "To view a list of current IBM internship openings across the globe, browse our Careers Website ."
+    ],
+    "application_links": [
+      {
+        "label": "Careers Website",
+        "url": "https://www.ibm.com/careers/search"
+      },
+      {
+        "label": "See All Internships",
+        "url": "https://www.ibm.com/careers/search?field_keyword_18%5B0%5D=Internship&source=WEB_Intern_NA"
+      },
+      {
+        "label": "Search jobs",
+        "url": "https://www.ibm.com/careers/search?source=WEB_Intern_NA"
+      },
+      {
+        "label": "Explore our Application Steps & Tips",
+        "url": "https://www.ibm.com/careers/application-process"
+      }
+    ],
     "eligibility": [
       "Both co-ops and internships offer on-the-job experience while students are actively pursuing a degree."
     ],
@@ -162,7 +208,7 @@
       },
       {
         "url": "https://www.ibm.com/careers/internships",
-        "sha256": "3f0bd46cd994bb1eb81418efde0dba244a41da9032727088f932997f8ffea22d"
+        "sha256": "33808cd0c188c6416e0fb37c8cfd464e39634a7ed495237f5d7ddca1ccd0474f"
       },
       {
         "url": "https://www.ibm.com/careers/blog/your-future-starts-here-inside-ibm-co-op-program",
@@ -173,17 +219,17 @@
       "method": "official-html-programme",
       "status": "classified",
       "evidence": [
-        "Official early-career programme discovery; not a vacancy inventory",
+        "Official early-career programme discovery",
         "https://www.ibm.com/careers/blog/5-things-that-make-the-ibm-internship-programs-unique",
         "https://www.ibm.com/careers/internships"
       ]
     },
     "id": "ibm-42a7ed6af9409bfa5f4635b7",
     "created_at": "2026-10-10T19:42:52.294Z",
-    "updated_at": "2026-12-27T18:40:22.829Z",
     "first_seen_at": "2026-10-10T19:42:52.294Z",
-    "last_seen_at": "2026-12-27T18:35:18.472Z",
-    "last_checked_at": "2026-12-27T18:40:22.829Z"
+    "updated_at": "2026-12-28T12:15:35.918Z",
+    "last_seen_at": "2026-12-28T12:13:37.324Z",
+    "last_checked_at": "2026-12-28T12:15:35.918Z"
   },
   {
     "title": "What is the IBM Sales Accelerator Program?",
@@ -191,7 +237,7 @@
     "source": "ibm",
     "source_url": "https://www.ibm.com/careers",
     "published_at": null,
-    "summary": "It is designed for fresh graduates who aspire to build a long-term career in tech sales. If you're a recent graduate looking to break into tech sales with a structured growth path, consider the IBM Sales Accelerator Program . The first six months: building a strong foundation. Within the first six weeks, they complete IBM's renowned Global Sales School , a critical milestone for all IBM sellers. Programme features: Mentoring, Structured onboarding, Hands-on work. Programme overview; current vacancies are not established.",
+    "summary": "It is designed for fresh graduates who aspire to build a long-term career in tech sales. If you're a recent graduate looking to break into tech sales with a structured growth path, consider the IBM Sales Accelerator Program. The first six months: building a strong foundation. Within the first six weeks, they complete IBM's renowned Global Sales School, a critical milestone for all IBM sellers. Apply online for the IBM Sales Accelerator Program, complete a digital assessment and interviews with both the talent hub as well as the destination role manager and join our team.",
     "tags": [],
     "location": null,
     "deadline": null,
@@ -211,6 +257,16 @@
     "eligible_countries": [],
     "publisher_country": "US",
     "status": "unknown",
+    "programme_cards": [],
+    "application_guidance": [
+      "Apply online for the IBM Sales Accelerator Program , complete a digital assessment and interviews with both the talent hub as well as the destination role manager and join our team."
+    ],
+    "application_links": [
+      {
+        "label": "Apply online for the IBM Sales Accelerator Program",
+        "url": "https://www.ibm.com/us-en/careers/search?q=%22sales%20accelerator%20program%22&source=WEB_blog"
+      }
+    ],
     "eligibility": [
       "It is designed for fresh graduates who aspire to build a long-term career in tech sales.",
       "If you're a recent graduate looking to break into tech sales with a structured growth path, consider the IBM Sales Accelerator Program ."
@@ -240,16 +296,16 @@
       "method": "official-html-programme",
       "status": "classified",
       "evidence": [
-        "Official early-career programme discovery; not a vacancy inventory",
+        "Official early-career programme discovery",
         "https://www.ibm.com/careers/blog/what-is-the-ibm-sales-accelerator-program"
       ]
     },
     "id": "ibm-a45d942bef1d925e5bc83d49",
     "created_at": "2026-10-10T19:42:52.294Z",
-    "updated_at": "2026-10-14T21:09:19.502Z",
     "first_seen_at": "2026-10-10T19:42:52.294Z",
-    "last_seen_at": "2026-12-27T18:35:18.472Z",
-    "last_checked_at": "2026-12-27T18:40:22.829Z"
+    "updated_at": "2026-12-28T12:15:35.918Z",
+    "last_seen_at": "2026-12-28T12:13:37.324Z",
+    "last_checked_at": "2026-12-28T12:15:35.918Z"
   },
   {
     "title": "Your Future Starts Here: Inside IBM’s Co-op Program",
@@ -257,7 +313,7 @@
     "source": "ibm",
     "source_url": "https://www.ibm.com/careers",
     "published_at": null,
-    "summary": "It gives actively enrolled college and university students a chance to step away from academics for a semester and experience what it's like to work at IBM in a software or sales role. Both co-ops and internships offer on-the-job experience while students are actively pursuing a degree. IBM's Co-op Program is a 16-week, full-time immersive experience on-site at an IBM office. Programme features: Mentoring, Hands-on work, Full-time, On-site. Programme overview; current vacancies are not established.",
+    "summary": "It gives actively enrolled college and university students a chance to step away from academics for a semester and experience what it's like to work at IBM in a software or sales role. Both co-ops and internships offer on-the-job experience while students are actively pursuing a degree. IBM's Co-op Program is a 16-week, full-time immersive experience on-site at an IBM office. As you consider your career path, we encourage you to explore the open roles at IBM and discover the opportunities awaiting you to grow, learn, and make a difference in the world of technology.",
     "tags": [],
     "location": null,
     "deadline": null,
@@ -273,9 +329,22 @@
     "eligible_countries": [],
     "publisher_country": "US",
     "status": "unknown",
+    "programme_cards": [
+      "IBM’s Co-op Program IBM’s Co‑op Program gives actively enrolled students a chance to step away from academics for a semester and experience what it’s like to work at IBM. Learn more"
+    ],
+    "application_guidance": [
+      "As you consider your career path, we encourage you to explore the open roles at IBM and discover the opportunities awaiting you to grow, learn, and make a difference in the world of technology."
+    ],
+    "application_links": [
+      {
+        "label": "explore the open roles at IBM",
+        "url": "https://www.ibm.com/careers/search?field_keyword_18%5b0%5d=Entry%20Level&field_keyword_18%5b1%5d=Internship&field_keyword_05%5b0%5d=United%20States&source=WEB_Blog&tags=entry+level%7Ctalent+marketing%7Cus"
+      }
+    ],
     "eligibility": [
       "It gives actively enrolled college and university students a chance to step away from academics for a semester and experience what it's like to work at IBM in a software or sales role.",
-      "Both co-ops and internships offer on-the-job experience while students are actively pursuing a degree."
+      "Both co-ops and internships offer on-the-job experience while students are actively pursuing a degree.",
+      "IBM's Co-op Program IBM's Co-op Program gives actively enrolled students a chance to step away from academics for a semester and experience what it's like to work at IBM."
     ],
     "funding": [],
     "programme_features": [
@@ -299,15 +368,15 @@
       "method": "official-html-programme",
       "status": "classified",
       "evidence": [
-        "Official early-career programme discovery; not a vacancy inventory",
+        "Official early-career programme discovery",
         "https://www.ibm.com/careers/blog/your-future-starts-here-inside-ibm-co-op-program"
       ]
     },
     "id": "ibm-e7edec3aa97b222e1365d4e1",
     "created_at": "2026-10-10T19:42:52.294Z",
-    "updated_at": "2026-10-14T21:09:19.502Z",
     "first_seen_at": "2026-10-10T19:42:52.294Z",
-    "last_seen_at": "2026-12-27T18:35:18.472Z",
-    "last_checked_at": "2026-12-27T18:40:22.829Z"
+    "updated_at": "2026-12-28T12:15:35.918Z",
+    "last_seen_at": "2026-12-28T12:13:37.324Z",
+    "last_checked_at": "2026-12-28T12:15:35.918Z"
   }
 ]
