@@ -9,11 +9,11 @@
   "attribution": "Estonian Education and Youth Board (Harno)",
   "state": "success",
   "status": "success",
-  "last_attempt_at": "2026-12-27T13:23:46.186Z",
-  "last_success_at": "2026-12-27T13:30:30.707Z",
-  "last_checked_at": "2026-12-27T13:30:30.707Z",
+  "last_attempt_at": "2026-12-28T13:49:03.551Z",
+  "last_success_at": "2026-12-28T13:55:48.243Z",
+  "last_checked_at": "2026-12-28T13:55:48.243Z",
   "record_count": 13,
   "message": "Collected 13 current Harno records",
   "error": null,
-  "retry_at": 1798378349.9601777
+  "retry_at": 1798466267.6366713
 }
