@@ -6,10 +6,20 @@
   "publisher_country": "US",
   "attribution": "Dell Technologies official early-career job listings",
   "status": "success",
-  "last_attempt_at": "2026-12-27T14:50:39.908Z",
-  "last_success_at": "2026-12-27T14:50:39.908Z",
-  "last_checked_at": "2026-12-27T14:50:39.908Z",
+  "last_attempt_at": "2026-12-28T12:18:54.620Z",
+  "last_success_at": "2026-12-28T12:18:54.620Z",
+  "last_checked_at": "2026-12-28T12:18:54.620Z",
   "record_count": 2,
-  "message": "Validated complete US early-career inventory retains 2 vacancies",
-  "error": null
+  "message": "Complete US early-career inventory retains 2",
+  "error": null,
+  "state": "success",
+  "timing": {
+    "retry_at": 1798460343.8878484,
+    "strikes": 0,
+    "physical_gap": 12.2,
+    "inventory_gap": 30,
+    "inventory_at": 1798460361.6878483,
+    "quota_interval": null,
+    "quota_until": 0
+  }
 }

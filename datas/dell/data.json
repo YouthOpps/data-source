@@ -18,15 +18,15 @@
     "employer": "Dell",
     "publisher_country": "US",
     "attribution": "Dell Technologies official early-career job listings",
-    "created_at": "2026-12-06T01:35:01.013Z",
-    "updated_at": "2026-12-06T01:35:01.013Z",
-    "first_seen_at": "2026-12-06T01:35:01.013Z",
-    "last_seen_at": "2026-12-27T14:56:40.107Z",
-    "last_checked_at": "2026-12-27T14:56:40.107Z",
     "source_documents": [
       "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers",
       "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/298595"
-    ]
+    ],
+    "created_at": "2026-12-06T01:35:01.013Z",
+    "first_seen_at": "2026-12-06T01:35:01.013Z",
+    "updated_at": "2026-12-06T01:35:01.013Z",
+    "last_seen_at": "2026-12-28T12:18:54.610Z",
+    "last_checked_at": "2026-12-28T12:18:54.610Z"
   },
   {
     "id": "dell-299300",
@@ -47,14 +47,14 @@
     "employer": "Dell",
     "publisher_country": "US",
     "attribution": "Dell Technologies official early-career job listings",
-    "created_at": "2026-12-08T19:55:48.968Z",
-    "updated_at": "2026-12-08T19:55:48.968Z",
-    "first_seen_at": "2026-12-08T19:55:48.968Z",
-    "last_seen_at": "2026-12-27T14:56:40.107Z",
-    "last_checked_at": "2026-12-27T14:56:40.107Z",
     "source_documents": [
       "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers",
       "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/299300"
-    ]
+    ],
+    "created_at": "2026-12-08T19:55:48.968Z",
+    "first_seen_at": "2026-12-08T19:55:48.968Z",
+    "updated_at": "2026-12-08T19:55:48.968Z",
+    "last_seen_at": "2026-12-28T12:18:54.610Z",
+    "last_checked_at": "2026-12-28T12:18:54.610Z"
   }
 ]
