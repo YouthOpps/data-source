@@ -7,10 +7,20 @@
   "language": "en",
   "display_name": "Universidad Carlos III de Madrid",
   "status": "success",
-  "message": "Validated official early admission refresh",
-  "last_attempt_at": "2026-12-27T10:43:01+00:00",
-  "last_success_at": "2026-12-27T10:43:01+00:00",
-  "last_checked_at": "2026-12-27T10:43:01+00:00",
+  "state": "success",
+  "message": "Validated official early admission",
+  "last_attempt_at": "2026-12-28T11:32:42.516487+00:00",
+  "last_success_at": "2026-12-28T11:32:42.516487+00:00",
+  "last_checked_at": "2026-12-28T11:32:42.516487+00:00",
+  "timing": {
+    "retry_at": 1798457613.6954954,
+    "strikes": 0,
+    "physical_gap": 12.2,
+    "inventory_gap": 30,
+    "inventory_at": 1798457588.7348094,
+    "quota_interval": null,
+    "quota_until": 0
+  },
   "record_count": 1,
   "error": null
 }

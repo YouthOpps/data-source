@@ -11,6 +11,8 @@
     ],
     "language": "en",
     "publisher_country": "ES",
+    "source": "es-uc3m-admissions",
+    "location": "Madrid, Spain",
     "host_countries": [
       "ES"
     ],
@@ -24,12 +26,10 @@
       "international students"
     ],
     "summary": "Early entry to eligible UC3M bachelor’s and dual degrees for students from non-Spanish secondary education systems. Equivalent secondary qualifications, a strong academic record and B2 in the teaching language are required. Some education systems also have an overseas residence condition. The 4U Alliance and international dual degrees are excluded. Individual degrees may close ahead of the final deadline.",
-    "source": "es-uc3m-admissions",
-    "location": "Madrid, Spain",
     "created_at": "2026-11-17T21:42:55+00:00",
     "updated_at": "2026-12-27T10:45:08+00:00",
     "first_seen_at": "2026-11-17T21:42:55+00:00",
-    "last_seen_at": "2026-12-27T10:45:08+00:00",
-    "last_checked_at": "2026-12-27T10:45:08+00:00"
+    "last_seen_at": "2026-12-28T11:33:21.495610+00:00",
+    "last_checked_at": "2026-12-28T11:33:21.495610+00:00"
   }
 ]
