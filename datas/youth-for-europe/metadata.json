@@ -10,18 +10,18 @@
   "inventory_scope": "complete-publisher-browse-opportunities",
   "state": "success",
   "status": "success",
-  "last_attempt_at": "2026-12-27T22:06:57.214Z",
+  "last_attempt_at": "2026-12-28T14:50:46.724Z",
   "record_count": 6,
   "message": "Complete global Explore inventory",
   "timing": {
-    "retry_at": 1798409418.4835453,
+    "retry_at": 1798469649.1891859,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798409436.2835453,
+    "inventory_at": 1798469666.9891858,
     "quota_interval": null,
     "quota_until": 0
   },
-  "last_checked_at": "2026-12-27T22:06:57.214Z",
-  "last_success_at": "2026-12-27T22:06:57.214Z"
+  "last_checked_at": "2026-12-28T14:50:46.724Z",
+  "last_success_at": "2026-12-28T14:50:46.724Z"
 }
