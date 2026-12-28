@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "id": "cisco-2030417",
+    "source": "cisco",
+    "source_url": "https://careers.cisco.com/global/en/sitemap_index.xml",
+    "title": "AI Researcher (Infrastructure) III (Full Time)- United States ENG/CPO/AISWP ETR",
+    "url": "https://careers.cisco.com/global/en/job/CISCISGLOBAL2030417EXTERNALENGLOBAL/AI-Researcher-Infrastructure-III-Full-Time-United-States-ENG-CPO-AISWP-ETR",
+    "category": "jobs",
+    "summary": "Cisco lists this US role under entry-level jobs. The PhD track requires no prior years of related experience. Check the listing for other qualifications and availability.",
+    "status": "open",
+    "deadline": null,
+    "published_at": "2026-12-14T00:00:00Z",
+    "host_countries": [
+      "US"
+    ],
+    "eligible_countries": [],
+    "location": "San Francisco, California, United States",
+    "employer": "Cisco",
+    "publisher_country": "US",
+    "attribution": "Cisco official early-career job listings",
+    "source_documents": [
+      "https://careers.cisco.com/global/en/sitemap_index.xml",
+      "https://careers.cisco.com/global/en/job/CISCISGLOBAL2030417EXTERNALENGLOBAL/AI-Researcher-Infrastructure-III-Full-Time-United-States-ENG-CPO-AISWP-ETR",
+      "https://careers.cisco.com/global/en/entry-level-jobs"
+    ],
+    "created_at": "2026-12-28T13:10:00.907Z",
+    "first_seen_at": "2026-12-28T13:10:00.907Z",
+    "updated_at": "2026-12-28T13:10:00.907Z",
+    "last_seen_at": "2026-12-28T13:10:00.907Z",
+    "last_checked_at": "2026-12-28T13:10:00.907Z"
+  }
+]

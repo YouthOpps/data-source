@@ -6,10 +6,20 @@
   "publisher_country": "US",
   "attribution": "Cisco official early-career job listings",
   "status": "success",
-  "last_attempt_at": "2026-12-27T19:12:23.215Z",
-  "last_success_at": "2026-12-27T19:12:23.215Z",
-  "last_checked_at": "2026-12-27T19:12:23.215Z",
-  "record_count": 0,
-  "message": "Validated complete US early-career inventory retains 0 vacancies",
-  "error": null
+  "state": "success",
+  "last_attempt_at": "2026-12-28T13:10:01.031Z",
+  "last_success_at": "2026-12-28T13:10:01.031Z",
+  "last_checked_at": "2026-12-28T13:10:01.031Z",
+  "record_count": 1,
+  "message": "Complete Cisco inventory retains 1 vacancies",
+  "error": null,
+  "timing": {
+    "retry_at": 1798463413.105242,
+    "strikes": 0,
+    "physical_gap": 12.2,
+    "inventory_gap": 30,
+    "inventory_at": 1798463400.905242,
+    "quota_interval": null,
+    "quota_until": 0
+  }
 }
