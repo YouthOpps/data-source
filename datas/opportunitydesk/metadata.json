@@ -10,11 +10,11 @@
   "inventory_scope": "individual-public-announcements",
   "state": "success",
   "status": "success",
-  "last_attempt_at": "2026-12-27T07:47:27.407Z",
-  "last_success_at": "2026-12-27T10:14:34.656Z",
-  "last_checked_at": "2026-12-27T10:14:34.656Z",
+  "last_attempt_at": "2026-12-28T08:51:33.113Z",
+  "last_success_at": "2026-12-28T11:19:55.573Z",
+  "last_checked_at": "2026-12-28T11:19:55.573Z",
   "record_count": 847,
   "message": "Refresh retained 847 records",
   "error": null,
-  "retry_at": 1798366504.0617692
+  "retry_at": 1798456824.9426425
 }
