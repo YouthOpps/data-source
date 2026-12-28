@@ -7,12 +7,22 @@
   "publisher_country": "PL",
   "publisher_type": "university",
   "attribution": "Warsaw University of Technology International Students Office",
+  "state": "success",
   "status": "success",
-  "last_attempt_at": "2026-12-27T23:14:36.962047Z",
-  "last_success_at": "2026-12-27T23:14:36.962047Z",
-  "last_checked_at": "2026-12-27T23:16:44.551015Z",
-  "record_count": 0,
-  "message": "Collected and validated 0 current Warsaw Tech intake records",
+  "last_attempt_at": "2026-12-28T10:42:51.346730Z",
+  "last_success_at": "2026-12-28T10:42:51.346730Z",
+  "last_checked_at": "2026-12-28T10:44:09.629686Z",
+  "record_count": 4,
+  "message": "Collected 4 current MSc rounds",
   "failure_stage": null,
-  "error": null
+  "error": null,
+  "timing": {
+    "retry_at": 1798454677.2752616,
+    "strikes": 0,
+    "physical_gap": 12.2,
+    "inventory_gap": 30,
+    "inventory_at": 1798454647.2752616,
+    "quota_interval": null,
+    "quota_until": 0
+  }
 }
