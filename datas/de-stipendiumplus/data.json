@@ -6,7 +6,8 @@
     "url": "https://stipendiumplus.de/studierende/was-bietet-mir-ein-stipendium/",
     "source": "de-stipendiumplus",
     "source_url": "https://stipendiumplus.de/",
-    "language": "de",
+    "language": "en",
+    "summary_language": "en",
     "publisher_country": "DE",
     "kind": "programme-overview",
     "category": "scholarships",
@@ -32,9 +33,9 @@
     },
     "created_at": "2026-10-09T02:56:56.741Z",
     "first_seen_at": "2026-10-09T02:56:56.741Z",
-    "updated_at": "2026-12-28T09:22:12.150Z",
-    "last_seen_at": "2026-12-28T09:22:12.150Z",
-    "last_checked_at": "2026-12-28T09:22:12.150Z"
+    "updated_at": "2026-12-28T09:42:38.743Z",
+    "last_seen_at": "2026-12-28T09:42:38.743Z",
+    "last_checked_at": "2026-12-28T09:42:38.743Z"
   },
   {
     "id": "04c595320e4789c5298e9cd4",
@@ -43,7 +44,8 @@
     "url": "https://stipendiumplus.de/promovierende/was-bietet-mir-ein-stipendium/",
     "source": "de-stipendiumplus",
     "source_url": "https://stipendiumplus.de/",
-    "language": "de",
+    "language": "en",
+    "summary_language": "en",
     "publisher_country": "DE",
     "kind": "programme-overview",
     "category": "scholarships",
@@ -71,9 +73,9 @@
     },
     "created_at": "2026-10-09T02:56:56.741Z",
     "first_seen_at": "2026-10-09T02:56:56.741Z",
-    "updated_at": "2026-12-28T09:22:12.150Z",
-    "last_seen_at": "2026-12-28T09:22:12.150Z",
-    "last_checked_at": "2026-12-28T09:22:12.150Z"
+    "updated_at": "2026-12-28T09:42:38.743Z",
+    "last_seen_at": "2026-12-28T09:42:38.743Z",
+    "last_checked_at": "2026-12-28T09:42:38.743Z"
   },
   {
     "id": "75d447719c699bdd421e5e10",
@@ -82,7 +84,8 @@
     "url": "https://stipendiumplus.de/auszubildende/",
     "source": "de-stipendiumplus",
     "source_url": "https://stipendiumplus.de/",
-    "language": "de",
+    "language": "en",
+    "summary_language": "en",
     "publisher_country": "DE",
     "kind": "programme-overview",
     "category": "scholarships",
@@ -105,9 +108,9 @@
     },
     "created_at": "2026-10-09T02:56:56.741Z",
     "first_seen_at": "2026-10-09T02:56:56.741Z",
-    "updated_at": "2026-12-28T09:22:12.150Z",
-    "last_seen_at": "2026-12-28T09:22:12.150Z",
-    "last_checked_at": "2026-12-28T09:22:12.150Z"
+    "updated_at": "2026-12-28T09:42:38.743Z",
+    "last_seen_at": "2026-12-28T09:42:38.743Z",
+    "last_checked_at": "2026-12-28T09:42:38.743Z"
   },
   {
     "id": "9be63c651c41a31b17b39a24",
@@ -117,6 +120,7 @@
     "source": "de-stipendiumplus",
     "source_url": "https://stipendiumplus.de/",
     "language": "de",
+    "summary_language": "en",
     "publisher_country": "DE",
     "kind": "programme-overview",
     "category": "scholarships",
@@ -140,9 +144,9 @@
     },
     "created_at": "2026-10-09T02:56:56.741Z",
     "first_seen_at": "2026-10-09T02:56:56.741Z",
-    "updated_at": "2026-12-28T09:22:12.150Z",
-    "last_seen_at": "2026-12-28T09:22:12.150Z",
-    "last_checked_at": "2026-12-28T09:22:12.150Z"
+    "updated_at": "2026-12-28T09:42:38.743Z",
+    "last_seen_at": "2026-12-28T09:42:38.743Z",
+    "last_checked_at": "2026-12-28T09:42:38.743Z"
   },
   {
     "id": "4fb292008b2a3ffa28977996",
@@ -152,6 +156,7 @@
     "source": "de-stipendiumplus",
     "source_url": "https://stipendiumplus.de/",
     "language": "de",
+    "summary_language": "en",
     "publisher_country": "DE",
     "kind": "opportunity",
     "category": "training",
@@ -179,9 +184,9 @@
     "event_end": "2027-09-10",
     "created_at": "2026-10-09T02:56:56.741Z",
     "first_seen_at": "2026-10-09T02:56:56.741Z",
-    "updated_at": "2026-12-28T09:22:12.150Z",
-    "last_seen_at": "2026-12-28T09:22:12.150Z",
-    "last_checked_at": "2026-12-28T09:22:12.150Z"
+    "updated_at": "2026-12-28T09:42:38.743Z",
+    "last_seen_at": "2026-12-28T09:42:38.743Z",
+    "last_checked_at": "2026-12-28T09:42:38.743Z"
   },
   {
     "id": "f1b5a5eae29322796443d4d6",
@@ -190,7 +195,8 @@
     "url": "https://stipendiumplus.de/die-werke/china-kompetenz-projekt-chin-kobe/",
     "source": "de-stipendiumplus",
     "source_url": "https://stipendiumplus.de/",
-    "language": "de",
+    "language": "en",
+    "summary_language": "en",
     "publisher_country": "DE",
     "kind": "programme-overview",
     "category": "training",
@@ -217,9 +223,9 @@
     },
     "created_at": "2026-10-09T02:56:56.741Z",
     "first_seen_at": "2026-10-09T02:56:56.741Z",
-    "updated_at": "2026-12-28T09:22:12.150Z",
-    "last_seen_at": "2026-12-28T09:22:12.150Z",
-    "last_checked_at": "2026-12-28T09:22:12.150Z"
+    "updated_at": "2026-12-28T09:42:38.743Z",
+    "last_seen_at": "2026-12-28T09:42:38.743Z",
+    "last_checked_at": "2026-12-28T09:42:38.743Z"
   },
   {
     "id": "f27a3b56fd7e20f6f4cad463",
@@ -229,6 +235,7 @@
     "source": "de-stipendiumplus",
     "source_url": "https://stipendiumplus.de/",
     "language": "de",
+    "summary_language": "en",
     "publisher_country": "DE",
     "kind": "programme-overview",
     "category": "training",
@@ -251,8 +258,8 @@
     },
     "created_at": "2026-10-09T02:56:56.741Z",
     "first_seen_at": "2026-10-09T02:56:56.741Z",
-    "updated_at": "2026-12-28T09:22:12.150Z",
-    "last_seen_at": "2026-12-28T09:22:12.150Z",
-    "last_checked_at": "2026-12-28T09:22:12.150Z"
+    "updated_at": "2026-12-28T09:42:38.743Z",
+    "last_seen_at": "2026-12-28T09:42:38.743Z",
+    "last_checked_at": "2026-12-28T09:42:38.743Z"
   }
 ]
