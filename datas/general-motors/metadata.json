@@ -6,10 +6,20 @@
   "publisher_country": "US",
   "attribution": "General Motors official featured early-career vacancies",
   "status": "success",
-  "last_attempt_at": "2026-12-27T23:21:24.385Z",
-  "last_success_at": "2026-12-27T23:21:24.385Z",
-  "last_checked_at": "2026-12-27T23:21:24.385Z",
+  "state": "success",
+  "last_attempt_at": "2026-12-28T12:10:32.252878Z",
+  "last_success_at": "2026-12-28T12:10:32.252878Z",
+  "last_checked_at": "2026-12-28T12:10:32.252878Z",
   "record_count": 3,
-  "message": "Validated complete US early-career inventory retains 3 vacancies",
-  "error": null
+  "message": "Complete featured inventory",
+  "error": null,
+  "timing": {
+    "retry_at": 1798459944.1034493,
+    "strikes": 0,
+    "physical_gap": 12.2,
+    "inventory_gap": 30,
+    "inventory_at": 1798459931.9034493,
+    "quota_interval": null,
+    "quota_until": 0
+  }
 }
