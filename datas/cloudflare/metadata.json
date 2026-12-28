@@ -6,10 +6,20 @@
   "publisher_country": "US",
   "attribution": "Cloudflare official early-career job listings",
   "status": "success",
-  "last_attempt_at": "2026-12-27T16:59:38.631Z",
-  "last_success_at": "2026-12-27T16:59:38.631Z",
-  "last_checked_at": "2026-12-27T16:59:38.631Z",
+  "last_attempt_at": "2026-12-28T12:02:01.996703+00:00",
+  "last_success_at": "2026-12-28T12:02:01.996703+00:00",
+  "last_checked_at": "2026-12-28T12:02:01.996703+00:00",
   "record_count": 2,
-  "message": "Validated complete US early-career inventory retains 2 vacancies",
-  "error": null
+  "message": "Complete board; 2 US vacancies",
+  "error": null,
+  "state": "success",
+  "pacing": {
+    "retry_at": 1798459377.362387,
+    "strikes": 0,
+    "physical_gap": 12.2,
+    "inventory_gap": 30,
+    "inventory_at": 1798459395.162387,
+    "quota_interval": null,
+    "quota_until": 0
+  }
 }
