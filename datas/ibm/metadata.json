@@ -10,18 +10,18 @@
   "attribution": "IBM https://www.ibm.com/ ; original factual programme summaries and direct official links",
   "status": "success",
   "state": "success",
-  "last_attempt_at": "2026-12-28T12:13:37.324Z",
-  "last_checked_at": "2026-12-28T12:15:35.960Z",
-  "last_success_at": "2026-12-28T12:13:37.324Z",
+  "last_attempt_at": "2026-12-28T12:38:15.170Z",
+  "last_checked_at": "2026-12-28T12:40:12.145Z",
+  "last_success_at": "2026-12-28T12:38:15.170Z",
   "record_count": 5,
   "message": "Collected 5 IBM programmes",
   "error": null,
   "timing": {
-    "retry_at": 1798460148.1140578,
+    "retry_at": 1798461624.2875817,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798460059.8605664,
+    "inventory_at": 1798461537.8235888,
     "quota_interval": null,
     "quota_until": 0
   }
