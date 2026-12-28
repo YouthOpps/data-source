@@ -1,57 +1,215 @@
 [
   {
-    "id": "5b28a5f476a31170f256719b",
-    "title": "Od nápadu k projektu",
-    "url": "https://www.dzs.cz/udalost/od-napadu-k-projektu-5",
+    "id": "598c3597d525aeed8f1a5367",
+    "title": "Dobrovolnické projekty",
+    "url": "https://www.dzs.cz/program/evropsky-sbor-solidarity/projekty-granty#dobrovolnicke-projekty",
     "source": "cz-dzs",
     "source_url": "https://www.dzs.cz/program/evropsky-sbor-solidarity/projekty-granty",
     "published_at": null,
-    "summary": "Uzávěrka přihlášek: 2026-10-25. Termín akce: 2026-11-21. Je ti 18–30 let a chceš dělat něco smysluplného pro svou komunitu? Přijeď na školení a zjisti, jak svůj nápad posunout od myšlenky k realizaci. / Solidární projekty podporují mladé lidi, kteří chtějí pozitivně změnit okolí a přinést pozitivní změnu ve své komunitě – ať už v oblasti ekologie, kultury, digitálních... / Účast na školení je hrazena z evropského programu a pro tebe je bezplatná. Hrazeno je ubytování, strava i cestovní náklady. Vše potřebné bude k dispozici na školení.",
+    "summary": "Uzávěrky přihlášek: 2027-02-18, 2027-10-05. Dobrovolnické projekty 18. února 2027 do 12:00h 5. října 2027 do 12:00h Projekty umožnují mladým lidem vyjet jako dobrovolník pomáhat místním komunitám do zahraničí, získat rozhled a nové přátele, naučit se něco nového a získat cenné životní zkušenosti. V rámci Individuálního dobrovolnictví účastníci vyrážejí na 2 týdny – 12 měsíců vykonávat dobrovolnickou činnost na plný úvazek (30–38 hodin týdně) a to v zemi původu dobrovolníka nebo v zahraničí. Další možností je zapojit se do Dobrovolnických týmů o minimálně 5 lidech z nejméně dvou různých...",
     "tags": [],
-    "location": "Brno",
-    "deadline": "2026-10-25",
+    "location": null,
+    "deadline": "2027-10-05",
     "language": "cs",
-    "category": "training",
+    "category": "grants",
     "categories": [
-      "training"
+      "grants"
     ],
-    "kind": "opportunity",
-    "host_countries": [
-      "CZ"
-    ],
+    "kind": "institutional-grant",
+    "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "CZ",
-    "created_at": "2026-10-09T23:14:14.898Z",
-    "updated_at": "2026-10-14T03:45:56.694Z",
-    "first_seen_at": "2026-10-09T23:14:14.898Z",
-    "last_seen_at": "2026-10-16T04:31:48.211Z",
-    "last_checked_at": "2026-10-16T04:39:32.351Z",
+    "created_at": "2026-12-28T02:33:41.668Z",
+    "updated_at": "2026-12-28T02:33:41.668Z",
+    "first_seen_at": "2026-12-28T02:33:41.668Z",
+    "last_seen_at": "2026-12-28T02:33:41.668Z",
+    "last_checked_at": "2026-12-28T02:37:29.910Z",
     "status": "open",
     "classification": {
       "method": "publisher-html",
       "status": "classified",
       "evidence": [
         "Dům zahraniční spolupráce (DZS), Czech National Agency for International Education and Research; European Commission/EACEA; SALTO-YOUTH https://www.salto-youth.net/ and the named training organisers",
-        "Publisher: https://www.dzs.cz/udalost/od-napadu-k-projektu-5",
-        "Discovered at: https://www.dzs.cz/program/evropsky-sbor-solidarity",
-        "Publisher excerpt (cs): Je ti 18–30 let a chceš dělat něco smysluplného pro svou komunitu? Přijeď na školení a zjisti, jak svůj nápad posunout od myšlenky k realizaci.",
-        "Publisher excerpt (cs): Solidární projekty podporují mladé lidi, kteří chtějí pozitivně změnit okolí a přinést pozitivní změnu ve své komunitě – ať už v oblasti ekologie, kultury, digitálních dovedností, inkluze nebo mezigenerační spolupráce. Projekt...",
-        "Publisher excerpt (cs): Účast na školení je hrazena z evropského programu a pro tebe je bezplatná. Hrazeno je ubytování, strava i cestovní náklady. Vše potřebné bude k dispozici na školení."
+        "Publisher: https://www.dzs.cz/program/evropsky-sbor-solidarity/projekty-granty#dobrovolnicke-projekty",
+        "Call timeline: https://www.dzs.cz/vyzva_sbor#dobrovolnicke-projekty",
+        "Published deadlines: 2027-02-18, 2027-10-05",
+        "Publisher timeline: Dobrovolnické projekty 18. února 2027 do 12:00h 5. října 2027 do 12:00h",
+        "Publisher excerpt (cs): Projekty umožnují mladým lidem vyjet jako dobrovolník pomáhat místním komunitám do zahraničí, získat rozhled a nové přátele, naučit se něco nového a získat cenné životní zkušenosti. V rámci Individuálního dobrovolnictví účastníci..."
       ]
     },
     "summary_language": "cs"
   },
   {
-    "id": "8c04fdb0668b2d3cec7b87e5",
-    "title": "Volunteering for ALL - Slovakia December 2026",
-    "url": "https://www.salto-youth.net/tools/european-training-calendar/training/volunteering-for-all-slovakia-december-2026.15317/",
+    "id": "5c7f64c01eb258eeb2abfab3",
+    "title": "Informační webinář pro žadatele o solidární projekty ESC30",
+    "url": "https://www.dzs.cz/udalost/informacni-webinar-pro-zadatele-o-solidarni-projekty-esc30-1",
     "source": "cz-dzs",
     "source_url": "https://www.dzs.cz/program/evropsky-sbor-solidarity/projekty-granty",
     "published_at": null,
-    "summary": "Application deadline: 2026-10-22T00:00:00Z. Location: Slovak Republic. Did you know you can get funding for volunteering projects for young people from disadvantaged backgrounds? / In 3 training days, we show you the possibilities that volunteering (within the European Solidarity Corps ) has to offer for young people from disadvantaged or... / Come and experience the benefits that international cooperation can have for your organisation and young people with fewer opportunities. Explore the funding...",
+    "summary": "Uzávěrka přihlášek: 2027-01-12. Termín akce: 2027-01-14. Plánujete rozjet projekt, který pomůže vaší komunitě? Solidární projekty programu Evropský sbor solidarity podporují iniciativy mladých lidí, které přinášejí pozitivní změny do našeho okolí. Pokud svou žádost zvažujete, tento webinář je tu pro vás a provede vás... / Mladé lidi ve věku 18–30 let , kteří plánují podat svou žádost o solidární projekt a chtějí si ujasnit formální náležitosti.",
     "tags": [],
-    "location": "Slovak Republic",
-    "deadline": "2026-10-22T00:00:00Z",
+    "location": "Online",
+    "deadline": "2027-01-12",
+    "language": "cs",
+    "category": "training",
+    "categories": [
+      "training"
+    ],
+    "kind": "opportunity",
+    "host_countries": [],
+    "eligible_countries": [],
+    "publisher_country": "CZ",
+    "created_at": "2026-12-28T02:33:41.668Z",
+    "updated_at": "2026-12-28T02:33:41.668Z",
+    "first_seen_at": "2026-12-28T02:33:41.668Z",
+    "last_seen_at": "2026-12-28T02:33:41.668Z",
+    "last_checked_at": "2026-12-28T02:37:29.910Z",
+    "status": "open",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Dům zahraniční spolupráce (DZS), Czech National Agency for International Education and Research; European Commission/EACEA; SALTO-YOUTH https://www.salto-youth.net/ and the named training organisers",
+        "Publisher: https://www.dzs.cz/udalost/informacni-webinar-pro-zadatele-o-solidarni-projekty-esc30-1",
+        "Discovered at: https://www.dzs.cz/vyzva_sbor",
+        "Publisher excerpt (cs): Plánujete rozjet projekt, který pomůže vaší komunitě? Solidární projekty programu Evropský sbor solidarity podporují iniciativy mladých lidí, které přinášejí pozitivní změny do našeho okolí. Pokud svou žádost zvažujete, tento webinář je...",
+        "Publisher excerpt (cs): Mladé lidi ve věku 18–30 let , kteří plánují podat svou žádost o solidární projekt a chtějí si ujasnit formální náležitosti."
+      ]
+    },
+    "summary_language": "cs"
+  },
+  {
+    "id": "60486e7362c5a590dfd1cd48",
+    "title": "Webinář: Tipy k žádosti pro zájemce o solidární projekty ESC30",
+    "url": "https://www.dzs.cz/udalost/webinar-tipy-k-zadosti-pro-zajemce-o-solidarni-projekty-esc30-1",
+    "source": "cz-dzs",
+    "source_url": "https://www.dzs.cz/program/evropsky-sbor-solidarity/projekty-granty",
+    "published_at": null,
+    "summary": "Uzávěrka přihlášek: 2027-02-03. Termín akce: 2027-02-05. Plánujete podat žádost o solidární projekt a nejste si jistí, jak správně vyplnit formulář? Tento webinář vás krok za krokem provede celým procesem – od registrací až po odevzdání finální žádosti. Zaměříme se na konkrétní části formuláře a upozorníme na nejčastější... / 📅 Pátek 5. února 2027 | od 13:00 do 15:00 📍 Online – Microsoft Teams 💶 Účast je zdarma.",
+    "tags": [],
+    "location": "Online",
+    "deadline": "2027-02-03",
+    "language": "cs",
+    "category": "training",
+    "categories": [
+      "training"
+    ],
+    "kind": "opportunity",
+    "host_countries": [],
+    "eligible_countries": [],
+    "publisher_country": "CZ",
+    "created_at": "2026-12-28T02:33:41.668Z",
+    "updated_at": "2026-12-28T02:33:41.668Z",
+    "first_seen_at": "2026-12-28T02:33:41.668Z",
+    "last_seen_at": "2026-12-28T02:33:41.668Z",
+    "last_checked_at": "2026-12-28T02:37:29.910Z",
+    "status": "open",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Dům zahraniční spolupráce (DZS), Czech National Agency for International Education and Research; European Commission/EACEA; SALTO-YOUTH https://www.salto-youth.net/ and the named training organisers",
+        "Publisher: https://www.dzs.cz/udalost/webinar-tipy-k-zadosti-pro-zajemce-o-solidarni-projekty-esc30-1",
+        "Discovered at: https://www.dzs.cz/vyzva_sbor",
+        "Publisher excerpt (cs): Plánujete podat žádost o solidární projekt a nejste si jistí, jak správně vyplnit formulář? Tento webinář vás krok za krokem provede celým procesem – od registrací až po odevzdání finální žádosti. Zaměříme se na konkrétní části...",
+        "Publisher excerpt (cs): 📅 Pátek 5. února 2027 | od 13:00 do 15:00 📍 Online – Microsoft Teams 💶 Účast je zdarma."
+      ]
+    },
+    "summary_language": "cs"
+  },
+  {
+    "id": "69a6487a122aa1c95f0220fe",
+    "title": "Dobrovolnická činnost v rámci Evropského dobrovolnického sboru humanitární pomoci",
+    "url": "https://www.dzs.cz/program/evropsky-sbor-solidarity/projekty-granty#centralizovane-aktivity",
+    "source": "cz-dzs",
+    "source_url": "https://www.dzs.cz/program/evropsky-sbor-solidarity/projekty-granty",
+    "published_at": null,
+    "summary": "Uzávěrky přihlášek: 2027-04-22. Dobrovolnická činnost v rámci Evropského dobrovolnického sboru humanitární pomoci 22. dubna 2027 do17:00 Tato aktivita umožňuje mladým lidem ve věku 18–35 let zapojit se do krátkodobých i dlouhodobých dobrovolnických projektů v zemích mimo EU, kde probíhají humanitární operace. Dobrovolníci pracují na zlepšení životních podmínek místních komunit, posilování jejich odolnosti či připravenosti na katastrofy a přispívají k přechodu od humanitární pomoci k udržitelnému rozvoji. Projekty musí respektovat zásady humanity, neutrality, nestrannosti a nezávislosti a...",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-04-22",
+    "language": "cs",
+    "category": "grants",
+    "categories": [
+      "grants"
+    ],
+    "kind": "institutional-grant",
+    "host_countries": [],
+    "eligible_countries": [],
+    "publisher_country": "CZ",
+    "created_at": "2026-12-28T02:33:41.668Z",
+    "updated_at": "2026-12-28T02:33:41.668Z",
+    "first_seen_at": "2026-12-28T02:33:41.668Z",
+    "last_seen_at": "2026-12-28T02:33:41.668Z",
+    "last_checked_at": "2026-12-28T02:37:29.910Z",
+    "status": "open",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Dům zahraniční spolupráce (DZS), Czech National Agency for International Education and Research; European Commission/EACEA; SALTO-YOUTH https://www.salto-youth.net/ and the named training organisers",
+        "Publisher: https://www.dzs.cz/program/evropsky-sbor-solidarity/projekty-granty#centralizovane-aktivity",
+        "Call timeline: https://www.dzs.cz/vyzva_sbor#centralizovane-aktivity",
+        "Published deadlines: 2027-04-22",
+        "Publisher timeline: Dobrovolnická činnost v rámci Evropského dobrovolnického sboru humanitární pomoci 22. dubna 2027 do17:00",
+        "Publisher excerpt (cs): Tato aktivita umožňuje mladým lidem ve věku 18–35 let zapojit se do krátkodobých i dlouhodobých dobrovolnických projektů v zemích mimo EU, kde probíhají humanitární operace. Dobrovolníci pracují na zlepšení životních podmínek místních..."
+      ]
+    },
+    "summary_language": "cs"
+  },
+  {
+    "id": "6c24b6e2125c49a55e01e832",
+    "title": "Solidární projekty",
+    "url": "https://www.dzs.cz/program/evropsky-sbor-solidarity/projekty-granty#solidarni-projekty",
+    "source": "cz-dzs",
+    "source_url": "https://www.dzs.cz/program/evropsky-sbor-solidarity/projekty-granty",
+    "published_at": null,
+    "summary": "Uzávěrky přihlášek: 2027-02-18, 2027-10-05. Solidární projekty 18. února 2027 do 12:00h 5. října 2027 do 12:00 Za dobrovolnictvím nemusíte nikam cestovat. Pokud je ve vašem okolí něco, co chcete změnit, můžete se pustit do vlastního solidárního projektu. / Dejte dohromady tým alespoň pěti mladých lidí ve věku od 18 do 30 let a proměňte svůj nápad v konkrétní aktivitu. / Náklady spojené s řízením projektu: 630 eur za měsíc: prostředky můžete využít na náklady spojené s projektovými aktivitami, například materiálem, pronájmem...",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-10-05",
+    "language": "cs",
+    "category": "grants",
+    "categories": [
+      "grants"
+    ],
+    "kind": "opportunity",
+    "host_countries": [],
+    "eligible_countries": [],
+    "publisher_country": "CZ",
+    "created_at": "2026-12-28T02:33:41.668Z",
+    "updated_at": "2026-12-28T02:33:41.668Z",
+    "first_seen_at": "2026-12-28T02:33:41.668Z",
+    "last_seen_at": "2026-12-28T02:33:41.668Z",
+    "last_checked_at": "2026-12-28T02:37:29.910Z",
+    "status": "open",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Dům zahraniční spolupráce (DZS), Czech National Agency for International Education and Research; European Commission/EACEA; SALTO-YOUTH https://www.salto-youth.net/ and the named training organisers",
+        "Publisher: https://www.dzs.cz/program/evropsky-sbor-solidarity/projekty-granty#solidarni-projekty",
+        "Call timeline: https://www.dzs.cz/vyzva_sbor#solidarni-projekty",
+        "Published deadlines: 2027-02-18, 2027-10-05",
+        "Publisher timeline: Solidární projekty 18. února 2027 do 12:00h 5. října 2027 do 12:00",
+        "Publisher excerpt (cs): Za dobrovolnictvím nemusíte nikam cestovat. Pokud je ve vašem okolí něco, co chcete změnit, můžete se pustit do vlastního solidárního projektu.",
+        "Publisher excerpt (cs): Dejte dohromady tým alespoň pěti mladých lidí ve věku od 18 do 30 let a proměňte svůj nápad v konkrétní aktivitu.",
+        "Publisher excerpt (cs): Náklady spojené s řízením projektu: 630 eur za měsíc: prostředky můžete využít na náklady spojené s projektovými aktivitami, například materiálem, pronájmem prostor, cestovným nebo propagací."
+      ]
+    },
+    "summary_language": "cs"
+  },
+  {
+    "id": "93d2557bc792e762eb309d83",
+    "title": "PBA Team volunteering- A tool to support social inclusion",
+    "url": "https://www.salto-youth.net/tools/european-training-calendar/training/pba-team-volunteering-a-tool-to-support-social-inclusion.15606/",
+    "source": "cz-dzs",
+    "source_url": "https://www.dzs.cz/program/evropsky-sbor-solidarity/projekty-granty",
+    "published_at": null,
+    "summary": "Application deadline: 2027-02-06T00:00:00Z. Location: Tunisia. Partnership-building Activity 19-23 April 2027. A PBA for organisations looking for partners for volunteering teams, and for ideas on how to include inclusive elements in their projects. / 35 participants from Erasmus+ Youth Programme countries , Southern Mediterranean countries and recommended for Youth workers, Youth project managers... / explore other funding opportunities for your initiatives through Erasmus+ Youth and the European Solidarity Corps, such as mobility for youth workers, youth...",
+    "tags": [],
+    "location": "Tunisia",
+    "deadline": "2027-02-06T00:00:00Z",
     "language": "en",
     "category": "training",
     "categories": [
@@ -59,30 +217,70 @@
     ],
     "kind": "opportunity",
     "host_countries": [
-      "SK"
+      "TN"
     ],
     "eligible_countries": [],
     "publisher_country": "CZ",
-    "created_at": "2026-10-09T23:14:14.898Z",
-    "updated_at": "2026-10-14T03:45:56.694Z",
-    "first_seen_at": "2026-10-09T23:14:14.898Z",
-    "last_seen_at": "2026-10-16T04:31:48.211Z",
-    "last_checked_at": "2026-10-16T04:39:32.351Z",
+    "created_at": "2026-12-28T02:33:41.668Z",
+    "updated_at": "2026-12-28T02:33:41.668Z",
+    "first_seen_at": "2026-12-28T02:33:41.668Z",
+    "last_seen_at": "2026-12-28T02:33:41.668Z",
+    "last_checked_at": "2026-12-28T02:37:29.910Z",
     "status": "open",
     "classification": {
       "method": "publisher-html",
       "status": "classified",
       "evidence": [
         "Dům zahraniční spolupráce (DZS), Czech National Agency for International Education and Research; European Commission/EACEA; SALTO-YOUTH https://www.salto-youth.net/ and the named training organisers",
-        "Publisher: https://www.salto-youth.net/tools/european-training-calendar/training/volunteering-for-all-slovakia-december-2026.15317/",
+        "Publisher: https://www.salto-youth.net/tools/european-training-calendar/training/pba-team-volunteering-a-tool-to-support-social-inclusion.15606/",
         "DZS discovery: https://www.dzs.cz/networking-activities",
-        "Organiser: SALTO Inclusion & Diversity (SALTO Resource Centre) Co-organiser(s): Iuventa - Slovak ESC NA ( National Agency )",
-        "Publisher excerpt (en): Did you know you can get funding for volunteering projects for young people from disadvantaged backgrounds?",
-        "Publisher excerpt (en): In 3 training days, we show you the possibilities that volunteering (within the European Solidarity Corps ) has to offer for young people from disadvantaged or underprivileged backgrounds. A volunteering project might just be the...",
-        "Publisher excerpt (en): Come and experience the benefits that international cooperation can have for your organisation and young people with fewer opportunities. Explore the funding possibilities of the European Solidarity Corps and specific inclusion support....",
-        "Advertised closing day: 2026-10-21"
+        "Organiser: SALTO EuroMed (SALTO Resource Centre) Co-organiser(s): SALTO European Solidarity Corps ( SALTO Resource Centre ) SALTO Inclusion & Diversity ( SALTO Resource Centre )",
+        "Publisher excerpt (en): A PBA for organisations looking for partners for volunteering teams, and for ideas on how to include inclusive elements in their projects.",
+        "Publisher excerpt (en): 35 participants from Erasmus+ Youth Programme countries , Southern Mediterranean countries and recommended for Youth workers, Youth project managers, Volunteering mentors",
+        "Publisher excerpt (en): explore other funding opportunities for your initiatives through Erasmus+ Youth and the European Solidarity Corps, such as mobility for youth workers, youth exchanges, solidarity projects etc.",
+        "Advertised closing day: 2027-02-05"
       ]
     },
     "summary_language": "en"
+  },
+  {
+    "id": "94aa9eaeba8063cc1e5eb69d",
+    "title": "Dobrovolnické týmy v oblastech s vysokou prioritou",
+    "url": "https://www.dzs.cz/program/evropsky-sbor-solidarity/projekty-granty#centralizovane-aktivity",
+    "source": "cz-dzs",
+    "source_url": "https://www.dzs.cz/program/evropsky-sbor-solidarity/projekty-granty",
+    "published_at": null,
+    "summary": "Uzávěrky přihlášek: 2027-03-04. Dobrovolnické týmy v oblastech s vysokou prioritou 4. března 2027 do 17:00h Dobrovolnické týmy se zaměřují na tři klíčové oblasti – posilování celospolečenské připravenosti a podpory pro lidi zasažené konflikty či katastrofami, podporu vzdělávání mladých lidí s omezenými příležitostmi a posilování mezigenerační spravedlnosti a solidarity.",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-03-04",
+    "language": "cs",
+    "category": "grants",
+    "categories": [
+      "grants"
+    ],
+    "kind": "institutional-grant",
+    "host_countries": [],
+    "eligible_countries": [],
+    "publisher_country": "CZ",
+    "created_at": "2026-12-28T02:33:41.668Z",
+    "updated_at": "2026-12-28T02:33:41.668Z",
+    "first_seen_at": "2026-12-28T02:33:41.668Z",
+    "last_seen_at": "2026-12-28T02:33:41.668Z",
+    "last_checked_at": "2026-12-28T02:37:29.910Z",
+    "status": "open",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Dům zahraniční spolupráce (DZS), Czech National Agency for International Education and Research; European Commission/EACEA; SALTO-YOUTH https://www.salto-youth.net/ and the named training organisers",
+        "Publisher: https://www.dzs.cz/program/evropsky-sbor-solidarity/projekty-granty#centralizovane-aktivity",
+        "Call timeline: https://www.dzs.cz/vyzva_sbor#centralizovane-aktivity",
+        "Published deadlines: 2027-03-04",
+        "Publisher timeline: Dobrovolnické týmy v oblastech s vysokou prioritou 4. března 2027 do 17:00h",
+        "Publisher excerpt (cs): Dobrovolnické týmy se zaměřují na tři klíčové oblasti – posilování celospolečenské připravenosti a podpory pro lidi zasažené konflikty či katastrofami, podporu vzdělávání mladých lidí s omezenými příležitostmi a posilování mezigenerační..."
+      ]
+    },
+    "summary_language": "cs"
   }
 ]
