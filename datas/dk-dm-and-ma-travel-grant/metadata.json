@@ -6,12 +6,22 @@
   "language": "en",
   "publisher_country": "DK",
   "publisher_type": "non-profit",
+  "attribution": "DM Students — DM and MA student membership programmes",
+  "state": "success",
   "status": "success",
-  "last_attempt_at": "2026-12-27T21:41:36.943Z",
-  "last_success_at": "2026-12-27T21:41:36.943Z",
-  "last_checked_at": "2026-12-27T21:48:54.778Z",
+  "last_attempt_at": "2026-12-28T09:23:46.926Z",
+  "last_checked_at": "2026-12-28T09:30:26.162Z",
+  "last_success_at": "2026-12-28T09:23:46.926Z",
   "record_count": 5,
-  "message": "Collected 5 validated DM student funding and member training programmes",
+  "message": "Collected 5 current DM programmes",
   "error": null,
-  "attribution": "DM Students — DM and MA student membership programmes"
+  "timing": {
+    "retry_at": 1798450238.3415766,
+    "strikes": 0,
+    "physical_gap": 12.2,
+    "inventory_gap": 30,
+    "inventory_at": 1798450165.9130983,
+    "quota_interval": null,
+    "quota_until": 0
+  }
 }
