@@ -7,11 +7,21 @@
   "publisher_country": "BG",
   "publisher_type": "unknown",
   "status": "success",
-  "last_attempt_at": "2026-12-27T18:52:20.482Z",
-  "last_success_at": "2026-12-27T18:52:20.482Z",
-  "last_checked_at": "2026-12-27T18:52:20.482Z",
+  "last_attempt_at": "2026-12-28T12:06:51.856Z",
+  "last_success_at": "2026-12-28T12:06:51.856Z",
+  "last_checked_at": "2026-12-28T12:06:51.856Z",
   "record_count": 0,
-  "message": "Validated refresh retains 0 records",
+  "message": "Read 250, retained 0",
   "error": null,
-  "attribution": "FEBA Alumni"
+  "attribution": "FEBA Alumni",
+  "state": "success",
+  "timing": {
+    "retry_at": 1798459622.365077,
+    "strikes": 0,
+    "physical_gap": 12.2,
+    "inventory_gap": 30,
+    "inventory_at": 1798459610.165077,
+    "quota_interval": null,
+    "quota_until": 0
+  }
 }
