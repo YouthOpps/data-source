@@ -1,16 +1,19 @@
 [
   {
-    "id": "527f1b3c7ff1f6a990ea1cfc",
-    "title": "STUDY OF THE U.S. INSTITUTES FOR SECONDARY SCHOOL EDUCATORS (SUSI)",
-    "url": "https://hu.usembassy.gov/susi-secondary-educators/",
+    "id": "23263163912fe5430b6f00a2",
+    "title": "FULBRIGHT OUTREACH LECTURING FUND (OLF)",
+    "url": "https://fulbrightscholars.org/OLF",
     "source": "hu-fulbright-hungary",
     "source_url": "https://fulbright.hu/",
     "published_at": null,
-    "summary": "5 hetes, nyári, intenzív, poszt-graduális program 30-50 éves középiskolai tanároknak és oktatási szakembereknek . A program célja az Egyesült Államokkal foglalkozó tananyagok továbbfejlesztése, valamint hogy a pedagógusok számára olyan oktatási anyagokat biztosítson, amelyekkel hazatérésük után középiskolákban és más oktatási intézményekben taníthatnak az Egyesült Államokról. Fogadóintézmények:",
-    "tags": [],
+    "summary": "Rövid távú utazási támogatás az Egyesült Államokban tartózkodó magyar Fulbright ösztöndíjas oktatóknak és kutatóknak, hogy további amerikai intézményeket látogathassanak meg.",
+    "tags": [
+      "rolling-applications"
+    ],
     "location": null,
-    "deadline": "2027-01-11",
-    "language": "hu/en",
+    "deadline": null,
+    "language": "en",
+    "summary_language": "hu",
     "category": "grants",
     "categories": [
       "grants"
@@ -21,11 +24,6 @@
     ],
     "eligible_countries": [],
     "publisher_country": "HU",
-    "created_at": "2026-12-16T23:25:28.645Z",
-    "updated_at": "2026-12-17T21:09:50.374Z",
-    "first_seen_at": "2026-12-16T23:25:28.645Z",
-    "last_seen_at": "2026-12-27T21:25:07.830Z",
-    "last_checked_at": "2026-12-27T21:25:07.830Z",
     "status": "open",
     "classification": {
       "method": "publisher-call-html",
@@ -33,7 +31,199 @@
       "evidence": [
         "https://fulbright.hu/special-short-term-grants/"
       ]
-    }
+    },
+    "created_at": "2026-10-08T17:41:38.476Z",
+    "first_seen_at": "2026-10-08T17:41:38.476Z",
+    "updated_at": "2026-12-28T09:42:35.553Z",
+    "last_seen_at": "2026-12-28T09:42:35.553Z",
+    "last_checked_at": "2026-12-28T09:42:35.553Z"
+  },
+  {
+    "id": "30f5c843ffb40ae0da52cd6a",
+    "title": "FULBRIGHT SPECIALIST PROGRAM",
+    "url": "https://fulbright.hu/fulbright-specialist-program",
+    "source": "hu-fulbright-hungary",
+    "source_url": "https://fulbright.hu/",
+    "published_at": null,
+    "summary": "Lehetőség amerikai tudósok meghívására magyar intézmények számára 2-6 hét időtartamra.",
+    "tags": [
+      "rolling-applications"
+    ],
+    "location": null,
+    "deadline": null,
+    "language": "en",
+    "summary_language": "hu",
+    "category": "grants",
+    "categories": [
+      "grants"
+    ],
+    "kind": "institutional-grant",
+    "host_countries": [
+      "HU"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "HU",
+    "status": "open",
+    "classification": {
+      "method": "publisher-call-html",
+      "status": "classified",
+      "evidence": [
+        "https://fulbright.hu/special-short-term-grants/"
+      ]
+    },
+    "created_at": "2026-10-08T17:41:38.476Z",
+    "first_seen_at": "2026-10-08T17:41:38.476Z",
+    "updated_at": "2026-12-28T09:42:35.553Z",
+    "last_seen_at": "2026-12-28T09:42:35.553Z",
+    "last_checked_at": "2026-12-28T09:42:35.553Z"
+  },
+  {
+    "id": "358981817f3bec47bf6b715f",
+    "title": "JOHN McCAIN STUDY OF THE U.S. INSTITUTE FOR STUDENT LEADERS ON THE RULE OF LAW AND PUBLIC SERVICE (McCAIN SUSI)",
+    "url": "https://hu.usembassy.gov/susi-student-leaders/",
+    "source": "hu-fulbright-hungary",
+    "source_url": "https://fulbright.hu/",
+    "published_at": null,
+    "summary": "5 hetes, nyári, intenzív, posztgraduális program katonai valamint rendvédelmi egyetemek jelenlegi és frissen végzett 18-25 éves hallgatóinak . A program bemutatja Amerika alapító elveit és kormányzati rendszerét. A résztvevők a jogállamiság kérdését az Egyesült Államok globális stabilitási és biztonsági törekvéseinek tükrében vizsgálják, különös tekintettel az amerikai kormányzati, katonai és bűnüldözési intézmények működésére. Fogadóintézmény:",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-01-22",
+    "language": "en",
+    "summary_language": "hu",
+    "category": "grants",
+    "categories": [
+      "grants"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "US"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "HU",
+    "status": "open",
+    "classification": {
+      "method": "publisher-call-html",
+      "status": "classified",
+      "evidence": [
+        "https://fulbright.hu/special-short-term-grants/"
+      ]
+    },
+    "created_at": "2026-12-28T09:42:35.553Z",
+    "first_seen_at": "2026-12-28T09:42:35.553Z",
+    "updated_at": "2026-12-28T09:42:35.553Z",
+    "last_seen_at": "2026-12-28T09:42:35.553Z",
+    "last_checked_at": "2026-12-28T09:42:35.553Z"
+  },
+  {
+    "id": "4c02f98b5c9a46633d61e273",
+    "title": "FULBRIGHT TEACHING EXCELLENCE AND ACHIEVEMENT (TEA) PROGRAM",
+    "url": "https://hu.usembassy.gov/fulbright-teaching-excellence-and-achievement-program/",
+    "source": "hu-fulbright-hungary",
+    "source_url": "https://fulbright.hu/",
+    "published_at": null,
+    "summary": "Hat hetes szakmai tréning és tanulmányi program az Egyesült Államokban középiskolai tanárok számára, 2028. januártól vagy 2028. szeptembertől.",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-02-26",
+    "language": "en",
+    "summary_language": "hu",
+    "category": "grants",
+    "categories": [
+      "grants"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "US"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "HU",
+    "status": "open",
+    "classification": {
+      "method": "publisher-call-html",
+      "status": "classified",
+      "evidence": [
+        "https://fulbright.hu/special-short-term-grants/"
+      ]
+    },
+    "created_at": "2026-12-28T09:42:35.553Z",
+    "first_seen_at": "2026-12-28T09:42:35.553Z",
+    "updated_at": "2026-12-28T09:42:35.553Z",
+    "last_seen_at": "2026-12-28T09:42:35.553Z",
+    "last_checked_at": "2026-12-28T09:42:35.553Z"
+  },
+  {
+    "id": "527f1b3c7ff1f6a990ea1cfc",
+    "title": "STUDY OF THE U.S. INSTITUTES FOR SECONDARY SCHOOL EDUCATORS (SUSI)",
+    "url": "https://hu.usembassy.gov/susi-secondary-educators/",
+    "source": "hu-fulbright-hungary",
+    "source_url": "https://fulbright.hu/",
+    "published_at": null,
+    "summary": "5 hetes, nyári, intenzív, poszt-graduális program 30-50 éves középiskolai tanároknak és oktatási szakembereknek . A program célja az Egyesült Államokkal foglalkozó tananyagok továbbfejlesztése, valamint hogy a pedagógusok számára olyan oktatási anyagokat biztosítson, amelyekkel hazatérésük után középiskolákban és más oktatási intézményekben taníthatnak az Egyesült Államokról. Fogadóintézmények:",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-01-11",
+    "language": "en",
+    "summary_language": "hu",
+    "category": "grants",
+    "categories": [
+      "grants"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "US"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "HU",
+    "status": "open",
+    "classification": {
+      "method": "publisher-call-html",
+      "status": "classified",
+      "evidence": [
+        "https://fulbright.hu/special-short-term-grants/"
+      ]
+    },
+    "created_at": "2026-12-16T23:25:28.645Z",
+    "first_seen_at": "2026-12-16T23:25:28.645Z",
+    "updated_at": "2026-12-28T09:42:35.553Z",
+    "last_seen_at": "2026-12-28T09:42:35.553Z",
+    "last_checked_at": "2026-12-28T09:42:35.553Z"
+  },
+  {
+    "id": "a7b113f53b9804062bad27a8",
+    "title": "STUDY OF THE U.S. INSTITUTES FOR SCHOLARS (SUSI)",
+    "url": "https://hu.usembassy.gov/susi-scholars/",
+    "source": "hu-fulbright-hungary",
+    "source_url": "https://fulbright.hu/",
+    "published_at": null,
+    "summary": "5 hetes, nyári, intenzív, posztgraduális program egyetemi oktatóknak, kutatóknak . A program célja, hogy a résztvevők elmélyítsék az amerikai társadalommal, innovációkkal és intézményekkel kapcsolatos ismereteiket, a tantervek fejlesztésével az Egyesült Államokkal kapcsolatos oktatás és kutatás minőségének javítása a külföldi felsőoktatási intézményekben. Az alábbi témakörökben várjuk a pályázatokat:",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-01-11",
+    "language": "en",
+    "summary_language": "hu",
+    "category": "grants",
+    "categories": [
+      "grants"
+    ],
+    "kind": "opportunity",
+    "host_countries": [
+      "US"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "HU",
+    "status": "open",
+    "classification": {
+      "method": "publisher-call-html",
+      "status": "classified",
+      "evidence": [
+        "https://fulbright.hu/special-short-term-grants/"
+      ]
+    },
+    "created_at": "2026-12-16T23:25:28.645Z",
+    "first_seen_at": "2026-12-16T23:25:28.645Z",
+    "updated_at": "2026-12-28T09:42:35.553Z",
+    "last_seen_at": "2026-12-28T09:42:35.553Z",
+    "last_checked_at": "2026-12-28T09:42:35.553Z"
   },
   {
     "id": "bab4462a15963cb99b2d7a29",
@@ -48,7 +238,8 @@
     ],
     "location": null,
     "deadline": null,
-    "language": "hu/en",
+    "language": "en",
+    "summary_language": "en",
     "category": "grants",
     "categories": [
       "grants"
@@ -59,11 +250,6 @@
     ],
     "eligible_countries": [],
     "publisher_country": "HU",
-    "created_at": "2026-10-08T17:41:38.476Z",
-    "updated_at": "2026-10-08T17:41:38.476Z",
-    "first_seen_at": "2026-10-08T17:41:38.476Z",
-    "last_seen_at": "2026-12-27T21:25:07.830Z",
-    "last_checked_at": "2026-12-27T21:25:07.830Z",
     "status": "open",
     "classification": {
       "method": "publisher-call-html",
@@ -71,6 +257,50 @@
       "evidence": [
         "https://fulbright.hu/special-short-term-grants/"
       ]
-    }
+    },
+    "created_at": "2026-10-08T17:41:38.476Z",
+    "first_seen_at": "2026-10-08T17:41:38.476Z",
+    "updated_at": "2026-12-28T09:42:35.553Z",
+    "last_seen_at": "2026-12-28T09:42:35.553Z",
+    "last_checked_at": "2026-12-28T09:42:35.553Z"
+  },
+  {
+    "id": "f4b2b67733189e4485d725e0",
+    "title": "FULBRIGHT INTERCOUNTRY LECTURING PROGRAM",
+    "url": "https://fulbright.hu/fulbright-intercountry-lecturing-program",
+    "source": "hu-fulbright-hungary",
+    "source_url": "https://fulbright.hu/",
+    "published_at": null,
+    "summary": "Lehetőség más európai országokban oktató amerikai Fulbright ösztöndíjasok meghívására magyar intézmények számára.",
+    "tags": [
+      "rolling-applications"
+    ],
+    "location": null,
+    "deadline": null,
+    "language": "en",
+    "summary_language": "hu",
+    "category": "grants",
+    "categories": [
+      "grants"
+    ],
+    "kind": "institutional-grant",
+    "host_countries": [
+      "HU"
+    ],
+    "eligible_countries": [],
+    "publisher_country": "HU",
+    "status": "open",
+    "classification": {
+      "method": "publisher-call-html",
+      "status": "classified",
+      "evidence": [
+        "https://fulbright.hu/special-short-term-grants/"
+      ]
+    },
+    "created_at": "2026-10-08T17:41:38.476Z",
+    "first_seen_at": "2026-10-08T17:41:38.476Z",
+    "updated_at": "2026-12-28T09:42:35.553Z",
+    "last_seen_at": "2026-12-28T09:42:35.553Z",
+    "last_checked_at": "2026-12-28T09:42:35.553Z"
   }
 ]

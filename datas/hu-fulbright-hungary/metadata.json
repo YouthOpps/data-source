@@ -6,12 +6,22 @@
   "language": "hu/en",
   "publisher_country": "HU",
   "publisher_type": "foundation",
+  "attribution": "Hungarian-American Fulbright Commission",
+  "state": "success",
   "status": "success",
-  "last_attempt_at": "2026-12-27T21:25:07.830Z",
-  "last_success_at": "2026-12-27T21:25:07.830Z",
-  "last_checked_at": "2026-12-27T21:25:07.830Z",
-  "record_count": 2,
-  "message": "Validated refresh retains 2 records",
+  "last_attempt_at": "2026-12-28T09:42:37.080Z",
+  "last_checked_at": "2026-12-28T09:42:37.080Z",
+  "record_count": 8,
+  "message": "Complete refresh retains 8 records",
   "error": null,
-  "attribution": "Hungarian-American Fulbright Commission"
+  "last_success_at": "2026-12-28T09:42:37.080Z",
+  "timing": {
+    "retry_at": 1798450985.550986,
+    "strikes": 0,
+    "physical_gap": 12.2,
+    "inventory_gap": 30,
+    "inventory_at": 1798450985.550986,
+    "quota_interval": null,
+    "quota_until": 0
+  }
 }
