@@ -1,17 +1,27 @@
 {
   "display_name": "Charles University",
+  "attribution": "Charles University",
   "source": "cz-charles-university",
   "source_url": "https://cuni.cz/UKEN-927.html",
   "website_url": "https://cuni.cz/UKEN-1617.html",
   "language": "en",
   "publisher_country": "CZ",
   "publisher_type": "university",
+  "state": "success",
   "status": "success",
-  "last_attempt_at": "2026-12-28T07:24:58.331Z",
-  "last_success_at": "2026-12-28T07:24:58.331Z",
-  "last_checked_at": "2026-12-28T07:24:58.331Z",
-  "record_count": 48,
-  "message": "Validated refresh retains 48 accessible records; UJOP excluded because its robots policy was unavailable",
-  "error": null,
-  "attribution": "Charles University"
+  "last_attempt_at": "2026-12-28T11:01:32.817Z",
+  "last_checked_at": "2026-12-28T11:09:16.590Z",
+  "message": "Collected 25 funding pages and notices",
+  "timing": {
+    "retry_at": 1798456168.737936,
+    "strikes": 0,
+    "physical_gap": 12.2,
+    "inventory_gap": 30,
+    "inventory_at": 1798456156.537936,
+    "quota_interval": null,
+    "quota_until": 0
+  },
+  "last_success_at": "2026-12-28T11:09:16.590Z",
+  "record_count": 49,
+  "error": null
 }
