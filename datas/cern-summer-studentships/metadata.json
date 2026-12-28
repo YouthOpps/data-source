@@ -9,10 +9,20 @@
   "attribution": "CERN Careers",
   "status": "success",
   "record_count": 2,
-  "last_attempt_at": "2026-12-27T15:39:18.534Z",
-  "last_success_at": "2026-12-27T15:43:52.468Z",
-  "last_checked_at": "2026-12-27T15:43:52.468Z",
-  "message": "Collected and checked the official CERN summer studentship calls",
+  "last_attempt_at": "2026-12-28T12:19:09.897712+00:00",
+  "last_success_at": "2026-12-28T12:19:51.144518+00:00",
+  "last_checked_at": "2026-12-28T12:19:51.144518+00:00",
+  "message": "Checked CERN summer studentships",
   "failure_stage": null,
-  "error": null
+  "error": null,
+  "state": "success",
+  "timing": {
+    "retry_at": 1798460403.301125,
+    "strikes": 0,
+    "physical_gap": 12.2,
+    "inventory_gap": 30,
+    "inventory_at": 1798460394.8257911,
+    "quota_interval": null,
+    "quota_until": 0
+  }
 }
