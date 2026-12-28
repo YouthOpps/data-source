@@ -9,18 +9,18 @@
   "attribution": "Hungarian-American Fulbright Commission",
   "state": "success",
   "status": "success",
-  "last_attempt_at": "2026-12-28T09:42:37.080Z",
-  "last_checked_at": "2026-12-28T09:42:37.080Z",
+  "last_attempt_at": "2026-12-28T09:58:17.531Z",
+  "last_checked_at": "2026-12-28T09:58:17.531Z",
   "record_count": 8,
   "message": "Complete refresh retains 8 records",
   "error": null,
-  "last_success_at": "2026-12-28T09:42:37.080Z",
+  "last_success_at": "2026-12-28T09:58:17.531Z",
   "timing": {
-    "retry_at": 1798450985.550986,
+    "retry_at": 1798451925.9823554,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798450985.550986,
+    "inventory_at": 1798451925.9823554,
     "quota_interval": null,
     "quota_until": 0
   }
