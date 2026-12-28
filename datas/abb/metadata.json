@@ -5,11 +5,21 @@
   "website_url": "https://careers.abb/us/en/abb-discovery",
   "publisher_country": "US",
   "attribution": "ABB official early-career listings",
+  "state": "success",
   "status": "success",
-  "last_attempt_at": "2026-12-27T21:07:57.826Z",
-  "last_success_at": "2026-12-27T21:07:57.826Z",
-  "last_checked_at": "2026-12-27T21:07:57.826Z",
+  "last_attempt_at": "2026-12-28T12:36:05.352Z",
+  "last_checked_at": "2026-12-28T12:36:05.352Z",
+  "last_success_at": "2026-12-28T12:36:05.352Z",
   "record_count": 2,
-  "message": "Validated complete ABB US Discovery inventory retains 2 opportunities",
-  "error": null
+  "message": "Collected 2 US Discovery calls",
+  "error": null,
+  "timing": {
+    "retry_at": 1798461375.1635292,
+    "strikes": 0,
+    "physical_gap": 12.2,
+    "inventory_gap": 30,
+    "inventory_at": 1798461392.963529,
+    "quota_interval": null,
+    "quota_until": 0
+  }
 }
