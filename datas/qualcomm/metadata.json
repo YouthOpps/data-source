@@ -1,15 +1,24 @@
 {
   "source": "qualcomm",
+  "website_url": "https://www.qualcomm.com/company/careers/internships-and-early-in-career-opportunities/americas",
   "display_name": "Qualcomm US early-career programmes and vacancies",
   "source_url": "https://careers.qualcomm.com/careers/sitemap_index.xml?domain=qualcomm.com",
-  "website_url": "https://www.qualcomm.com/company/careers/internships-and-early-in-career-opportunities/americas",
   "publisher_country": "US",
   "attribution": "Qualcomm official early-career job listings",
   "status": "success",
-  "last_attempt_at": "2026-12-27T22:16:23.179Z",
-  "last_success_at": "2026-12-27T22:16:23.179Z",
-  "last_checked_at": "2026-12-27T22:16:23.179Z",
+  "state": "success",
+  "last_attempt_at": "2026-12-28T10:59:08.674044+00:00",
+  "last_checked_at": "2026-12-28T10:59:08.674044+00:00",
+  "last_success_at": "2026-12-28T10:59:08.674044+00:00",
   "record_count": 0,
-  "message": "Validated complete US early-career inventory retains 0 vacancies",
-  "error": null
+  "message": "US early-career scan retained 0. Excluded head-noindex 118, other titles 2112",
+  "timing": {
+    "retry_at": 1798455559.3558278,
+    "strikes": 0,
+    "physical_gap": 12.2,
+    "inventory_gap": 30,
+    "inventory_at": 1798455577.1558278,
+    "quota_interval": null,
+    "quota_until": 0
+  }
 }
