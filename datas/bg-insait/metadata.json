@@ -1,18 +1,28 @@
 {
   "display_name": "INSAIT",
   "source": "bg-insait",
-  "name": "INSAIT — reviewed public research, recruitment and EXPLORER programmes",
-  "source_url": "https://insait.ai/insait-opens-applications-for-surf-2026-summer-research-internship-program/",
-  "website_url": "https://insait.ai/surf/",
+  "name": "INSAIT — public research, recruitment and EXPLORER programmes",
+  "source_url": "https://insait.ai/join-insait/",
+  "website_url": "https://insait.ai/",
   "language": "en",
   "publisher_country": "BG",
   "publisher_type": "university",
-  "attribution": "INSAIT at Sofia University https://insait.ai/ and its EXPLORER programme https://explorer.insait.ai/ with DeepMind for the named scholarship",
+  "attribution": "INSAIT at Sofia University and its EXPLORER programme",
   "status": "success",
-  "last_attempt_at": "2026-12-27T11:20:32.220Z",
-  "last_success_at": "2026-12-27T11:20:32.220Z",
-  "last_checked_at": "2026-12-27T11:38:56.922Z",
-  "record_count": 8,
-  "message": "Validated refresh retains 8 reviewed INSAIT opportunities",
-  "error": null
+  "last_attempt_at": "2026-12-28T09:47:07.734092Z",
+  "last_success_at": "2026-12-28T09:47:07.734092Z",
+  "last_checked_at": "2026-12-28T09:51:27.700103Z",
+  "record_count": 7,
+  "message": "Validated 7 opportunities",
+  "error": null,
+  "timing": {
+    "retry_at": 1798451497.653964,
+    "strikes": 0,
+    "physical_gap": 12.2,
+    "inventory_gap": 30,
+    "inventory_at": 1798451485.453964,
+    "quota_interval": null,
+    "quota_until": 0
+  },
+  "state": "success"
 }

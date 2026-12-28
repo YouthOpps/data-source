@@ -4,7 +4,7 @@
     "title": "INSAIT and MIT CSAIL Joint Research Program",
     "url": "https://insait.ai/mit/",
     "source": "bg-insait",
-    "source_url": "https://insait.ai/insait-opens-applications-for-surf-2026-summer-research-internship-program/",
+    "source_url": "https://insait.ai/mit/",
     "published_at": null,
     "summary": "Any individual who has received an offer for a position at INSAIT, according to the Internal Rules for Organising the Program of the Institute for Computer Science Research (INSAIT) for conducting research aimed at preparing for academic positions (“tenure-track” program), is eligible to participate in the program. Application Submission (by 30th of April): Interested INSAIT candidates submit their application, including a CV and a description of their research interests. The INSAIT and MIT CSAIL ( Computer Science & Artificial Intelligence Laboratory ) Joint Research Program establishes a...",
     "tags": [],
@@ -22,54 +22,17 @@
     "eligible_countries": [],
     "publisher_country": "BG",
     "created_at": "2026-10-10T07:23:37.735Z",
-    "updated_at": "2026-10-14T03:46:01.316Z",
+    "updated_at": "2026-12-28T09:47:07.734092Z",
     "first_seen_at": "2026-10-10T07:23:37.735Z",
-    "last_seen_at": "2026-12-27T11:20:32.220Z",
-    "last_checked_at": "2026-12-27T11:38:56.922Z",
+    "last_seen_at": "2026-12-28T09:47:07.734092Z",
+    "last_checked_at": "2026-12-28T09:51:25.753580Z",
     "status": "unknown",
     "classification": {
-      "method": "publisher-html",
+      "method": "publisher-api",
       "status": "classified",
       "evidence": [
-        "INSAIT at Sofia University https://insait.ai/ and its EXPLORER programme https://explorer.insait.ai/ with DeepMind for the named scholarship",
+        "INSAIT at Sofia University and its EXPLORER programme",
         "Current programme content: https://insait.ai/mit/"
-      ]
-    }
-  },
-  {
-    "id": "226d2c24b40a04cfc39e5d06",
-    "title": "INSAIT Launches Applications for SURF 2025 – A Premier Summer Research Internship Program",
-    "url": "https://insait.ai/insait-launches-applications-for-surf-2025-a-premier-summer-research-internship-program/",
-    "source": "bg-insait",
-    "source_url": "https://insait.ai/insait-opens-applications-for-surf-2026-summer-research-internship-program/",
-    "published_at": null,
-    "summary": "INSAIT is thrilled to announce that applications are now open for the Summer Undergraduate Research Fellowship (SURF) 2025. Now in its third edition, SURF has already established itself as a leading platform for nurturing top talent in artificial intelligence (AI) and computing, attracting participants from over 60 countries in its previous editions. The SURF program offers students the unique opportunity to engage in cutting-edge research under the guidance of world-class mentors at INSAIT. Participants tackle some of the most exciting challenges in AI today, gaining invaluable experience...",
-    "tags": [],
-    "location": null,
-    "deadline": null,
-    "language": "en",
-    "category": "internships",
-    "categories": [
-      "internships"
-    ],
-    "kind": "opportunity",
-    "host_countries": [
-      "BG"
-    ],
-    "eligible_countries": [],
-    "publisher_country": "BG",
-    "created_at": "2026-12-27T11:20:32.220Z",
-    "updated_at": "2026-12-27T11:20:32.220Z",
-    "first_seen_at": "2026-12-27T11:20:32.220Z",
-    "last_seen_at": "2026-12-27T11:20:32.220Z",
-    "last_checked_at": "2026-12-27T11:38:56.922Z",
-    "status": "unknown",
-    "classification": {
-      "method": "publisher-html",
-      "status": "classified",
-      "evidence": [
-        "INSAIT at Sofia University https://insait.ai/ and its EXPLORER programme https://explorer.insait.ai/ with DeepMind for the named scholarship",
-        "Current programme content: https://insait.ai/insait-launches-applications-for-surf-2025-a-premier-summer-research-internship-program/"
       ]
     }
   },
@@ -78,7 +41,7 @@
     "title": "Faculty at INSAIT",
     "url": "https://insait.ai/faculty/",
     "source": "bg-insait",
-    "source_url": "https://insait.ai/insait-opens-applications-for-surf-2026-summer-research-internship-program/",
+    "source_url": "https://insait.ai/faculty/",
     "published_at": null,
     "summary": "INSAIT is interested in outstanding candidates who love to explore and believe in making an impact on the world through scientific exploration and curiosity. INSAIT is structured according to modern, successful academic practices already deployed by leading research institutions worldwide. Towards that, INSAIT employs the standard tenure-track model where junior faculty join the tenure track for up to five years, with the opportunity to establish a world-class research program and form a research group. The tenure-track process and corresponding evaluations follow similar steps as all...",
     "tags": [],
@@ -94,16 +57,16 @@
     "eligible_countries": [],
     "publisher_country": "BG",
     "created_at": "2026-10-10T07:23:37.735Z",
-    "updated_at": "2026-10-14T03:46:01.316Z",
+    "updated_at": "2026-12-28T09:47:07.734092Z",
     "first_seen_at": "2026-10-10T07:23:37.735Z",
-    "last_seen_at": "2026-12-27T11:20:32.220Z",
-    "last_checked_at": "2026-12-27T11:38:56.922Z",
-    "status": "unknown",
+    "last_seen_at": "2026-12-28T09:47:07.734092Z",
+    "last_checked_at": "2026-12-28T09:51:25.753580Z",
+    "status": "open",
     "classification": {
-      "method": "publisher-html",
+      "method": "publisher-api",
       "status": "classified",
       "evidence": [
-        "INSAIT at Sofia University https://insait.ai/ and its EXPLORER programme https://explorer.insait.ai/ with DeepMind for the named scholarship",
+        "INSAIT at Sofia University and its EXPLORER programme",
         "Current programme content: https://insait.ai/faculty/"
       ]
     }
@@ -113,9 +76,9 @@
     "title": "Summer AI Research Program for Students",
     "url": "https://insait.ai/summer-ai-research-program-for-students/",
     "source": "bg-insait",
-    "source_url": "https://insait.ai/insait-opens-applications-for-surf-2026-summer-research-internship-program/",
+    "source_url": "https://insait.ai/summer-ai-research-program-for-students/",
     "published_at": null,
-    "summary": "The selected students will receive a monthly scholarship of 1,500 leva. The application window will officially open in early 2024. More information about the conditions and schedule of admission activities will be announced in the coming months on this website, as well as on INSAIT’s social networks. The STARS (Science, Technology and AI Research Internship for High-School Students) summer AI research program offers a unique opportunity for motivated 10th and 11th grade students to engage in the development of the latest technologies and research in the field of artificial intelligence and...",
+    "summary": "The selected students will receive a monthly scholarship of 1,500 leva. The STARS (Science, Technology and AI Research Internship for High-School Students) summer AI research program offers a unique opportunity for motivated 10th and 11th grade students to engage in the development of the latest technologies and research in the field of artificial intelligence and computer science under the guidance of INSAIT researchers . The program is 8 weeks long. Students will work in person at the institute’s premises in Sofia Tech Park in the summer of 2024. Applications are open to 10th and 11th...",
     "tags": [],
     "location": null,
     "deadline": null,
@@ -131,16 +94,16 @@
     "eligible_countries": [],
     "publisher_country": "BG",
     "created_at": "2026-10-10T07:23:37.735Z",
-    "updated_at": "2026-10-14T03:46:01.316Z",
+    "updated_at": "2026-12-28T09:47:07.734092Z",
     "first_seen_at": "2026-10-10T07:23:37.735Z",
-    "last_seen_at": "2026-12-27T11:20:32.220Z",
-    "last_checked_at": "2026-12-27T11:38:56.922Z",
+    "last_seen_at": "2026-12-28T09:47:07.734092Z",
+    "last_checked_at": "2026-12-28T09:51:25.753580Z",
     "status": "unknown",
     "classification": {
-      "method": "publisher-html",
+      "method": "publisher-api",
       "status": "classified",
       "evidence": [
-        "INSAIT at Sofia University https://insait.ai/ and its EXPLORER programme https://explorer.insait.ai/ with DeepMind for the named scholarship",
+        "INSAIT at Sofia University and its EXPLORER programme",
         "Current programme content: https://insait.ai/summer-ai-research-program-for-students/"
       ]
     }
@@ -150,8 +113,8 @@
     "title": "EXPLORER – бакалавърска програма в AI и Deep Tech",
     "url": "https://explorer.insait.ai/",
     "source": "bg-insait",
-    "source_url": "https://insait.ai/insait-opens-applications-for-surf-2026-summer-research-internship-program/",
-    "published_at": "2025-10-24T13:32:50Z",
+    "source_url": "https://explorer.insait.ai/",
+    "published_at": null,
     "summary": "Прием 2027/2028 – очаквайте скоро! Участниците в програма EXPLORER получават стипендия на обща стойност 36 000 евро за четиригодишния период на обучение. Бакалавърската програма в AI и Deep Tech EXPLORER (EXcellence Program in technoLOgy and REseaRch) е насочена към завършващи средно образование ученици със силен интерес към информатиката, изкуствения интелект и дълбоките технологии. Чрез съчетаване на бакалавърската програма по „Информатика” във Факултета по математика и информатика (ФМИ) на Софийския университет с изследванията в INSAIT и екосистемата около него, участниците в програмата...",
     "tags": [],
     "location": null,
@@ -168,16 +131,16 @@
     "eligible_countries": [],
     "publisher_country": "BG",
     "created_at": "2026-10-10T07:23:37.735Z",
-    "updated_at": "2026-10-14T03:46:01.316Z",
+    "updated_at": "2026-12-28T09:47:07.734092Z",
     "first_seen_at": "2026-10-10T07:23:37.735Z",
-    "last_seen_at": "2026-12-27T11:20:32.220Z",
-    "last_checked_at": "2026-12-27T11:38:56.922Z",
+    "last_seen_at": "2026-12-28T09:47:07.734092Z",
+    "last_checked_at": "2026-12-28T09:51:25.753580Z",
     "status": "unknown",
     "classification": {
-      "method": "publisher-html",
+      "method": "publisher-api",
       "status": "classified",
       "evidence": [
-        "INSAIT at Sofia University https://insait.ai/ and its EXPLORER programme https://explorer.insait.ai/ with DeepMind for the named scholarship",
+        "INSAIT at Sofia University and its EXPLORER programme",
         "Current programme content: https://explorer.insait.ai/"
       ]
     }
@@ -187,7 +150,7 @@
     "title": "DeepMind PhD Scholarships at INSAIT",
     "url": "https://insait.ai/deepmind-phd-scholarships/",
     "source": "bg-insait",
-    "source_url": "https://insait.ai/insait-opens-applications-for-surf-2026-summer-research-internship-program/",
+    "source_url": "https://insait.ai/deepmind-phd-scholarships/",
     "published_at": null,
     "summary": "All eligible applicants who apply to a PhD research degree, with a research proposal in the specific area of Machine Learning or Artificial Intelligence, will be automatically considered for the scholarship.For more information about the INSAIT PhD program, and to apply for the PhD fellowships, please follow this link: https://insait.ai/phd INSAIT – Institute for Computer Science, Artificial Intelligence and Technology and DeepMind have formed a partnership supporting students in their PhD studies in the field of Machine Learning or Artificial Intelligence (AI). The spirit of the Donation...",
     "tags": [],
@@ -203,16 +166,16 @@
     "eligible_countries": [],
     "publisher_country": "BG",
     "created_at": "2026-10-10T07:23:37.735Z",
-    "updated_at": "2026-10-14T03:46:01.316Z",
+    "updated_at": "2026-12-28T09:47:07.734092Z",
     "first_seen_at": "2026-10-10T07:23:37.735Z",
-    "last_seen_at": "2026-12-27T11:20:32.220Z",
-    "last_checked_at": "2026-12-27T11:38:56.922Z",
-    "status": "unknown",
+    "last_seen_at": "2026-12-28T09:47:07.734092Z",
+    "last_checked_at": "2026-12-28T09:51:25.753580Z",
+    "status": "open",
     "classification": {
-      "method": "publisher-html",
+      "method": "publisher-api",
       "status": "classified",
       "evidence": [
-        "INSAIT at Sofia University https://insait.ai/ and its EXPLORER programme https://explorer.insait.ai/ with DeepMind for the named scholarship",
+        "INSAIT at Sofia University and its EXPLORER programme",
         "Current programme content: https://insait.ai/deepmind-phd-scholarships/"
       ]
     }
@@ -222,9 +185,9 @@
     "title": "Postdoc at INSAIT",
     "url": "https://insait.ai/post-doc-at-insait/",
     "source": "bg-insait",
-    "source_url": "https://insait.ai/insait-opens-applications-for-surf-2026-summer-research-internship-program/",
+    "source_url": "https://insait.ai/post-doc-at-insait/",
     "published_at": null,
-    "summary": "To apply, you must hold a PhD degree in computer science, data science, mathematics, physics, statistics, or electrical engineering. If you are finishing your PhD, you can still apply, however, you should have obtained the PhD degree by the time you start the postdoctoral position at INSAIT. We welcome all excellent candidates with a strong academic background who are keen on conducting world-class research in the general field of AI and computer science. To complete the application, you need to: upload a supporting research statement",
+    "summary": "To apply, you must hold a PhD degree in computer science, data science, mathematics, physics, statistics, or electrical engineering. If you are finishing your PhD, you can still apply, however, you should have obtained the PhD degree by the time you start the postdoctoral position at INSAIT. We welcome all excellent candidates with a strong academic background who are keen on conducting world-class research in the general field of AI and computer science. INSAIT adopts a rolling admission process meaning students can apply at any point during the year. To apply for an INSAIT postdoctoral...",
     "tags": [],
     "location": null,
     "deadline": null,
@@ -238,16 +201,16 @@
     "eligible_countries": [],
     "publisher_country": "BG",
     "created_at": "2026-10-10T07:23:37.735Z",
-    "updated_at": "2026-10-14T03:46:01.316Z",
+    "updated_at": "2026-12-28T09:47:07.734092Z",
     "first_seen_at": "2026-10-10T07:23:37.735Z",
-    "last_seen_at": "2026-12-27T11:20:32.220Z",
-    "last_checked_at": "2026-12-27T11:38:56.922Z",
-    "status": "unknown",
+    "last_seen_at": "2026-12-28T09:47:07.734092Z",
+    "last_checked_at": "2026-12-28T09:51:25.753580Z",
+    "status": "open",
     "classification": {
-      "method": "publisher-html",
+      "method": "publisher-api",
       "status": "classified",
       "evidence": [
-        "INSAIT at Sofia University https://insait.ai/ and its EXPLORER programme https://explorer.insait.ai/ with DeepMind for the named scholarship",
+        "INSAIT at Sofia University and its EXPLORER programme",
         "Current programme content: https://insait.ai/post-doc-at-insait/"
       ]
     }
@@ -257,7 +220,7 @@
     "title": "PhD at INSAIT",
     "url": "https://insait.ai/phd/",
     "source": "bg-insait",
-    "source_url": "https://insait.ai/insait-opens-applications-for-surf-2026-summer-research-internship-program/",
+    "source_url": "https://insait.ai/phd/",
     "published_at": null,
     "summary": "Students receive full PhD fellowships at €39,684 gross per year and are mentored by world-class researchers . The duration of the PhD is up to 5 years. INSAIT will consider students who have obtained a Bachelor’s or a Master’s degree by the time they start in INSAIT’s doctoral program. Thus, students who are currently completing or have completed these degrees (e.g., last year Bachelor’s or Master’s graduates) are eligible to be considered for the INSAIT doctoral program. INSAIT is generally interested in students who are enrolled or have completed Bachelor’s/Master’s degrees in the areas...",
     "tags": [],
@@ -275,16 +238,16 @@
     "eligible_countries": [],
     "publisher_country": "BG",
     "created_at": "2026-10-10T07:23:37.735Z",
-    "updated_at": "2026-10-14T03:46:01.316Z",
+    "updated_at": "2026-12-28T09:47:07.734092Z",
     "first_seen_at": "2026-10-10T07:23:37.735Z",
-    "last_seen_at": "2026-12-27T11:20:32.220Z",
-    "last_checked_at": "2026-12-27T11:38:56.922Z",
-    "status": "unknown",
+    "last_seen_at": "2026-12-28T09:47:07.734092Z",
+    "last_checked_at": "2026-12-28T09:51:25.753580Z",
+    "status": "open",
     "classification": {
-      "method": "publisher-html",
+      "method": "publisher-api",
       "status": "classified",
       "evidence": [
-        "INSAIT at Sofia University https://insait.ai/ and its EXPLORER programme https://explorer.insait.ai/ with DeepMind for the named scholarship",
+        "INSAIT at Sofia University and its EXPLORER programme",
         "Current programme content: https://insait.ai/phd/"
       ]
     }
