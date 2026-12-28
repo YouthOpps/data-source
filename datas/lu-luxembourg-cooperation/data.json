@@ -23,11 +23,6 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "LU",
-    "created_at": "2026-10-15T13:06:38.347Z",
-    "updated_at": "2026-10-15T13:06:38.347Z",
-    "first_seen_at": "2026-10-15T13:06:38.347Z",
-    "last_seen_at": "2026-12-28T03:00:53.888Z",
-    "last_checked_at": "2026-12-28T03:00:53.888Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-programme",
@@ -35,7 +30,12 @@
       "evidence": [
         "https://cooperation.gouvernement.lu/en/s-engager.html"
       ]
-    }
+    },
+    "created_at": "2026-10-15T13:06:38.347Z",
+    "first_seen_at": "2026-10-15T13:06:38.347Z",
+    "last_seen_at": "2026-12-28T12:29:13.960Z",
+    "last_checked_at": "2026-12-28T12:29:13.960Z",
+    "updated_at": "2026-10-15T13:06:38.347Z"
   },
   {
     "id": "lu-luxembourg-cooperation-549a016b4b7f7d5fa641deee",
@@ -61,11 +61,6 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "LU",
-    "created_at": "2026-10-15T13:06:38.347Z",
-    "updated_at": "2026-10-15T13:06:38.347Z",
-    "first_seen_at": "2026-10-15T13:06:38.347Z",
-    "last_seen_at": "2026-12-28T03:00:53.888Z",
-    "last_checked_at": "2026-12-28T03:00:53.888Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-programme",
@@ -73,7 +68,12 @@
       "evidence": [
         "https://cooperation.gouvernement.lu/en/s-engager.html"
       ]
-    }
+    },
+    "created_at": "2026-10-15T13:06:38.347Z",
+    "first_seen_at": "2026-10-15T13:06:38.347Z",
+    "last_seen_at": "2026-12-28T12:29:13.960Z",
+    "last_checked_at": "2026-12-28T12:29:13.960Z",
+    "updated_at": "2026-10-15T13:06:38.347Z"
   },
   {
     "id": "lu-luxembourg-cooperation-5b02c65d2e92ba86d5dee60f",
@@ -99,11 +99,6 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "LU",
-    "created_at": "2026-10-15T13:06:38.347Z",
-    "updated_at": "2026-10-15T13:06:38.347Z",
-    "first_seen_at": "2026-10-15T13:06:38.347Z",
-    "last_seen_at": "2026-12-28T03:00:53.888Z",
-    "last_checked_at": "2026-12-28T03:00:53.888Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-programme",
@@ -111,7 +106,12 @@
       "evidence": [
         "https://cooperation.gouvernement.lu/en/s-engager.html"
       ]
-    }
+    },
+    "created_at": "2026-10-15T13:06:38.347Z",
+    "first_seen_at": "2026-10-15T13:06:38.347Z",
+    "last_seen_at": "2026-12-28T12:29:13.960Z",
+    "last_checked_at": "2026-12-28T12:29:13.960Z",
+    "updated_at": "2026-10-15T13:06:38.347Z"
   },
   {
     "id": "lu-luxembourg-cooperation-a647fd35e5eea49d41f448cf",
@@ -137,11 +137,6 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "LU",
-    "created_at": "2026-10-15T13:06:38.347Z",
-    "updated_at": "2026-10-15T13:06:38.347Z",
-    "first_seen_at": "2026-10-15T13:06:38.347Z",
-    "last_seen_at": "2026-12-28T03:00:53.888Z",
-    "last_checked_at": "2026-12-28T03:00:53.888Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-programme",
@@ -149,7 +144,12 @@
       "evidence": [
         "https://cooperation.gouvernement.lu/en/s-engager.html"
       ]
-    }
+    },
+    "created_at": "2026-10-15T13:06:38.347Z",
+    "first_seen_at": "2026-10-15T13:06:38.347Z",
+    "last_seen_at": "2026-12-28T12:29:13.960Z",
+    "last_checked_at": "2026-12-28T12:29:13.960Z",
+    "updated_at": "2026-10-15T13:06:38.347Z"
   },
   {
     "id": "lu-luxembourg-cooperation-e3890891c5eb8e1d93bfdcfd",
@@ -177,11 +177,6 @@
     ],
     "eligible_countries": [],
     "publisher_country": "LU",
-    "created_at": "2026-10-15T13:06:38.347Z",
-    "updated_at": "2026-10-15T13:06:38.347Z",
-    "first_seen_at": "2026-10-15T13:06:38.347Z",
-    "last_seen_at": "2026-12-28T03:00:53.888Z",
-    "last_checked_at": "2026-12-28T03:00:53.888Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-programme",
@@ -189,7 +184,12 @@
       "evidence": [
         "https://cooperation.gouvernement.lu/en/s-engager.html"
       ]
-    }
+    },
+    "created_at": "2026-10-15T13:06:38.347Z",
+    "first_seen_at": "2026-10-15T13:06:38.347Z",
+    "last_seen_at": "2026-12-28T12:29:13.960Z",
+    "last_checked_at": "2026-12-28T12:29:13.960Z",
+    "updated_at": "2026-10-15T13:06:38.347Z"
   },
   {
     "id": "lu-luxembourg-cooperation-e3fe9137676d2c3740e418ba",
@@ -215,11 +215,6 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "LU",
-    "created_at": "2026-10-15T13:06:38.347Z",
-    "updated_at": "2026-10-15T13:06:38.347Z",
-    "first_seen_at": "2026-10-15T13:06:38.347Z",
-    "last_seen_at": "2026-12-28T03:00:53.888Z",
-    "last_checked_at": "2026-12-28T03:00:53.888Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-programme",
@@ -227,7 +222,12 @@
       "evidence": [
         "https://cooperation.gouvernement.lu/en/s-engager.html"
       ]
-    }
+    },
+    "created_at": "2026-10-15T13:06:38.347Z",
+    "first_seen_at": "2026-10-15T13:06:38.347Z",
+    "last_seen_at": "2026-12-28T12:29:13.960Z",
+    "last_checked_at": "2026-12-28T12:29:13.960Z",
+    "updated_at": "2026-10-15T13:06:38.347Z"
   },
   {
     "id": "lu-luxembourg-cooperation-f4e88aa68d450dc943094ce6",
@@ -253,11 +253,6 @@
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "LU",
-    "created_at": "2026-10-15T13:06:38.347Z",
-    "updated_at": "2026-10-15T13:06:38.347Z",
-    "first_seen_at": "2026-10-15T13:06:38.347Z",
-    "last_seen_at": "2026-12-28T03:00:53.888Z",
-    "last_checked_at": "2026-12-28T03:00:53.888Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-programme",
@@ -265,6 +260,11 @@
       "evidence": [
         "https://cooperation.gouvernement.lu/en/s-engager.html"
       ]
-    }
+    },
+    "created_at": "2026-10-15T13:06:38.347Z",
+    "first_seen_at": "2026-10-15T13:06:38.347Z",
+    "last_seen_at": "2026-12-28T12:29:13.960Z",
+    "last_checked_at": "2026-12-28T12:29:13.960Z",
+    "updated_at": "2026-10-15T13:06:38.347Z"
   }
 ]

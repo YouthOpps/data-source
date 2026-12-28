@@ -7,12 +7,22 @@
   "publisher_country": "LU",
   "publisher_type": "government",
   "status": "success",
-  "last_attempt_at": "2026-12-28T03:00:53.888Z",
-  "last_success_at": "2026-12-28T03:00:53.888Z",
-  "last_checked_at": "2026-12-28T03:00:53.888Z",
+  "state": "success",
+  "last_attempt_at": "2026-12-28T12:27:55.562Z",
+  "last_success_at": "2026-12-28T12:27:55.562Z",
+  "last_checked_at": "2026-12-28T12:27:55.562Z",
   "record_count": 7,
   "inventory_scope": "complete-advertised-youth-programmes-and-linked-calls",
-  "message": "Validated refresh retains 7 records",
+  "message": "Collected 3 pages, 7 records",
   "error": null,
-  "attribution": "Luxembourg Directorate for Development Cooperation and Humanitarian Affairs"
+  "attribution": "Luxembourg Directorate for Development Cooperation and Humanitarian Affairs",
+  "timing": {
+    "retry_at": 1798460966.152211,
+    "strikes": 0,
+    "physical_gap": 12.2,
+    "inventory_gap": 30,
+    "inventory_at": 1798460983.952211,
+    "quota_interval": null,
+    "quota_until": 0
+  }
 }
