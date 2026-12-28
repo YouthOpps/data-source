@@ -7,11 +7,21 @@
   "publisher_type": "consortium",
   "attribution": "GLODEP consortium",
   "status": "success",
-  "last_attempt_at": "2026-12-27T21:30:43.660583Z",
-  "last_success_at": "2026-12-27T21:30:43.660583Z",
-  "last_checked_at": "2026-12-27T21:32:43.277187Z",
+  "state": "success",
+  "last_attempt_at": "2026-12-28T12:36:48.494781Z",
+  "last_checked_at": "2026-12-28T12:37:05.658814Z",
+  "last_success_at": "2026-12-28T12:37:05.658814Z",
   "record_count": 1,
-  "message": "Collected and validated 1 current GLODEP consortium scholarship records",
+  "message": "1 calendar, 1 intakes, 1 self-paid rounds excluded, 0 closed or expired funded rounds, 1 current scholarships",
   "failure_stage": null,
-  "error": null
+  "error": null,
+  "timing": {
+    "retry_at": 1798461454.1001267,
+    "strikes": 0,
+    "physical_gap": 12.2,
+    "inventory_gap": 30,
+    "inventory_at": 1798461424.1001267,
+    "quota_interval": null,
+    "quota_until": 0
+  }
 }
