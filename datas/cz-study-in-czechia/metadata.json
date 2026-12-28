@@ -1,18 +1,28 @@
 {
-  "display_name": "DZS",
   "source": "cz-study-in-czechia",
+  "display_name": "DZS",
   "name": "Study in Czechia",
   "source_url": "https://studyin.gov.cz/scholarships/",
   "website_url": "https://studyin.gov.cz/",
   "language": "en",
   "publisher_country": "CZ",
   "publisher_type": "government",
+  "attribution": "Study in Czechia — Czech National Agency for International Education and Research (DZS); official programme portal",
+  "last_attempt_at": "2026-12-28T10:37:00.820Z",
+  "last_checked_at": "2026-12-28T12:39:04.050Z",
+  "state": "success",
+  "timing": {
+    "retry_at": 1798461554.3258133,
+    "strikes": 0,
+    "physical_gap": 12.2,
+    "inventory_gap": 30,
+    "inventory_at": 1798455117.0038238,
+    "quota_interval": null,
+    "quota_until": 0
+  },
+  "message": "Complete three-scope catalogue, 180 current",
   "status": "success",
-  "last_attempt_at": "2026-10-16T04:46:01.010Z",
-  "last_success_at": "2026-10-16T04:46:01.010Z",
-  "last_checked_at": "2026-10-16T06:32:45.611Z",
-  "record_count": 174,
-  "message": "Collected 174 validated Study in Czechia funding programmes and placements",
   "error": null,
-  "attribution": "Study in Czechia — Czech National Agency for International Education and Research (DZS); official programme portal"
+  "last_success_at": "2026-12-28T10:37:00.820Z",
+  "record_count": 180
 }
