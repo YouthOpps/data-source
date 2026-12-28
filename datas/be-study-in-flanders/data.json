@@ -6,7 +6,7 @@
     "source": "be-study-in-flanders",
     "source_url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
     "published_at": null,
-    "summary": "For U.S. citizens or permanent residents: one academic year of advanced study or research at a Belgian higher education institution. Study in Flanders’ undated BAEF overview lists up to 10 fellowships, with $27,000 for master’s or PhD students and $31,000 for postdoctoral fellows. No application deadline or current call year is provided; confirm current terms with the linked provider.\n",
+    "summary": "U.S. citizens or permanent residents can apply for advanced study or research at a Belgian higher education institution. The overview lists up to 10 one-year fellowships with $27,000 for master’s or PhD students and $31,000 for postdoctoral fellows.",
     "tags": [],
     "location": null,
     "deadline": null,
@@ -21,20 +21,20 @@
     ],
     "eligible_countries": [],
     "publisher_country": "BE",
-    "created_at": "2026-10-10T07:00:04.383Z",
-    "updated_at": "2026-10-10T07:00:04.383Z",
-    "first_seen_at": "2026-10-10T07:00:04.383Z",
-    "last_seen_at": "2026-12-27T17:00:04.241Z",
-    "last_checked_at": "2026-12-27T17:04:08.523Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-evidence",
       "status": "classified",
       "evidence": [
         "Study in Flanders (VLUHR) https://www.studyinflanders.be/ and the named programme administrators",
-        "Official Study in Flanders US funding overview; distinct named programme and its actual provider/application link. No current deadline or call year given."
+        "Study in Flanders US funding overview and BAEF provider link."
       ]
-    }
+    },
+    "created_at": "2026-10-10T07:00:04.383Z",
+    "first_seen_at": "2026-10-10T07:00:04.383Z",
+    "updated_at": "2026-12-28T10:57:55.183Z",
+    "last_seen_at": "2026-12-28T10:57:55.183Z",
+    "last_checked_at": "2026-12-28T10:59:56.917Z"
   },
   {
     "id": "be-study-in-flanders-fulbright-us-scholar",
@@ -43,7 +43,7 @@
     "source": "be-study-in-flanders",
     "source_url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
     "published_at": null,
-    "summary": "For American citizens: Study in Flanders lists the Fulbright U.S. Scholar Program among funding routes at Flemish universities and universities of applied sciences and arts. Its joint Student/Scholar overview mentions study, research and teaching, without specifying which activities belong to each track. A separate Scholar application link is supplied; no deadline, award amount or detailed track eligibility is given. Check the provider’s current criteria.",
+    "summary": "Study in Flanders lists the Fulbright U.S. Scholar Program for American citizens. The joint overview covers study, research and teaching at Flemish institutions. Follow the individual application link for this track’s eligibility and deadlines.",
     "tags": [],
     "location": null,
     "deadline": null,
@@ -60,20 +60,20 @@
       "US"
     ],
     "publisher_country": "BE",
-    "created_at": "2026-10-10T07:00:04.383Z",
-    "updated_at": "2026-10-10T07:00:04.383Z",
-    "first_seen_at": "2026-10-10T07:00:04.383Z",
-    "last_seen_at": "2026-12-27T17:00:04.241Z",
-    "last_checked_at": "2026-12-27T17:04:08.523Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-evidence",
       "status": "classified",
       "evidence": [
         "Study in Flanders (VLUHR) https://www.studyinflanders.be/ and the named programme administrators",
-        "Official Study in Flanders US funding overview; distinct named programme and its actual provider/application link. No current deadline or call year given."
+        "Study in Flanders US funding overview and separate Scholar application link."
       ]
-    }
+    },
+    "created_at": "2026-10-10T07:00:04.383Z",
+    "first_seen_at": "2026-10-10T07:00:04.383Z",
+    "updated_at": "2026-12-28T10:57:55.183Z",
+    "last_seen_at": "2026-12-28T10:57:55.183Z",
+    "last_checked_at": "2026-12-28T10:59:56.917Z"
   },
   {
     "id": "be-study-in-flanders-fulbright-us-student",
@@ -82,7 +82,7 @@
     "source": "be-study-in-flanders",
     "source_url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
     "published_at": null,
-    "summary": "For American citizens: Study in Flanders lists the Fulbright U.S. Student Program among funding routes at Flemish universities and universities of applied sciences and arts. Its joint Student/Scholar overview mentions study, research and teaching, without specifying which activities belong to each track. A separate Student application link is supplied; no deadline, award amount or detailed track eligibility is given. Check the provider’s current criteria.\n",
+    "summary": "Study in Flanders lists the Fulbright U.S. Student Program for American citizens. The joint overview covers study, research and teaching at Flemish institutions. Follow the individual application link for this track’s eligibility and deadlines.",
     "tags": [],
     "location": null,
     "deadline": null,
@@ -99,20 +99,20 @@
       "US"
     ],
     "publisher_country": "BE",
-    "created_at": "2026-10-10T07:00:04.383Z",
-    "updated_at": "2026-10-10T07:00:04.383Z",
-    "first_seen_at": "2026-10-10T07:00:04.383Z",
-    "last_seen_at": "2026-12-27T17:00:04.241Z",
-    "last_checked_at": "2026-12-27T17:04:08.523Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-evidence",
       "status": "classified",
       "evidence": [
         "Study in Flanders (VLUHR) https://www.studyinflanders.be/ and the named programme administrators",
-        "Official Study in Flanders US funding overview; distinct named programme and its actual provider/application link. No current deadline or call year given."
+        "Study in Flanders US funding overview and separate Student application link."
       ]
-    }
+    },
+    "created_at": "2026-10-10T07:00:04.383Z",
+    "first_seen_at": "2026-10-10T07:00:04.383Z",
+    "updated_at": "2026-12-28T10:57:55.183Z",
+    "last_seen_at": "2026-12-28T10:57:55.183Z",
+    "last_checked_at": "2026-12-28T10:59:56.917Z"
   },
   {
     "id": "be-study-in-flanders-master-mind-2027-2028",
@@ -121,7 +121,7 @@
     "source": "be-study-in-flanders",
     "source_url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
     "published_at": null,
-    "summary": "Study in Flanders lists the 2027–2028 Master Mind Scholarship for master's study. Check the current eligibility criteria and tuition terms, then consult the participating host institution and application instructions for deadlines.",
+    "summary": "Apply directly to a participating Flemish institution for 2027–2028 master’s study. The host sets its deadline and awards €5,375 or €10,750 per academic year. Recipients pay EEA tuition rates. Your previous degree must come from outside Flemish higher education. Current enrolment generally rules out applicants, with an exception for a qualifying preparatory programme.",
     "tags": [],
     "location": null,
     "deadline": null,
@@ -136,19 +136,19 @@
     ],
     "eligible_countries": [],
     "publisher_country": "BE",
-    "created_at": "2026-12-19T14:51:48.823Z",
-    "updated_at": "2026-12-19T14:51:48.823Z",
-    "first_seen_at": "2026-12-19T14:51:48.823Z",
-    "last_seen_at": "2026-12-27T17:00:04.241Z",
-    "last_checked_at": "2026-12-27T17:04:08.523Z",
-    "status": "unknown",
+    "status": "open",
     "classification": {
       "method": "publisher-evidence",
       "status": "classified",
       "evidence": [
         "Study in Flanders (VLUHR) https://www.studyinflanders.be/ and the named programme administrators",
-        "The current Master Mind article identifies the 2027–2028 edition, tuition and eligibility. The linked host and application pages were checked. No common cutoff or award amount is inferred."
+        "Study in Flanders Master Mind call, host institutions and application instructions. Institution dates apply to individual hosts."
       ]
-    }
+    },
+    "created_at": "2026-12-19T14:51:48.823Z",
+    "first_seen_at": "2026-12-19T14:51:48.823Z",
+    "updated_at": "2026-12-28T10:57:55.183Z",
+    "last_seen_at": "2026-12-28T10:57:55.183Z",
+    "last_checked_at": "2026-12-28T10:59:56.917Z"
   }
 ]
