@@ -7,14 +7,24 @@
   "publisher_country": "PL",
   "publisher_type": "scholarship-commission",
   "status": "success",
-  "last_attempt_at": "2026-12-28T01:30:30.482Z",
-  "last_success_at": "2026-12-28T01:30:30.482Z",
-  "last_checked_at": "2026-12-28T01:30:30.482Z",
+  "last_attempt_at": "2026-12-28T10:54:01.185Z",
+  "last_success_at": "2026-12-28T10:54:01.185Z",
+  "last_checked_at": "2026-12-28T10:54:01.185Z",
   "record_count": 22,
-  "message": "Validated refresh retains 22 records",
+  "message": "Complete refresh retains 22 records",
   "error": null,
   "attribution": "Polish-U.S. Fulbright Commission (CC BY-NC 4.0)",
   "license": "CC BY-NC 4.0",
   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
-  "changes": "Factual selection and normalization; YouthOpps-written summaries."
+  "changes": "Factual selection and normalization; YouthOpps summaries.",
+  "state": "success",
+  "timing": {
+    "retry_at": 1798455493.1267335,
+    "strikes": 0,
+    "physical_gap": 12.2,
+    "inventory_gap": 30,
+    "inventory_at": 1798455286.7976742,
+    "quota_interval": null,
+    "quota_until": 0
+  }
 }
