@@ -6,10 +6,20 @@
   "publisher_country": "SE",
   "attribution": "Arbetsformedlingen JobSearch advertisements (CC0); minimal factual index",
   "status": "success",
-  "last_attempt_at": "2026-12-28T00:15:17.324Z",
-  "last_success_at": "2026-12-28T00:15:17.324Z",
-  "last_checked_at": "2026-12-28T00:15:17.324Z",
-  "record_count": 39,
-  "message": "Validated complete agency scope retains 39 vacancies",
-  "error": null
+  "state": "success",
+  "last_attempt_at": "2026-12-28T12:00:00.948+00:00",
+  "last_success_at": "2026-12-28T12:00:00.948+00:00",
+  "last_checked_at": "2026-12-28T12:00:00.948+00:00",
+  "record_count": 40,
+  "message": "Complete JobSearch inventory retains 40 ads",
+  "error": null,
+  "timing": {
+    "retry_at": 1798459319.14994,
+    "strikes": 0,
+    "physical_gap": 48.8,
+    "inventory_gap": 120,
+    "inventory_at": 1798459199.14994,
+    "quota_interval": null,
+    "quota_until": 0
+  }
 }
