@@ -7,12 +7,22 @@
   "publisher_type": "university",
   "publisher_country": "GR",
   "attribution": "Source: Aristotle University of Thessaloniki, Materials Science and Engineering",
+  "state": "success",
   "status": "success",
   "record_count": 1,
-  "last_attempt_at": "2026-12-27T22:50:01.627Z",
-  "last_success_at": "2026-12-27T22:51:21.214Z",
-  "last_checked_at": "2026-12-27T22:51:21.214Z",
-  "message": "Collected and checked the official MSEn intake",
+  "last_attempt_at": "2026-12-28T11:44:36.748+00:00",
+  "last_success_at": "2026-12-28T11:44:51.116+00:00",
+  "last_checked_at": "2026-12-28T11:44:51.116+00:00",
+  "message": "Checked the official MSEn admissions page",
   "failure_stage": null,
-  "error": null
+  "error": null,
+  "timing": {
+    "retry_at": 1798458303.2919328,
+    "strikes": 0,
+    "physical_gap": 12.2,
+    "inventory_gap": 30,
+    "inventory_at": 1798458291.0919328,
+    "quota_interval": null,
+    "quota_until": 0
+  }
 }
