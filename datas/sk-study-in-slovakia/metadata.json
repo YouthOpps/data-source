@@ -1,0 +1,29 @@
+{
+  "state": "success",
+  "last_attempt_at": "2026-12-28T08:00:56.788582Z",
+  "timing": {
+    "retry_at": 1798450843.7476573,
+    "strikes": 0,
+    "physical_gap": 12.2,
+    "inventory_gap": 30,
+    "inventory_at": 1798446005.187978,
+    "quota_interval": null,
+    "quota_until": 0
+  },
+  "source": "sk-study-in-slovakia",
+  "source_url": "https://www.studyinslovakia.saia.sk/en/main/scholarships",
+  "website_url": "https://www.studyinslovakia.saia.sk/",
+  "name": "Study in Slovakia",
+  "display_name": "SAIA",
+  "language": "en",
+  "publisher_country": "SK",
+  "publisher_type": "nonprofit",
+  "attribution": "SAIA, n. o. – www.saia.sk",
+  "last_success_at": "2026-12-28T09:40:36.701679Z",
+  "last_checked_at": "2026-12-28T09:40:36.701679Z",
+  "status": "success",
+  "error": null,
+  "record_count": 335,
+  "message": "English and Slovak SAIA catalogue programmes",
+  "description": "Noncommercial use. Destination rates unverified."
+}
