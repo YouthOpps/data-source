@@ -10,11 +10,11 @@
   "inventory_scope": "ministry-funding-programmes",
   "state": "success",
   "status": "success",
-  "last_attempt_at": "2026-12-29T16:47:02.644Z",
-  "last_success_at": "2026-12-29T16:48:29.281Z",
-  "last_checked_at": "2026-12-29T16:48:29.281Z",
+  "last_attempt_at": "2026-12-29T18:31:45.353Z",
+  "last_success_at": "2026-12-29T18:33:11.776Z",
+  "last_checked_at": "2026-12-29T18:33:11.776Z",
   "record_count": 7,
   "message": "Refresh retained 7 records",
   "error": null,
-  "retry_at": 1798562938.5719228
+  "retry_at": 1798569221.0612729
 }
