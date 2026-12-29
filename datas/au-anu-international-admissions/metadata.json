@@ -8,18 +8,18 @@
   "display_name": "Australian National University",
   "status": "success",
   "message": "Validated official direct admission refresh",
-  "last_attempt_at": "2026-12-29T12:13:07+00:00",
-  "last_success_at": "2026-12-29T12:13:25+00:00",
-  "last_checked_at": "2026-12-29T12:13:25+00:00",
+  "last_attempt_at": "2026-12-29T19:32:12+00:00",
+  "last_success_at": "2026-12-29T19:32:31+00:00",
+  "last_checked_at": "2026-12-29T19:32:31+00:00",
   "record_count": 4,
   "error": null,
   "state": "success",
   "timing": {
-    "retry_at": 1798546417.5571895,
+    "retry_at": 1798572763.9536123,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798546405.3571894,
+    "inventory_at": 1798572751.7536123,
     "quota_interval": null,
     "quota_until": 0
   }
