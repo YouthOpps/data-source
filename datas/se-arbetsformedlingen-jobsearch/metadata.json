@@ -7,18 +7,18 @@
   "attribution": "Arbetsformedlingen JobSearch advertisements (CC0); minimal factual index",
   "status": "success",
   "state": "success",
-  "last_attempt_at": "2026-12-29T18:45:21.965+00:00",
-  "last_success_at": "2026-12-29T18:45:21.965+00:00",
-  "last_checked_at": "2026-12-29T18:45:21.965+00:00",
+  "last_attempt_at": "2026-12-29T19:36:32.858+00:00",
+  "last_success_at": "2026-12-29T19:36:32.858+00:00",
+  "last_checked_at": "2026-12-29T19:36:32.858+00:00",
   "record_count": 39,
   "message": "Complete JobSearch inventory",
   "error": null,
   "timing": {
-    "retry_at": 1798570039.7907689,
+    "retry_at": 1798573110.5767763,
     "strikes": 0,
     "physical_gap": 48.8,
     "inventory_gap": 120,
-    "inventory_at": 1798569919.7907689,
+    "inventory_at": 1798572990.5767763,
     "quota_interval": null,
     "quota_until": 0
   }
