@@ -10,18 +10,18 @@
   "attribution": "Youth Board of Cyprus (ONEK), https://youthfunds.onek.org.cy/en/; original factual summaries with canonical publisher links",
   "state": "success",
   "status": "success",
-  "last_attempt_at": "2026-12-28T12:21:49.775Z",
-  "last_success_at": "2026-12-28T12:21:49.775Z",
-  "last_checked_at": "2026-12-28T12:26:53.198Z",
+  "last_attempt_at": "2026-12-29T03:11:15.558Z",
+  "last_success_at": "2026-12-29T03:11:15.558Z",
+  "last_checked_at": "2026-12-29T03:16:20.219Z",
   "record_count": 5,
   "message": "Complete inventory: 5 current opportunities",
   "error": null,
   "timing": {
-    "retry_at": 1798460825.375949,
+    "retry_at": 1798514192.3748553,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798460813.1759489,
+    "inventory_at": 1798514180.1748552,
     "quota_interval": null,
     "quota_until": 0
   }
