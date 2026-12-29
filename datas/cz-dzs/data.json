@@ -22,8 +22,8 @@
     "created_at": "2026-12-28T02:33:41.668Z",
     "updated_at": "2026-12-28T02:33:41.668Z",
     "first_seen_at": "2026-12-28T02:33:41.668Z",
-    "last_seen_at": "2026-12-28T02:33:41.668Z",
-    "last_checked_at": "2026-12-28T02:37:29.910Z",
+    "last_seen_at": "2026-12-29T03:27:16.652Z",
+    "last_checked_at": "2026-12-29T03:31:07.162Z",
     "status": "open",
     "classification": {
       "method": "publisher-html",
@@ -62,8 +62,8 @@
     "created_at": "2026-12-28T02:33:41.668Z",
     "updated_at": "2026-12-28T02:33:41.668Z",
     "first_seen_at": "2026-12-28T02:33:41.668Z",
-    "last_seen_at": "2026-12-28T02:33:41.668Z",
-    "last_checked_at": "2026-12-28T02:37:29.910Z",
+    "last_seen_at": "2026-12-29T03:27:16.652Z",
+    "last_checked_at": "2026-12-29T03:31:07.162Z",
     "status": "open",
     "classification": {
       "method": "publisher-html",
@@ -101,8 +101,8 @@
     "created_at": "2026-12-28T02:33:41.668Z",
     "updated_at": "2026-12-28T02:33:41.668Z",
     "first_seen_at": "2026-12-28T02:33:41.668Z",
-    "last_seen_at": "2026-12-28T02:33:41.668Z",
-    "last_checked_at": "2026-12-28T02:37:29.910Z",
+    "last_seen_at": "2026-12-29T03:27:16.652Z",
+    "last_checked_at": "2026-12-29T03:31:07.162Z",
     "status": "open",
     "classification": {
       "method": "publisher-html",
@@ -140,8 +140,8 @@
     "created_at": "2026-12-28T02:33:41.668Z",
     "updated_at": "2026-12-28T02:33:41.668Z",
     "first_seen_at": "2026-12-28T02:33:41.668Z",
-    "last_seen_at": "2026-12-28T02:33:41.668Z",
-    "last_checked_at": "2026-12-28T02:37:29.910Z",
+    "last_seen_at": "2026-12-29T03:27:16.652Z",
+    "last_checked_at": "2026-12-29T03:31:07.162Z",
     "status": "open",
     "classification": {
       "method": "publisher-html",
@@ -180,8 +180,8 @@
     "created_at": "2026-12-28T02:33:41.668Z",
     "updated_at": "2026-12-28T02:33:41.668Z",
     "first_seen_at": "2026-12-28T02:33:41.668Z",
-    "last_seen_at": "2026-12-28T02:33:41.668Z",
-    "last_checked_at": "2026-12-28T02:37:29.910Z",
+    "last_seen_at": "2026-12-29T03:27:16.652Z",
+    "last_checked_at": "2026-12-29T03:31:07.162Z",
     "status": "open",
     "classification": {
       "method": "publisher-html",
@@ -224,8 +224,8 @@
     "created_at": "2026-12-28T02:33:41.668Z",
     "updated_at": "2026-12-28T02:33:41.668Z",
     "first_seen_at": "2026-12-28T02:33:41.668Z",
-    "last_seen_at": "2026-12-28T02:33:41.668Z",
-    "last_checked_at": "2026-12-28T02:37:29.910Z",
+    "last_seen_at": "2026-12-29T03:27:16.652Z",
+    "last_checked_at": "2026-12-29T03:31:07.162Z",
     "status": "open",
     "classification": {
       "method": "publisher-html",
@@ -266,8 +266,8 @@
     "created_at": "2026-12-28T02:33:41.668Z",
     "updated_at": "2026-12-28T02:33:41.668Z",
     "first_seen_at": "2026-12-28T02:33:41.668Z",
-    "last_seen_at": "2026-12-28T02:33:41.668Z",
-    "last_checked_at": "2026-12-28T02:37:29.910Z",
+    "last_seen_at": "2026-12-29T03:27:16.652Z",
+    "last_checked_at": "2026-12-29T03:31:07.162Z",
     "status": "open",
     "classification": {
       "method": "publisher-html",
@@ -279,6 +279,44 @@
         "Published deadlines: 2027-03-04",
         "Publisher timeline: Dobrovolnické týmy v oblastech s vysokou prioritou 4. března 2027 do 17:00h",
         "Publisher excerpt (cs): Dobrovolnické týmy se zaměřují na tři klíčové oblasti – posilování celospolečenské připravenosti a podpory pro lidi zasažené konflikty či katastrofami, podporu vzdělávání mladých lidí s omezenými příležitostmi a posilování mezigenerační..."
+      ]
+    },
+    "summary_language": "cs"
+  },
+  {
+    "id": "d479f233c410bba80392e204",
+    "title": "Infowebinář CZELO - Centralizované aktivity v oblasti mládeže",
+    "url": "https://www.dzs.cz/udalost/infowebinar-czelo-centralizovane-aktivity-v-oblasti-mladeze-0",
+    "source": "cz-dzs",
+    "source_url": "https://www.dzs.cz/program/evropsky-sbor-solidarity/projekty-granty",
+    "published_at": null,
+    "summary": "Uzávěrka přihlášek: 2027-01-11. Termín akce: 2027-01-12. Kancelář CZELO pořádá informační webinář pro zájemce o podání žádosti pro centralizované aktivity Erasmus+ a Evropský sbor solidarity v oblasti mládeže. Více informací o projektech najdete na webu DZS , v Erasmus+ příručce 2027 a příručce Evropského sboru solidarity 2027 .",
+    "tags": [],
+    "location": null,
+    "deadline": "2027-01-11",
+    "language": "cs",
+    "category": "training",
+    "categories": [
+      "training"
+    ],
+    "kind": "opportunity",
+    "host_countries": [],
+    "eligible_countries": [],
+    "publisher_country": "CZ",
+    "created_at": "2026-12-29T03:27:16.652Z",
+    "updated_at": "2026-12-29T03:27:16.652Z",
+    "first_seen_at": "2026-12-29T03:27:16.652Z",
+    "last_seen_at": "2026-12-29T03:27:16.652Z",
+    "last_checked_at": "2026-12-29T03:31:07.162Z",
+    "status": "open",
+    "classification": {
+      "method": "publisher-html",
+      "status": "classified",
+      "evidence": [
+        "Dům zahraniční spolupráce (DZS), Czech National Agency for International Education and Research; European Commission/EACEA; SALTO-YOUTH https://www.salto-youth.net/ and the named training organisers",
+        "Publisher: https://www.dzs.cz/udalost/infowebinar-czelo-centralizovane-aktivity-v-oblasti-mladeze-0",
+        "Discovered at: https://www.dzs.cz/program/evropsky-sbor-solidarity",
+        "Publisher excerpt (cs): Kancelář CZELO pořádá informační webinář pro zájemce o podání žádosti pro centralizované aktivity Erasmus+ a Evropský sbor solidarity v oblasti mládeže. Více informací o projektech najdete na webu DZS , v Erasmus+ příručce 2027 a..."
       ]
     },
     "summary_language": "cs"
