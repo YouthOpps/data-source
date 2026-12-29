@@ -69,8 +69,8 @@
     "created_at": "2026-10-10T19:42:52.294Z",
     "first_seen_at": "2026-10-10T19:42:52.294Z",
     "updated_at": "2026-12-28T12:15:35.918Z",
-    "last_seen_at": "2026-12-28T23:30:26.884Z",
-    "last_checked_at": "2026-12-28T23:32:27.734Z"
+    "last_seen_at": "2026-12-29T12:06:57.294Z",
+    "last_checked_at": "2026-12-29T12:08:54.757Z"
   },
   {
     "title": "The IBM Apprenticeship program: No Degree? No Problem!",
@@ -138,8 +138,8 @@
     "created_at": "2026-10-10T19:42:52.294Z",
     "first_seen_at": "2026-10-10T19:42:52.294Z",
     "updated_at": "2026-12-28T12:15:35.918Z",
-    "last_seen_at": "2026-12-28T23:30:26.884Z",
-    "last_checked_at": "2026-12-28T23:32:27.734Z"
+    "last_seen_at": "2026-12-29T12:06:57.294Z",
+    "last_checked_at": "2026-12-29T12:08:54.757Z"
   },
   {
     "title": "Internships",
@@ -208,7 +208,7 @@
       },
       {
         "url": "https://www.ibm.com/careers/internships",
-        "sha256": "33808cd0c188c6416e0fb37c8cfd464e39634a7ed495237f5d7ddca1ccd0474f"
+        "sha256": "9e66d4db2a256a7d52b3fe96ef5a901768f50691d54a1421ddfd96ecec6745b8"
       },
       {
         "url": "https://www.ibm.com/careers/blog/your-future-starts-here-inside-ibm-co-op-program",
@@ -227,9 +227,9 @@
     "id": "ibm-42a7ed6af9409bfa5f4635b7",
     "created_at": "2026-10-10T19:42:52.294Z",
     "first_seen_at": "2026-10-10T19:42:52.294Z",
-    "updated_at": "2026-12-28T12:15:35.918Z",
-    "last_seen_at": "2026-12-28T23:30:26.884Z",
-    "last_checked_at": "2026-12-28T23:32:27.734Z"
+    "updated_at": "2026-12-29T12:08:54.757Z",
+    "last_seen_at": "2026-12-29T12:06:57.294Z",
+    "last_checked_at": "2026-12-29T12:08:54.757Z"
   },
   {
     "title": "What is the IBM Sales Accelerator Program?",
@@ -304,8 +304,8 @@
     "created_at": "2026-10-10T19:42:52.294Z",
     "first_seen_at": "2026-10-10T19:42:52.294Z",
     "updated_at": "2026-12-28T12:15:35.918Z",
-    "last_seen_at": "2026-12-28T23:30:26.884Z",
-    "last_checked_at": "2026-12-28T23:32:27.734Z"
+    "last_seen_at": "2026-12-29T12:06:57.294Z",
+    "last_checked_at": "2026-12-29T12:08:54.757Z"
   },
   {
     "title": "Your Future Starts Here: Inside IBM’s Co-op Program",
@@ -376,7 +376,7 @@
     "created_at": "2026-10-10T19:42:52.294Z",
     "first_seen_at": "2026-10-10T19:42:52.294Z",
     "updated_at": "2026-12-28T12:40:12.096Z",
-    "last_seen_at": "2026-12-28T23:30:26.884Z",
-    "last_checked_at": "2026-12-28T23:32:27.734Z"
+    "last_seen_at": "2026-12-29T12:06:57.294Z",
+    "last_checked_at": "2026-12-29T12:08:54.757Z"
   }
 ]
