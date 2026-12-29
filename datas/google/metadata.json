@@ -10,11 +10,11 @@
   "attribution": "Google — official student and early-career programme information",
   "status": "success",
   "state": "success",
-  "last_attempt_at": "2026-12-29T18:49:51.351Z",
-  "last_success_at": "2026-12-29T18:55:40.019Z",
-  "last_checked_at": "2026-12-29T18:55:40.019Z",
+  "last_attempt_at": "2026-12-29T22:08:17.660Z",
+  "last_success_at": "2026-12-29T22:14:04.569Z",
+  "last_checked_at": "2026-12-29T22:14:04.569Z",
   "record_count": 11,
   "error": null,
   "message": "Stored 11 records, 11 current, 0 retained as expired, 0 previous IDs removed",
-  "retry_at": 1798570569.3710523
+  "retry_at": 1798582473.7644215
 }
