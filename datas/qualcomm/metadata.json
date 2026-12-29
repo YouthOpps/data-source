@@ -7,17 +7,17 @@
   "attribution": "Qualcomm official early-career job listings",
   "status": "success",
   "state": "success",
-  "last_attempt_at": "2026-12-29T11:59:16.063829+00:00",
-  "last_checked_at": "2026-12-29T11:59:16.063829+00:00",
-  "last_success_at": "2026-12-29T11:59:16.063829+00:00",
+  "last_attempt_at": "2026-12-29T19:09:48.460100+00:00",
+  "last_checked_at": "2026-12-29T19:09:48.460100+00:00",
+  "last_success_at": "2026-12-29T19:09:48.460100+00:00",
   "record_count": 0,
   "message": "US early-career scan formatted 0. Excluded head-noindex 120, other titles 2109",
   "timing": {
-    "retry_at": 1798545566.2541268,
+    "retry_at": 1798571398.3850732,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798545584.0541267,
+    "inventory_at": 1798571416.1850731,
     "quota_interval": null,
     "quota_until": 0
   }
