@@ -8,21 +8,21 @@
   "publisher_country": "CZ",
   "publisher_type": "government",
   "attribution": "Study in Czechia — Czech National Agency for International Education and Research (DZS); official programme portal",
-  "last_attempt_at": "2026-12-29T12:10:30.960Z",
-  "last_checked_at": "2026-12-29T14:12:12.563Z",
+  "last_attempt_at": "2026-12-29T18:40:41.605Z",
+  "last_checked_at": "2026-12-29T20:40:57.695Z",
   "state": "success",
   "timing": {
-    "retry_at": 1798553542.7181988,
+    "retry_at": 1798576868.126832,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798547113.1217365,
+    "inventory_at": 1798570520.7383976,
     "quota_interval": null,
     "quota_until": 0
   },
   "message": "Complete three-scope catalogue",
   "status": "success",
   "error": null,
-  "last_success_at": "2026-12-29T12:10:30.960Z",
+  "last_success_at": "2026-12-29T18:40:41.605Z",
   "record_count": 180
 }
