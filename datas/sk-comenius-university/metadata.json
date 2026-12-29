@@ -11,18 +11,18 @@
   "attribution": "Comenius University, Faculty of Mathematics, Physics and Informatics (FMFI)",
   "state": "success",
   "status": "success",
-  "last_attempt_at": "2026-12-29T13:33:56.777951+00:00",
+  "last_attempt_at": "2026-12-29T18:51:46.546475+00:00",
   "record_count": 13,
   "message": "FMFI student and doctoral opportunities. Staff grants excluded.",
   "timing": {
-    "retry_at": 1798558259.1333363,
+    "retry_at": 1798577286.6854434,
     "strikes": 0,
     "physical_gap": 24.4,
     "inventory_gap": 60,
-    "inventory_at": 1798557810.172171,
+    "inventory_at": 1798576879.276481,
     "quota_interval": null,
     "quota_until": 0
   },
-  "last_checked_at": "2026-12-29T15:30:36.274243+00:00",
-  "last_success_at": "2026-12-29T13:33:56.777951+00:00"
+  "last_checked_at": "2026-12-29T20:47:43.158054+00:00",
+  "last_success_at": "2026-12-29T18:51:46.546475+00:00"
 }
