@@ -7,18 +7,18 @@
   "attribution": "ABB official early-career listings",
   "state": "success",
   "status": "success",
-  "last_attempt_at": "2026-12-29T12:14:04.130Z",
-  "last_checked_at": "2026-12-29T12:14:04.130Z",
-  "last_success_at": "2026-12-29T12:14:04.130Z",
+  "last_attempt_at": "2026-12-29T18:52:24.585Z",
+  "last_checked_at": "2026-12-29T18:52:24.585Z",
+  "last_success_at": "2026-12-29T18:52:24.585Z",
   "record_count": 2,
   "message": "Completed US Discovery scan",
   "error": null,
   "timing": {
-    "retry_at": 1798546454.5432944,
+    "retry_at": 1798570355.4548383,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798546472.3432944,
+    "inventory_at": 1798570373.2548382,
     "quota_interval": null,
     "quota_until": 0
   }
