@@ -1,14 +1,15 @@
 {
-  "state": "blocked",
-  "last_attempt_at": "2026-12-29T17:36:01.318382Z",
+  "state": "success",
+  "last_attempt_at": "2026-12-29T18:47:37.746724Z",
   "timing": {
-    "retry_at": 1798566615.0182934,
+    "retry_at": 1798576522.8677638,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798566602.8182933,
+    "inventory_at": 1798571624.452019,
     "quota_interval": null,
-    "quota_until": 0
+    "quota_until": 0,
+    "slovak_gap": 45
   },
   "source": "sk-study-in-slovakia",
   "source_url": "https://www.studyinslovakia.saia.sk/en/main/scholarships",
@@ -19,12 +20,11 @@
   "publisher_country": "SK",
   "publisher_type": "nonprofit",
   "attribution": "SAIA, n. o. – www.saia.sk",
-  "last_success_at": "2026-12-29T13:42:51.816464Z",
-  "last_checked_at": "2026-12-29T13:42:51.816464Z",
-  "status": "fail",
-  "error": "HTTP 403 at granty.saia.sk/Pages/ProgramZoznam.aspx",
+  "last_success_at": "2026-12-29T20:35:16.762296Z",
+  "last_checked_at": "2026-12-29T20:35:16.762296Z",
+  "status": "success",
+  "error": null,
   "record_count": 335,
-  "message": "Previous records retained",
-  "description": "Noncommercial use. Destination rates unverified.",
-  "failure_stage": "collection"
+  "message": "English and Slovak SAIA catalogue programmes",
+  "description": "Noncommercial use. Destination rates unverified."
 }
