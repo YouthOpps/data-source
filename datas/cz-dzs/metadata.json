@@ -10,18 +10,18 @@
   "attribution": "Dům zahraniční spolupráce (DZS), Czech National Agency for International Education and Research; European Commission/EACEA; SALTO-YOUTH https://www.salto-youth.net/ and the named training organisers",
   "state": "success",
   "status": "success",
-  "last_attempt_at": "2026-12-29T20:41:18.452Z",
+  "last_attempt_at": "2026-12-29T22:46:03.718Z",
   "record_count": 8,
   "message": "Complete ESC and NET inventory",
   "timing": {
-    "retry_at": 1798577132.196084,
+    "retry_at": 1798584606.0830488,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798577016.2333915,
+    "inventory_at": 1798584501.4509928,
     "quota_interval": null,
     "quota_until": 0
   },
-  "last_checked_at": "2026-12-29T20:45:20.040Z",
-  "last_success_at": "2026-12-29T20:41:18.452Z"
+  "last_checked_at": "2026-12-29T22:49:53.941Z",
+  "last_success_at": "2026-12-29T22:46:03.718Z"
 }
