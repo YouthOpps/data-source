@@ -7,9 +7,9 @@
   "publisher_country": "PL",
   "publisher_type": "scholarship-commission",
   "status": "success",
-  "last_attempt_at": "2026-12-28T10:54:01.185Z",
-  "last_success_at": "2026-12-28T10:54:01.185Z",
-  "last_checked_at": "2026-12-28T10:54:01.185Z",
+  "last_attempt_at": "2026-12-29T03:54:36.940Z",
+  "last_success_at": "2026-12-29T03:54:36.940Z",
+  "last_checked_at": "2026-12-29T03:54:36.940Z",
   "record_count": 22,
   "message": "Complete refresh retains 22 records",
   "error": null,
@@ -19,11 +19,11 @@
   "changes": "Factual selection and normalization; YouthOpps summaries.",
   "state": "success",
   "timing": {
-    "retry_at": 1798455493.1267335,
+    "retry_at": 1798516729.866369,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798455286.7976742,
+    "inventory_at": 1798516522.869263,
     "quota_interval": null,
     "quota_until": 0
   }
