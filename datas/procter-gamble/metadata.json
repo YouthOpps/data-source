@@ -7,18 +7,18 @@
   "attribution": "Procter & Gamble official early-career listings",
   "status": "success",
   "state": "success",
-  "last_attempt_at": "2026-12-29T11:11:54.173Z",
-  "last_checked_at": "2026-12-29T11:58:04.322Z",
-  "last_success_at": "2026-12-29T11:11:54.173Z",
+  "last_attempt_at": "2026-12-29T19:20:44.818Z",
+  "last_checked_at": "2026-12-29T20:07:04.241Z",
+  "last_success_at": "2026-12-29T19:20:44.818Z",
   "record_count": 135,
   "message": "Complete US inventory retains 135 opportunities",
   "error": null,
   "timing": {
-    "retry_at": 1798545494.0339522,
+    "retry_at": 1798574833.0084417,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798545481.8339522,
+    "inventory_at": 1798574820.8084416,
     "quota_interval": null,
     "quota_until": 0
   }
