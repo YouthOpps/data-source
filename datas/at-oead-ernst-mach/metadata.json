@@ -9,18 +9,18 @@
   "attribution": "© OeAD",
   "status": "success",
   "state": "success",
-  "last_attempt_at": "2026-12-28T10:50:40.383+00:00",
-  "last_checked_at": "2026-12-28T10:50:40.383+00:00",
-  "last_success_at": "2026-12-28T10:50:40.383+00:00",
+  "last_attempt_at": "2026-12-29T02:05:50.180+00:00",
+  "last_checked_at": "2026-12-29T02:05:50.180+00:00",
+  "last_success_at": "2026-12-29T02:05:50.180+00:00",
   "record_count": 0,
   "message": "Checked 1 notices, retained 0",
   "error": null,
   "timing": {
-    "retry_at": 1798455174.68695,
+    "retry_at": 1798510089.2247841,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798455179.3945382,
+    "inventory_at": 1798510092.6823463,
     "quota_interval": null,
     "quota_until": 0
   }
