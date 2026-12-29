@@ -9,18 +9,18 @@
   "attribution": "University of Copenhagen",
   "state": "success",
   "status": "success",
-  "last_attempt_at": "2026-12-29T11:38:19.698Z",
-  "last_success_at": "2026-12-29T11:38:19.698Z",
-  "last_checked_at": "2026-12-29T11:38:19.698Z",
+  "last_attempt_at": "2026-12-29T15:25:25.433Z",
+  "last_success_at": "2026-12-29T15:25:25.433Z",
+  "last_checked_at": "2026-12-29T15:25:25.433Z",
   "record_count": 21,
   "message": "Complete refresh",
   "error": null,
   "timing": {
-    "retry_at": 1798544309.9625769,
+    "retry_at": 1798557936.1748018,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798544297.7625768,
+    "inventory_at": 1798557923.9748018,
     "quota_interval": null,
     "quota_until": 0
   }
