@@ -9,21 +9,20 @@
   "publisher_country": "SK",
   "publisher_type": "university",
   "attribution": "Comenius University, Faculty of Mathematics, Physics and Informatics (FMFI)",
-  "state": "failed",
-  "status": "fail",
-  "last_attempt_at": "2026-12-29T11:20:45.151411+00:00",
+  "state": "success",
+  "status": "success",
+  "last_attempt_at": "2026-12-29T13:33:56.777951+00:00",
   "record_count": 13,
-  "message": "Incomplete FMFI inventory: /studenti-a-studium/",
+  "message": "FMFI student and doctoral opportunities. Staff grants excluded.",
   "timing": {
-    "retry_at": 1798550321.1693892,
+    "retry_at": 1798558259.1333363,
     "strikes": 0,
     "physical_gap": 24.4,
     "inventory_gap": 60,
-    "inventory_at": 1798549915.8267052,
+    "inventory_at": 1798557810.172171,
     "quota_interval": null,
     "quota_until": 0
   },
-  "last_checked_at": "2026-12-28T06:48:14.755049+00:00",
-  "last_success_at": "2026-12-28T05:13:10.871063+00:00",
-  "error": "Incomplete FMFI inventory: /studenti-a-studium/"
+  "last_checked_at": "2026-12-29T15:30:36.274243+00:00",
+  "last_success_at": "2026-12-29T13:33:56.777951+00:00"
 }

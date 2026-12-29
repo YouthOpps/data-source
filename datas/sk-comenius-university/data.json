@@ -1,123 +1,5 @@
 [
   {
-    "title": "ERASMUS+ stáž (SMT)",
-    "summary": "Students at all levels can apply for an Erasmus+ EU placement after choosing a host. Apply through Mobility Online with a motivation letter. The faculty describes year-round applications and selection in the preceding summer semester.",
-    "category": "internships",
-    "url": "https://zona.fmph.uniba.sk/studenti-a-studium/mobility/erasmus-staz-smt/",
-    "host_countries": [],
-    "deadline": null,
-    "kind": "programme-overview",
-    "source": "sk-comenius-university",
-    "id": "cda5134255fc642ae43d58ce",
-    "language": "sk",
-    "summary_language": "en",
-    "publisher_country": "SK",
-    "eligible_countries": [],
-    "status": "unknown",
-    "source_url": "https://zona.fmph.uniba.sk/studenti-a-studium/mobility/erasmus-staz-smt/",
-    "published_at": null,
-    "categories": [
-      "internships"
-    ],
-    "tags": [],
-    "location": null,
-    "classification": {
-      "method": "faculty-programme",
-      "status": "classified",
-      "evidence": [
-        "Comenius University, Faculty of Mathematics, Physics and Informatics (FMFI)",
-        "https://zona.fmph.uniba.sk/studenti-a-studium/mobility/erasmus-staz-smt/",
-        "ERASMUS+ stáž (SMT)",
-        "Students at all levels can apply for an Erasmus+ EU placement after choosing a host. Apply through Mobility Online with a motivation letter. The faculty describes year-round applications and selection in the preceding summer semester."
-      ]
-    },
-    "created_at": "2026-12-28T06:48:14.753629+00:00",
-    "first_seen_at": "2026-12-28T06:48:14.753629+00:00",
-    "updated_at": "2026-12-28T06:48:14.753629+00:00",
-    "last_seen_at": "2026-12-28T06:48:14.753629+00:00",
-    "last_checked_at": "2026-12-28T06:48:14.753629+00:00"
-  },
-  {
-    "title": "Zníženie, resp. odpustenie školného",
-    "summary": "Students exceeding the standard study duration can apply for a tuition reduction or waiver through the study or doctoral office. The faculty lists grounds for its recommendation when the charge exceeds 70% of annual tuition.",
-    "category": "grants",
-    "url": "https://zona.fmph.uniba.sk/studenti-a-studium/skolne-a-poplatky/",
-    "host_countries": [
-      "SK"
-    ],
-    "deadline": null,
-    "kind": "programme-overview",
-    "source": "sk-comenius-university",
-    "id": "7ff5a71c91ea5c9d478bde13",
-    "language": "sk",
-    "summary_language": "en",
-    "publisher_country": "SK",
-    "eligible_countries": [],
-    "status": "unknown",
-    "source_url": "https://zona.fmph.uniba.sk/studenti-a-studium/skolne-a-poplatky/",
-    "published_at": null,
-    "categories": [
-      "grants"
-    ],
-    "tags": [],
-    "location": null,
-    "classification": {
-      "method": "faculty-programme",
-      "status": "classified",
-      "evidence": [
-        "Comenius University, Faculty of Mathematics, Physics and Informatics (FMFI)",
-        "https://zona.fmph.uniba.sk/studenti-a-studium/skolne-a-poplatky/",
-        "Zníženie, resp. odpustenie školného",
-        "Students exceeding the standard study duration can apply for a tuition reduction or waiver through the study or doctoral office. The faculty lists grounds for its recommendation when the charge exceeds 70% of annual tuition."
-      ]
-    },
-    "created_at": "2026-12-28T06:48:14.753629+00:00",
-    "first_seen_at": "2026-12-28T06:48:14.753629+00:00",
-    "updated_at": "2026-12-28T06:48:14.753629+00:00",
-    "last_seen_at": "2026-12-28T06:48:14.753629+00:00",
-    "last_checked_at": "2026-12-28T06:48:14.753629+00:00"
-  },
-  {
-    "title": "Študentská vedecká konferencia FMFI 2027",
-    "url": "https://zona.fmph.uniba.sk/studentska-vedecka-konferencia/",
-    "category": "competitions",
-    "summary": "FMFI student research competition for bachelor’s, master’s and doctoral students in mathematics, physics, informatics and teaching. Pre-register by 2027-03-22 and submit the paper by 2027-03-31.",
-    "host_countries": [
-      "SK"
-    ],
-    "deadline": "2027-03-22",
-    "kind": "opportunity",
-    "source": "sk-comenius-university",
-    "id": "e19b63602ccce080710fad79",
-    "language": "sk",
-    "summary_language": "en",
-    "publisher_country": "SK",
-    "eligible_countries": [],
-    "status": "open",
-    "source_url": "https://zona.fmph.uniba.sk/studentska-vedecka-konferencia/",
-    "published_at": null,
-    "categories": [
-      "competitions"
-    ],
-    "tags": [],
-    "location": null,
-    "classification": {
-      "method": "faculty-call",
-      "status": "classified",
-      "evidence": [
-        "Comenius University, Faculty of Mathematics, Physics and Informatics (FMFI)",
-        "https://zona.fmph.uniba.sk/studentska-vedecka-konferencia/",
-        "Študentská vedecká konferencia FMFI 2027",
-        "FMFI student research competition for bachelor’s, master’s and doctoral students in mathematics, physics, informatics and teaching. Pre-register by 2027-03-22 and submit the paper by 2027-03-31."
-      ]
-    },
-    "created_at": "2026-12-28T06:48:14.753629+00:00",
-    "first_seen_at": "2026-12-28T06:48:14.753629+00:00",
-    "updated_at": "2026-12-28T06:48:14.753629+00:00",
-    "last_seen_at": "2026-12-28T06:48:14.753629+00:00",
-    "last_checked_at": "2026-12-28T06:48:14.753629+00:00"
-  },
-  {
     "title": "Inovácie a podnikanie v prírodných a technických vedách",
     "url": "https://zona.fmph.uniba.sk/detail-novinky/back_to_page/oznamy-pre-studentov/article/novy-predmet-pre-studentov/",
     "category": "training",
@@ -154,8 +36,8 @@
     "created_at": "2026-12-28T06:48:14.753629+00:00",
     "first_seen_at": "2026-12-28T06:48:14.753629+00:00",
     "updated_at": "2026-12-28T06:48:14.753629+00:00",
-    "last_seen_at": "2026-12-28T06:48:14.753629+00:00",
-    "last_checked_at": "2026-12-28T06:48:14.753629+00:00"
+    "last_seen_at": "2026-12-29T15:30:36.273797+00:00",
+    "last_checked_at": "2026-12-29T15:30:36.273797+00:00"
   },
   {
     "title": "Exkurzie do firiem vo VP UK pre študentov UK",
@@ -194,8 +76,8 @@
     "created_at": "2026-12-28T06:48:14.753629+00:00",
     "first_seen_at": "2026-12-28T06:48:14.753629+00:00",
     "updated_at": "2026-12-28T06:48:14.753629+00:00",
-    "last_seen_at": "2026-12-28T06:48:14.753629+00:00",
-    "last_checked_at": "2026-12-28T06:48:14.753629+00:00"
+    "last_seen_at": "2026-12-29T15:30:36.273797+00:00",
+    "last_checked_at": "2026-12-29T15:30:36.273797+00:00"
   },
   {
     "title": "Priznávanie sociálneho štipendia",
@@ -234,8 +116,8 @@
     "created_at": "2026-12-28T06:48:14.753629+00:00",
     "first_seen_at": "2026-12-28T06:48:14.753629+00:00",
     "updated_at": "2026-12-28T06:48:14.753629+00:00",
-    "last_seen_at": "2026-12-28T06:48:14.753629+00:00",
-    "last_checked_at": "2026-12-28T06:48:14.753629+00:00"
+    "last_seen_at": "2026-12-29T15:30:36.273797+00:00",
+    "last_checked_at": "2026-12-29T15:30:36.273797+00:00"
   },
   {
     "title": "Priznávanie odborového štipendia",
@@ -274,8 +156,8 @@
     "created_at": "2026-12-28T06:48:14.753629+00:00",
     "first_seen_at": "2026-12-28T06:48:14.753629+00:00",
     "updated_at": "2026-12-28T06:48:14.753629+00:00",
-    "last_seen_at": "2026-12-28T06:48:14.753629+00:00",
-    "last_checked_at": "2026-12-28T06:48:14.753629+00:00"
+    "last_seen_at": "2026-12-29T15:30:36.273797+00:00",
+    "last_checked_at": "2026-12-29T15:30:36.273797+00:00"
   },
   {
     "title": "Priznávanie prospechového štipendia",
@@ -314,8 +196,8 @@
     "created_at": "2026-12-28T06:48:14.753629+00:00",
     "first_seen_at": "2026-12-28T06:48:14.753629+00:00",
     "updated_at": "2026-12-28T06:48:14.753629+00:00",
-    "last_seen_at": "2026-12-28T06:48:14.753629+00:00",
-    "last_checked_at": "2026-12-28T06:48:14.753629+00:00"
+    "last_seen_at": "2026-12-29T15:30:36.273797+00:00",
+    "last_checked_at": "2026-12-29T15:30:36.273797+00:00"
   },
   {
     "title": "Priznávanie mimoriadneho štipendia",
@@ -354,8 +236,8 @@
     "created_at": "2026-12-28T06:48:14.753629+00:00",
     "first_seen_at": "2026-12-28T06:48:14.753629+00:00",
     "updated_at": "2026-12-28T06:48:14.753629+00:00",
-    "last_seen_at": "2026-12-28T06:48:14.753629+00:00",
-    "last_checked_at": "2026-12-28T06:48:14.753629+00:00"
+    "last_seen_at": "2026-12-29T15:30:36.273797+00:00",
+    "last_checked_at": "2026-12-29T15:30:36.273797+00:00"
   },
   {
     "title": "Priznávanie tehotenského štipendia",
@@ -394,8 +276,8 @@
     "created_at": "2026-12-28T06:48:14.753629+00:00",
     "first_seen_at": "2026-12-28T06:48:14.753629+00:00",
     "updated_at": "2026-12-28T06:48:14.753629+00:00",
-    "last_seen_at": "2026-12-28T06:48:14.753629+00:00",
-    "last_checked_at": "2026-12-28T06:48:14.753629+00:00"
+    "last_seen_at": "2026-12-29T15:30:36.273797+00:00",
+    "last_checked_at": "2026-12-29T15:30:36.273797+00:00"
   },
   {
     "title": "Jednorazové štipendium",
@@ -434,8 +316,8 @@
     "created_at": "2026-12-28T06:48:14.753629+00:00",
     "first_seen_at": "2026-12-28T06:48:14.753629+00:00",
     "updated_at": "2026-12-28T06:48:14.753629+00:00",
-    "last_seen_at": "2026-12-28T06:48:14.753629+00:00",
-    "last_checked_at": "2026-12-28T06:48:14.753629+00:00"
+    "last_seen_at": "2026-12-29T15:30:36.273797+00:00",
+    "last_checked_at": "2026-12-29T15:30:36.273797+00:00"
   },
   {
     "title": "Sociálna podpora",
@@ -474,8 +356,8 @@
     "created_at": "2026-12-28T06:48:14.753629+00:00",
     "first_seen_at": "2026-12-28T06:48:14.753629+00:00",
     "updated_at": "2026-12-28T06:48:14.753629+00:00",
-    "last_seen_at": "2026-12-28T06:48:14.753629+00:00",
-    "last_checked_at": "2026-12-28T06:48:14.753629+00:00"
+    "last_seen_at": "2026-12-29T15:30:36.273797+00:00",
+    "last_checked_at": "2026-12-29T15:30:36.273797+00:00"
   },
   {
     "title": "Poskytovanie doktorandského štipendia",
@@ -514,7 +396,125 @@
     "created_at": "2026-12-28T06:48:14.753629+00:00",
     "first_seen_at": "2026-12-28T06:48:14.753629+00:00",
     "updated_at": "2026-12-28T06:48:14.753629+00:00",
-    "last_seen_at": "2026-12-28T06:48:14.753629+00:00",
-    "last_checked_at": "2026-12-28T06:48:14.753629+00:00"
+    "last_seen_at": "2026-12-29T15:30:36.273797+00:00",
+    "last_checked_at": "2026-12-29T15:30:36.273797+00:00"
+  },
+  {
+    "title": "ERASMUS+ stáž (SMT)",
+    "summary": "Students at all levels can apply for an Erasmus+ EU placement after choosing a host. Apply through Mobility Online with a motivation letter. The faculty describes year-round applications and selection in the preceding summer semester.",
+    "category": "internships",
+    "url": "https://zona.fmph.uniba.sk/studenti-a-studium/mobility/erasmus-staz-smt/",
+    "host_countries": [],
+    "deadline": null,
+    "kind": "programme-overview",
+    "source": "sk-comenius-university",
+    "id": "cda5134255fc642ae43d58ce",
+    "language": "sk",
+    "summary_language": "en",
+    "publisher_country": "SK",
+    "eligible_countries": [],
+    "status": "unknown",
+    "source_url": "https://zona.fmph.uniba.sk/studenti-a-studium/mobility/erasmus-staz-smt/",
+    "published_at": null,
+    "categories": [
+      "internships"
+    ],
+    "tags": [],
+    "location": null,
+    "classification": {
+      "method": "faculty-programme",
+      "status": "classified",
+      "evidence": [
+        "Comenius University, Faculty of Mathematics, Physics and Informatics (FMFI)",
+        "https://zona.fmph.uniba.sk/studenti-a-studium/mobility/erasmus-staz-smt/",
+        "ERASMUS+ stáž (SMT)",
+        "Students at all levels can apply for an Erasmus+ EU placement after choosing a host. Apply through Mobility Online with a motivation letter. The faculty describes year-round applications and selection in the preceding summer semester."
+      ]
+    },
+    "created_at": "2026-12-28T06:48:14.753629+00:00",
+    "first_seen_at": "2026-12-28T06:48:14.753629+00:00",
+    "updated_at": "2026-12-28T06:48:14.753629+00:00",
+    "last_seen_at": "2026-12-29T15:30:36.273797+00:00",
+    "last_checked_at": "2026-12-29T15:30:36.273797+00:00"
+  },
+  {
+    "title": "Zníženie, resp. odpustenie školného",
+    "summary": "Students exceeding the standard study duration can apply for a tuition reduction or waiver through the study or doctoral office. The faculty lists grounds for its recommendation when the charge exceeds 70% of annual tuition.",
+    "category": "grants",
+    "url": "https://zona.fmph.uniba.sk/studenti-a-studium/skolne-a-poplatky/",
+    "host_countries": [
+      "SK"
+    ],
+    "deadline": null,
+    "kind": "programme-overview",
+    "source": "sk-comenius-university",
+    "id": "7ff5a71c91ea5c9d478bde13",
+    "language": "sk",
+    "summary_language": "en",
+    "publisher_country": "SK",
+    "eligible_countries": [],
+    "status": "unknown",
+    "source_url": "https://zona.fmph.uniba.sk/studenti-a-studium/skolne-a-poplatky/",
+    "published_at": null,
+    "categories": [
+      "grants"
+    ],
+    "tags": [],
+    "location": null,
+    "classification": {
+      "method": "faculty-programme",
+      "status": "classified",
+      "evidence": [
+        "Comenius University, Faculty of Mathematics, Physics and Informatics (FMFI)",
+        "https://zona.fmph.uniba.sk/studenti-a-studium/skolne-a-poplatky/",
+        "Zníženie, resp. odpustenie školného",
+        "Students exceeding the standard study duration can apply for a tuition reduction or waiver through the study or doctoral office. The faculty lists grounds for its recommendation when the charge exceeds 70% of annual tuition."
+      ]
+    },
+    "created_at": "2026-12-28T06:48:14.753629+00:00",
+    "first_seen_at": "2026-12-28T06:48:14.753629+00:00",
+    "updated_at": "2026-12-28T06:48:14.753629+00:00",
+    "last_seen_at": "2026-12-29T15:30:36.273797+00:00",
+    "last_checked_at": "2026-12-29T15:30:36.273797+00:00"
+  },
+  {
+    "title": "Študentská vedecká konferencia FMFI 2027",
+    "url": "https://zona.fmph.uniba.sk/studentska-vedecka-konferencia/",
+    "category": "competitions",
+    "summary": "FMFI student research competition for bachelor’s, master’s and doctoral students in mathematics, physics, informatics and teaching. Pre-register by 2027-03-22 and submit the paper by 2027-03-31.",
+    "host_countries": [
+      "SK"
+    ],
+    "deadline": "2027-03-22",
+    "kind": "opportunity",
+    "source": "sk-comenius-university",
+    "id": "e19b63602ccce080710fad79",
+    "language": "sk",
+    "summary_language": "en",
+    "publisher_country": "SK",
+    "eligible_countries": [],
+    "status": "open",
+    "source_url": "https://zona.fmph.uniba.sk/studentska-vedecka-konferencia/",
+    "published_at": null,
+    "categories": [
+      "competitions"
+    ],
+    "tags": [],
+    "location": null,
+    "classification": {
+      "method": "faculty-call",
+      "status": "classified",
+      "evidence": [
+        "Comenius University, Faculty of Mathematics, Physics and Informatics (FMFI)",
+        "https://zona.fmph.uniba.sk/studentska-vedecka-konferencia/",
+        "Študentská vedecká konferencia FMFI 2027",
+        "FMFI student research competition for bachelor’s, master’s and doctoral students in mathematics, physics, informatics and teaching. Pre-register by 2027-03-22 and submit the paper by 2027-03-31."
+      ]
+    },
+    "created_at": "2026-12-28T06:48:14.753629+00:00",
+    "first_seen_at": "2026-12-28T06:48:14.753629+00:00",
+    "updated_at": "2026-12-28T06:48:14.753629+00:00",
+    "last_seen_at": "2026-12-29T15:30:36.273797+00:00",
+    "last_checked_at": "2026-12-29T15:30:36.273797+00:00"
   }
 ]
