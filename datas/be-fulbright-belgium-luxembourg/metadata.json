@@ -9,9 +9,9 @@
   "publisher_type": "commission",
   "status": "success",
   "state": "success",
-  "last_attempt_at": "2026-12-29T16:49:46.206Z",
-  "last_success_at": "2026-12-29T16:49:46.206Z",
-  "last_checked_at": "2026-12-29T16:49:46.206Z",
+  "last_attempt_at": "2026-12-29T19:37:18.095Z",
+  "last_success_at": "2026-12-29T19:37:18.095Z",
+  "last_checked_at": "2026-12-29T19:37:18.095Z",
   "record_count": 37,
   "inventory_scope": "complete-fulbright.be-own-awards",
   "description": "Commission-published outgoing, incoming and partner award information; delegated external catalogs excluded.",
@@ -19,11 +19,11 @@
   "error": null,
   "attribution": "Fulbright Commission for Belgium and Luxembourg",
   "timing": {
-    "retry_at": 1798563015.766168,
+    "retry_at": 1798573067.989879,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798563033.566168,
+    "inventory_at": 1798573085.7898788,
     "quota_interval": null,
     "quota_until": 0
   }
