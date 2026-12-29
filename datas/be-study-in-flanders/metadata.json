@@ -8,15 +8,15 @@
   "publisher_country": "BE",
   "publisher_type": "education-network",
   "attribution": "Study in Flanders (VLUHR) https://www.studyinflanders.be/ and the named programme administrators",
-  "state": "success",
-  "status": "success",
-  "last_attempt_at": "2026-12-29T11:44:33.333Z",
-  "last_checked_at": "2026-12-29T11:46:34.725Z",
+  "state": "failed",
+  "status": "fail",
+  "last_attempt_at": "2026-12-29T18:09:06.906Z",
+  "last_checked_at": "2026-12-29T18:09:20.314Z",
   "last_success_at": "2026-12-29T11:44:33.333Z",
   "record_count": 4,
-  "message": "Read 8 pages",
+  "message": "HTTP access: /robots.txt: RemoteDisconnected",
   "timing": {
-    "retry_at": 1798544806.9171002,
+    "retry_at": 1798567772.514132,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
@@ -24,5 +24,5 @@
     "quota_interval": null,
     "quota_until": 0
   },
-  "error": null
+  "error": "HTTP access: /robots.txt: RemoteDisconnected"
 }
