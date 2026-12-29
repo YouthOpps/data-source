@@ -10,17 +10,17 @@
   "state": "success",
   "status": "success",
   "record_count": 460,
-  "last_checked_at": "2026-12-29T12:20:22.712Z",
-  "last_attempt_at": "2026-12-29T12:20:22.712Z",
-  "last_success_at": "2026-12-29T12:20:22.712Z",
+  "last_checked_at": "2026-12-29T19:17:38.821Z",
+  "last_attempt_at": "2026-12-29T19:17:38.821Z",
+  "last_success_at": "2026-12-29T19:17:38.821Z",
   "message": "Validated complete vacancy inventory",
   "error": null,
   "timing": {
-    "retry_at": 1798547193.3701513,
+    "retry_at": 1798572230.3236268,
     "strikes": 0,
     "physical_gap": 180,
     "inventory_gap": 30,
-    "inventory_at": 1798547013.3701513,
+    "inventory_at": 1798572050.3236268,
     "quota_interval": null,
     "quota_until": 0
   }
