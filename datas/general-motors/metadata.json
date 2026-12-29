@@ -7,18 +7,18 @@
   "attribution": "General Motors official featured early-career vacancies",
   "status": "success",
   "state": "success",
-  "last_attempt_at": "2026-12-29T15:36:19.049329Z",
-  "last_success_at": "2026-12-29T15:36:19.049329Z",
-  "last_checked_at": "2026-12-29T15:36:19.049329Z",
+  "last_attempt_at": "2026-12-29T19:17:33.291744Z",
+  "last_success_at": "2026-12-29T19:17:33.291744Z",
+  "last_checked_at": "2026-12-29T19:17:33.291744Z",
   "record_count": 2,
   "message": "Complete featured inventory",
   "error": null,
   "timing": {
-    "retry_at": 1798558690.799316,
+    "retry_at": 1798571965.4320533,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798558678.599316,
+    "inventory_at": 1798571953.2320533,
     "quota_interval": null,
     "quota_until": 0
   }
