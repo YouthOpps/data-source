@@ -7,18 +7,18 @@
   "attribution": "Cisco official early-career job listings",
   "status": "success",
   "state": "success",
-  "last_attempt_at": "2026-12-29T13:12:48.933Z",
-  "last_success_at": "2026-12-29T13:12:48.933Z",
-  "last_checked_at": "2026-12-29T13:12:48.933Z",
+  "last_attempt_at": "2026-12-29T19:16:10.822Z",
+  "last_success_at": "2026-12-29T19:16:10.822Z",
+  "last_checked_at": "2026-12-29T19:16:10.822Z",
   "record_count": 1,
   "message": "Complete Cisco inventory retains 1 open vacancies",
   "error": null,
   "timing": {
-    "retry_at": 1798549981.0207372,
+    "retry_at": 1798571782.9030702,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798549968.8207371,
+    "inventory_at": 1798571770.7030702,
     "quota_interval": null,
     "quota_until": 0
   }
