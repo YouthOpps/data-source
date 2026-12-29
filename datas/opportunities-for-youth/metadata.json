@@ -11,13 +11,13 @@
   "state": "failed",
   "status": "fail",
   "record_count": 5266,
-  "last_attempt_at": "2026-12-27T21:09:06.981Z",
+  "last_attempt_at": "2026-12-28T12:50:39.622Z",
   "last_success_at": "2026-10-15T10:42:32.516Z",
   "last_checked_at": "2026-10-15T10:42:32.516Z",
   "message": "Last good data retained",
-  "error": "Publisher wait exceeds this job's remaining time",
-  "retry_at": 1798461920.2210562,
-  "rate_limit_strikes": 5,
-  "physical_gap_seconds": 600,
+  "error": "Publisher wait exceeds remaining workflow capacity Publisher cooldown retained.",
+  "retry_at": 1798656679.8309324,
+  "rate_limit_strikes": 7,
+  "physical_gap_seconds": 840,
   "failure_stage": "get_data"
 }
