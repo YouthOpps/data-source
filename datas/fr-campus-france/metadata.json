@@ -10,18 +10,18 @@
   "attribution": "Source: CampusBourses / Campus France",
   "state": "success",
   "status": "success",
-  "last_attempt_at": "2026-12-29T11:32:36.449Z",
-  "last_success_at": "2026-12-29T11:34:40.822Z",
-  "last_checked_at": "2026-12-29T11:34:40.822Z",
+  "last_attempt_at": "2026-12-29T18:52:42.350Z",
+  "last_success_at": "2026-12-29T18:54:49.360Z",
+  "last_checked_at": "2026-12-29T18:54:49.360Z",
   "record_count": 30,
   "message": "Validated 30 CampusBourses programmes",
   "error": null,
   "timing": {
-    "retry_at": 1798544092.7788708,
+    "retry_at": 1798570501.2643664,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798544080.5788708,
+    "inventory_at": 1798570489.0643663,
     "quota_interval": null,
     "quota_until": 0
   }
