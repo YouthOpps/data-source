@@ -9,18 +9,18 @@
   "attribution": "DM Students — DM and MA student membership programmes",
   "state": "success",
   "status": "success",
-  "last_attempt_at": "2026-12-29T22:55:49.517Z",
-  "last_checked_at": "2026-12-29T23:02:37.664Z",
-  "last_success_at": "2026-12-29T22:55:49.517Z",
+  "last_attempt_at": "2026-12-30T23:04:06.600Z",
+  "last_checked_at": "2026-12-30T23:10:54.357Z",
+  "last_success_at": "2026-12-30T23:04:06.600Z",
   "record_count": 5,
   "message": "Formatted 5 DM programmes for publication",
   "error": null,
   "timing": {
-    "retry_at": 1798585369.8444586,
+    "retry_at": 1798672266.5403612,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798585295.4619343,
+    "inventory_at": 1798672191.7579956,
     "quota_interval": null,
     "quota_until": 0
   }
