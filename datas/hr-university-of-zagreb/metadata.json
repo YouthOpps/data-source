@@ -8,13 +8,13 @@
   "publisher_country": "HR",
   "publisher_type": "university",
   "attribution": "Sveučilište u Zagrebu https://www.unizg.hr/ and the named programme administrators",
-  "last_attempt_at": "2026-12-30T10:35:41.030Z",
+  "last_attempt_at": "2026-12-30T18:19:19.040Z",
   "timing": {
-    "retry_at": 1798654746.023647,
+    "retry_at": 1798674369.1172993,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798630422.8384843,
+    "inventory_at": 1798657861.8805287,
     "quota_interval": null,
     "quota_until": 0
   },
