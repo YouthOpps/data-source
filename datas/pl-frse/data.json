@@ -22,8 +22,8 @@
     "created_at": "2026-10-14T21:06:36.598Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -194,8 +194,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -375,8 +375,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-10-14T21:06:36.598Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -455,8 +455,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-10-14T21:06:36.598Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -527,24 +527,24 @@
     "source": "pl-frse",
     "source_url": "https://www.frse.org.pl/",
     "published_at": null,
-    "summary": "FRSE; competitions. Brak jednoznacznego terminu zgłoszeń. Warunki udziału i szczegóły: oficjalna strona organizatora.",
+    "summary": "FRSE; grants. Brak jednoznacznego terminu zgłoszeń. Warunki udziału i szczegóły: oficjalna strona organizatora.",
     "tags": [],
     "location": null,
     "deadline": null,
     "language": "pl",
-    "category": "competitions",
+    "category": "grants",
     "categories": [
-      "competitions"
+      "grants"
     ],
     "kind": "opportunity",
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "PL",
     "created_at": "2026-11-19T16:47:45.483Z",
-    "updated_at": "2026-11-19T16:47:45.483Z",
+    "updated_at": "2026-12-29T23:26:16.796Z",
     "first_seen_at": "2026-11-19T16:47:45.483Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -619,8 +619,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -743,101 +743,34 @@
     "application_closed": false
   },
   {
-    "id": "1a312211dbc1973b13971bc2",
-    "title": "Webinarium Erasmus+: Wnioskowanie w Akcji 1, Edukacja dorosłych, konkurs 2027",
-    "url": "https://www.frse.org.pl/aktualnosci/webinarium-erasmus-wnioskowanie-w-akcji-1-edukacja-doroslych-konkurs-2027",
-    "source": "pl-frse",
-    "source_url": "https://www.frse.org.pl/",
-    "published_at": null,
-    "summary": "FRSE; competitions. Termin zgłoszeń: 2027-02-18. Warunki udziału i szczegóły: oficjalna strona organizatora.",
-    "tags": [],
-    "location": null,
-    "deadline": "2027-02-18",
-    "language": "pl",
-    "category": "competitions",
-    "categories": [
-      "competitions"
-    ],
-    "kind": "opportunity",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "PL",
-    "created_at": "2026-11-27T09:49:33.781Z",
-    "updated_at": "2026-11-27T09:49:33.781Z",
-    "first_seen_at": "2026-11-27T09:49:33.781Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
-    "status": "open",
-    "classification": {
-      "method": "publisher-html",
-      "status": "classified",
-      "evidence": [
-        "Fundacja Rozwoju Systemu Edukacji (FRSE), https://www.frse.org.pl/; official Erasmus+, European Solidarity Corps and named FRSE programmes",
-        "https://www.frse.org.pl/aktualnosci/webinarium-erasmus-wnioskowanie-w-akcji-1-edukacja-doroslych-konkurs-2027"
-      ]
-    },
-    "country": "PL",
-    "details": {
-      "facts": {
-        "application": [
-          "Webinarium Erasmus+: Wnioskowanie w Akcji 1, Edukacja dorosłych, konkurs 2027",
-          "[...] Programu Erasmus+ zaprasza organizacje zainteresowane złożeniem wniosku o krótkoterminowe projekty mobilności w sektorze Edukacja dorosłych (KA122) na webinarium, które odbędzie się 17 grudnia 2026 r. (czwartek) w godz. [...]",
-          "podstawowe aspekty merytoryczne i finansowe krótkoterminowych projektów mobilności w Akcji 1",
-          "wniosek o krótkoterminowe projekty mobilności",
-          "techniczne aspekty składania wniosku",
-          "Zarejestruj się",
-          "Termin na złożenie wniosków o krótkoterminowe projekty mobilności upływa 18 lutego 2027 r. , godz. 12:00 (czasu brukselskiego)."
-        ]
-      },
-      "links": [
-        "https://forms.cloud.microsoft/e/mA4UzddC3Z"
-      ],
-      "material_sha256": "38d1d865810f14e7ecd0e0daa385263303b1164d096a15b6b9503988d7a7afa8",
-      "fields": [],
-      "supporting": []
-    },
-    "limitations": [
-      "HTML-reported conditions; linked programme rules can supersede overview text.",
-      "PDF-only eligibility, funding and deadlines are not verified by this adapter.",
-      "Residence and institutional affiliation are not nationality eligibility."
-    ],
-    "application_dates": [
-      {
-        "date": "2027-02-18",
-        "evidence": "wniosków o krótkoterminowe projekty mobilności upływa 18 lutego 2027"
-      }
-    ],
-    "application_closed": false
-  },
-  {
     "id": "1ba41fda2504816a0249621d",
     "title": "Konferencja: Tu wykuwa się Erasmus+ 2027",
     "url": "https://www.frse.org.pl/aktualnosci/konferencja-tu-wykuwa-sie-erasmus-2027",
     "source": "pl-frse",
     "source_url": "https://www.frse.org.pl/",
     "published_at": null,
-    "summary": "FRSE; competitions. Brak jednoznacznego terminu zgłoszeń. Warunki udziału i szczegóły: oficjalna strona organizatora.",
+    "summary": "FRSE. Szczegóły udziału na stronie organizatora.",
     "tags": [],
     "location": null,
     "deadline": null,
     "language": "pl",
-    "category": "competitions",
+    "category": "other",
     "categories": [
-      "competitions"
+      "other"
     ],
     "kind": "opportunity",
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "PL",
     "created_at": "2026-12-18T14:26:25.676Z",
-    "updated_at": "2026-12-18T14:26:25.676Z",
+    "updated_at": "2026-12-29T23:26:16.796Z",
     "first_seen_at": "2026-12-18T14:26:25.676Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
-      "status": "classified",
+      "status": "unknown",
       "evidence": [
         "Fundacja Rozwoju Systemu Edukacji (FRSE), https://www.frse.org.pl/; official Erasmus+, European Solidarity Corps and named FRSE programmes",
         "https://www.frse.org.pl/aktualnosci/konferencja-tu-wykuwa-sie-erasmus-2027"
@@ -902,8 +835,8 @@
     "created_at": "2026-10-14T21:06:36.598Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -1039,8 +972,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-10-14T21:06:36.598Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -1111,8 +1044,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -1221,10 +1154,10 @@
     "source": "pl-frse",
     "source_url": "https://www.frse.org.pl/",
     "published_at": null,
-    "summary": "FRSE; training. Brak jednoznacznego terminu zgłoszeń. Warunki udziału i szczegóły: oficjalna strona organizatora.",
+    "summary": "FRSE. Termin rejestracji: 2027-01-07.",
     "tags": [],
     "location": null,
-    "deadline": null,
+    "deadline": "2027-01-07",
     "language": "pl",
     "category": "training",
     "categories": [
@@ -1235,17 +1168,18 @@
     "eligible_countries": [],
     "publisher_country": "PL",
     "created_at": "2026-12-08T19:48:16.069Z",
-    "updated_at": "2026-12-08T19:48:16.069Z",
+    "updated_at": "2026-12-29T23:26:16.796Z",
     "first_seen_at": "2026-12-08T19:48:16.069Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
       "status": "classified",
       "evidence": [
         "Fundacja Rozwoju Systemu Edukacji (FRSE), https://www.frse.org.pl/; official Erasmus+, European Solidarity Corps and named FRSE programmes",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia/plfwm-2027-webinaria-dla-wnioskodawcow"
+        "https://www.frse.org.pl/wydarzenia-i-szkolenia/plfwm-2027-webinaria-dla-wnioskodawcow",
+        "https://www.frse.org.pl/aktualnosci/plfwm-2027-webinaria-dla-wnioskodawcow"
       ]
     },
     "country": "PL",
@@ -1281,7 +1215,40 @@
           "facts": {}
         }
       ],
-      "supporting": []
+      "supporting": [],
+      "aliases": [
+        {
+          "url": "https://www.frse.org.pl/aktualnosci/plfwm-2027-webinaria-dla-wnioskodawcow",
+          "details": {
+            "facts": {
+              "eligibility": [
+                "Celem spotkań jest zapoznanie uczestników z zasadami konkursu 2027."
+              ],
+              "funding": [
+                "Wnioski o dofinansowanie w ramach Polsko-Litewskiego Funduszu Wymiany Młodzieży można składać do 31 stycznia 2027 r."
+              ],
+              "application": [
+                "PLFWM 2027: webinaria dla wnioskodawców",
+                "system składania wniosków",
+                "kryteria oceny wniosków.",
+                "Spotkania informacyjne odbędą się w dwóch terminach :",
+                "Rejestracji na wybrane spotkanie należy dokonać poprzez linki poniżej:",
+                "Spotkanie informacyjne – 16.12.2026 – rejestracja do 15 grudnia 2026 r.",
+                "Spotkanie informacyjne – 8.01.2027 – rejestracja do 7 stycznia 2027 r.",
+                "Wnioski o dofinansowanie w ramach Polsko-Litewskiego Funduszu Wymiany Młodzieży można składać do 31 stycznia 2027 r."
+              ]
+            },
+            "links": [
+              "https://www.webankieta.pl/survey/1810713/spotkanie-informacyjne-plfwm-2027-16122026.html",
+              "https://www.webankieta.pl/survey/1810716/spotkanie-informacyjne-plfwm-2027-812027.html",
+              "https://wymianymlodziezy.frse.org.pl/konkurs-wnioskow-polsko-litewskiego-funduszu-wymiany-mlodziezy-2027-otwarty"
+            ],
+            "material_sha256": "981804c60e7d531248e6bc340bf17d1c4a87aee0a5d2c8dd7d83c4ae03f6bd19",
+            "fields": [],
+            "supporting": []
+          }
+        }
+      ]
     },
     "limitations": [
       "HTML-reported conditions; linked programme rules can supersede overview text.",
@@ -1296,10 +1263,6 @@
       {
         "date": "2027-01-07",
         "evidence": "rejestracja do 7 stycznia 2027"
-      },
-      {
-        "date": "2027-01-31",
-        "evidence": "Wnioski o dofinansowanie w ramach Polsko-Litewskiego Funduszu Wymiany Młodzieży można składać do 31 stycznia 2027"
       }
     ],
     "application_closed": false
@@ -1327,8 +1290,8 @@
     "created_at": "2026-10-14T21:06:36.598Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -1460,8 +1423,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -1623,8 +1586,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -1769,8 +1732,8 @@
     "created_at": "2026-10-14T21:06:36.598Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -1905,171 +1868,6 @@
     "application_closed": false
   },
   {
-    "id": "469364e852e35e293d8488f5",
-    "title": "Webinarium Erasmus+: Wnioskowanie w Akcji 1, Edukacja dorosłych, konkurs 2027",
-    "url": "https://www.frse.org.pl/wydarzenia-i-szkolenia/webinarium-erasmus-wnioskowanie-w-akcji-1-edukacja-doroslych-konkurs-2027",
-    "source": "pl-frse",
-    "source_url": "https://www.frse.org.pl/",
-    "published_at": null,
-    "summary": "FRSE; training. Termin zgłoszeń: 2027-02-18. Warunki udziału i szczegóły: oficjalna strona organizatora.",
-    "tags": [],
-    "location": null,
-    "deadline": "2027-02-18",
-    "language": "pl",
-    "category": "training",
-    "categories": [
-      "training"
-    ],
-    "kind": "opportunity",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "PL",
-    "created_at": "2026-12-01T08:18:06.858Z",
-    "updated_at": "2026-12-01T08:18:06.858Z",
-    "first_seen_at": "2026-12-01T08:18:06.858Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
-    "status": "open",
-    "classification": {
-      "method": "publisher-html",
-      "status": "classified",
-      "evidence": [
-        "Fundacja Rozwoju Systemu Edukacji (FRSE), https://www.frse.org.pl/; official Erasmus+, European Solidarity Corps and named FRSE programmes",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia/webinarium-erasmus-wnioskowanie-w-akcji-1-edukacja-doroslych-konkurs-2027"
-      ]
-    },
-    "country": "PL",
-    "details": {
-      "facts": {
-        "application": [
-          "Webinarium Erasmus+: Wnioskowanie w Akcji 1, Edukacja dorosłych, konkurs 2027",
-          "[...] Programu Erasmus+ zaprasza organizacje zainteresowane złożeniem wniosku o krótkoterminowe projekty mobilności w sektorze Edukacja dorosłych (KA122) na webinarium, podczas którego przedstawimy:",
-          "podstawowe aspekty merytoryczne i finansowe krótkoterminowych projektów mobilności w Akcji 1",
-          "wniosek o krótkoterminowe projekty mobilności",
-          "techniczne aspekty składania wniosku",
-          "Zarejestruj się",
-          "Termin na złożenie wniosków o krótkoterminowe projekty mobilności upływa 18 lutego 2027 r. , godz. 12:00 (czasu brukselskiego)."
-        ]
-      },
-      "links": [
-        "https://forms.cloud.microsoft/e/mA4UzddC3Z",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia"
-      ],
-      "material_sha256": "486c332e3aec6b292a6756544406c839c1e977d4f22e019d3d9bdc7fe315ab68",
-      "fields": [
-        {
-          "label": "Gdzie?",
-          "facts": {}
-        },
-        {
-          "label": "Kiedy?",
-          "facts": {}
-        }
-      ],
-      "supporting": []
-    },
-    "limitations": [
-      "HTML-reported conditions; linked programme rules can supersede overview text.",
-      "PDF-only eligibility, funding and deadlines are not verified by this adapter.",
-      "Residence and institutional affiliation are not nationality eligibility."
-    ],
-    "application_dates": [
-      {
-        "date": "2027-02-18",
-        "evidence": "wniosków o krótkoterminowe projekty mobilności upływa 18 lutego 2027"
-      }
-    ],
-    "application_closed": false
-  },
-  {
-    "id": "490b644a049a135b5578f178",
-    "title": "Webinarium: Akademie nauczycielskie Erasmus+ 2.0",
-    "url": "https://www.frse.org.pl/wydarzenia-i-szkolenia/webinarium-akademie-nauczycielskie-erasmus-20",
-    "source": "pl-frse",
-    "source_url": "https://www.frse.org.pl/",
-    "published_at": null,
-    "summary": "FRSE; training. Brak jednoznacznego terminu zgłoszeń. Warunki udziału i szczegóły: oficjalna strona organizatora.",
-    "tags": [],
-    "location": null,
-    "deadline": null,
-    "language": "pl",
-    "category": "training",
-    "categories": [
-      "training"
-    ],
-    "kind": "opportunity",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "PL",
-    "created_at": "2026-12-07T21:01:46.198Z",
-    "updated_at": "2026-12-07T21:01:46.198Z",
-    "first_seen_at": "2026-12-07T21:01:46.198Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
-    "status": "unknown",
-    "classification": {
-      "method": "publisher-html",
-      "status": "classified",
-      "evidence": [
-        "Fundacja Rozwoju Systemu Edukacji (FRSE), https://www.frse.org.pl/; official Erasmus+, European Solidarity Corps and named FRSE programmes",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia/webinarium-akademie-nauczycielskie-erasmus-20"
-      ]
-    },
-    "country": "PL",
-    "details": {
-      "facts": {
-        "eligibility": [
-          "Webinarium: Akademie nauczycielskie Erasmus+ 2.0",
-          "[...] spotkanie informacyjne online 15 grudnia 2026 r. dotyczące Akademii nauczycielskich Erasmus+ 2.0.",
-          "Akademie nauczycielskich Erasmus+ 2.0 to działanie w Akcji 2 w ramach Partnerstw na rzecz doskonałości.",
-          "Ich celem jest rozwijanie międzynarodowego wymiaru kształcenia nauczycieli, a w szczególności:",
-          "[...] oraz programów kształcenia w zakresie doskonalenia zawodowego nauczycieli",
-          "uczelnie wyższe prowadzące kształcenie nauczycieli",
-          "[...] regionalnym lub lokalnym, w tym te odpowiedzialne za kształcenie nauczycieli",
-          "[...] i organizacje działające w obszarze doskonalenia zawodowego nauczycieli i kadry kierowniczej szkół",
-          "związki zawodowe nauczycieli i pracowników oświaty",
-          "stowarzyszenia nauczycieli i kadry kierowniczej szkół",
-          "inni interesariusze zaangażowani w kształcenie nauczycieli oraz kadry kierowniczej szkół.",
-          "Termin składania wniosków dla Akademii nauczycielskich Erasmus+ 2.0 mija 23 lutego 2027 r. o godz. 17:00 ."
-        ],
-        "funding": [
-          "O dofinansowanie projektów Akademii mogą wnioskować:",
-          "[...] politycznemu, celom Akademii oraz zasadom przygotowania wniosku o dofinansowanie projektu."
-        ],
-        "application": [
-          "O dofinansowanie projektów Akademii mogą wnioskować:",
-          "[...] kontekstowi politycznemu, celom Akademii oraz zasadom przygotowania wniosku o dofinansowanie projektu.",
-          "Termin składania wniosków dla Akademii nauczycielskich Erasmus+ 2.0 mija 23 lutego 2027 r. o godz. 17:00 ."
-        ]
-      },
-      "links": [
-        "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-PEX-TEACH-ACA?order=DESC&pageNumber=1&pageSize=50&sortBy=startDate&isExactMatch=true&status=31094501,31094502,31094503&frameworkProgramme=43353764",
-        "https://ecconf.webex.com/ecconf/j.php?MTID=m916e4563e6c85eb83888d631bcafb9f5",
-        "https://www.frse.org.pl/brepo/panel_repo_files/2026/11/18/ds63be/programme-guide-erasmus-27-pl.pdf#page=293",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia"
-      ],
-      "material_sha256": "4de5336607f25362912b483324c693445fa82760a3ba540fa4ce9822c65780ed",
-      "fields": [
-        {
-          "label": "Gdzie?",
-          "facts": {}
-        },
-        {
-          "label": "Kiedy?",
-          "facts": {}
-        }
-      ],
-      "supporting": []
-    },
-    "limitations": [
-      "HTML-reported conditions; linked programme rules can supersede overview text.",
-      "PDF-only eligibility, funding and deadlines are not verified by this adapter.",
-      "Residence and institutional affiliation are not nationality eligibility."
-    ],
-    "application_dates": [],
-    "application_closed": false
-  },
-  {
     "id": "49fcde1d5845a98d49cc0061",
     "title": "Erasmus Mundus Design Measures",
     "url": "https://www.frse.org.pl/finansowanie-projektow/erasmus-mundus-design-measures",
@@ -2092,8 +1890,8 @@
     "created_at": "2026-10-14T21:06:36.598Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -2246,8 +2044,8 @@
     "created_at": "2026-10-14T21:06:36.598Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -2423,8 +2221,8 @@
     "created_at": "2026-10-14T21:06:36.598Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -2551,8 +2349,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-10-14T21:06:36.598Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -2619,150 +2417,6 @@
     "application_closed": false
   },
   {
-    "id": "5d53faf9c9dbf7212203d53e",
-    "title": "Organizuj międzynarodowe wydarzenia!",
-    "url": "https://www.frse.org.pl/finansowanie-projektow/organizuj-miedzynarodowe-wydarzenia",
-    "source": "pl-frse",
-    "source_url": "https://www.frse.org.pl/",
-    "published_at": null,
-    "summary": "FRSE; grants. Brak jednoznacznego terminu zgłoszeń. Warunki udziału i szczegóły: oficjalna strona organizatora.",
-    "tags": [],
-    "location": null,
-    "deadline": null,
-    "language": "pl",
-    "category": "grants",
-    "categories": [
-      "grants"
-    ],
-    "kind": "institutional-grant",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "PL",
-    "created_at": "2026-10-10T17:35:54.352Z",
-    "updated_at": "2026-10-14T21:06:36.598Z",
-    "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
-    "status": "expired",
-    "classification": {
-      "method": "publisher-html",
-      "status": "classified",
-      "evidence": [
-        "Fundacja Rozwoju Systemu Edukacji (FRSE), https://www.frse.org.pl/; official Erasmus+, European Solidarity Corps and named FRSE programmes",
-        "https://www.frse.org.pl/finansowanie-projektow/organizuj-miedzynarodowe-wydarzenia"
-      ]
-    },
-    "country": "PL",
-    "details": {
-      "facts": {
-        "eligibility": [
-          "[...] zgodnie z prawem Polski i Ukrainy, których działalność skierowana jest do młodzieży.",
-          "Wnioskodawcami nie mogą być podmioty komercyjne.",
-          "Wymagania i formalności:",
-          "Wkład własny Nie jest wymagany",
-          "Warunek uczestnictwa Młodzież i osoby pracujące z młodzieżą (uczestnicy projektów oraz ich opiekunowie)"
-        ],
-        "funding": [
-          "Strategia Wszystkie projekty dofinansowane w ramach PURWM powinny opierać się na corocznie określanych priorytetach.",
-          "[...] które otrzymasz po zakwalifikowaniu się Program zapewnia pokrycie kosztów dla obydwu grup narodowych.",
-          "Finansujemy koszty podróży na działanie, koszty wyżywienia i zakwaterowania, koszty działań, koszty przygotowania projektu, koszty upowszechniania rezultatów projektów, koszty specjalne związane z udziałem osób z mniejszymi [...]",
-          "Instytucje otrzymują dofinansowanie 100% kosztów projektu."
-        ],
-        "application": [
-          "Zgłoszenie Wnioskodawcami mogą być podmioty zarejestrowane zgodnie z prawem Polski i Ukrainy, których działalność skierowana jest do młodzieży.",
-          "Wnioskodawcami nie mogą być podmioty komercyjne.",
-          "zobacz dokumenty do wnioskowania"
-        ],
-        "duration": [
-          "Czas trwania wyjazdu od 5 do 10 dni"
-        ]
-      },
-      "links": [
-        "https://www.frse.org.pl/finansowanie-projektow",
-        "https://wymianymlodziezy.frse.org.pl/",
-        "https://wymianymlodziezy.frse.org.pl/o-nas/faq",
-        "https://wymianymlodziezy.frse.org.pl/wnioski/purwm-dokumenty",
-        "https://wymianymlodziezy.frse.org.pl/wnioski/purwm-zasady-finansowe",
-        "https://wymianymlodziezy.frse.org.pl/wnioski/purwm-zasady-formalne",
-        "https://wymianymlodziezy.frse.org.pl/wnioski/purwm-zasady-jakosciowe"
-      ],
-      "material_sha256": "3ca69de902fa3ab61b93d06a35d2b8384cbc15ac62db2d3c999e8066c049f199",
-      "fields": [
-        {
-          "label": "Zgłoszenie",
-          "facts": {
-            "eligibility": [
-              "[...] zgodnie z prawem Polski i Ukrainy, których działalność skierowana jest do młodzieży.",
-              "Wnioskodawcami nie mogą być podmioty komercyjne."
-            ],
-            "application": [
-              "Zgłoszenie Wnioskodawcami mogą być podmioty zarejestrowane zgodnie z prawem Polski i Ukrainy, których działalność skierowana jest do młodzieży.",
-              "Wnioskodawcami nie mogą być podmioty komercyjne."
-            ]
-          }
-        },
-        {
-          "label": "Forma czyli jak to przebiega",
-          "facts": {}
-        },
-        {
-          "label": "Czas trwania wyjazdu",
-          "facts": {
-            "duration": [
-              "Czas trwania wyjazdu od 5 do 10 dni"
-            ]
-          }
-        },
-        {
-          "label": "Wkład własny",
-          "facts": {
-            "eligibility": [
-              "Wkład własny Nie jest wymagany"
-            ]
-          }
-        },
-        {
-          "label": "Warunek uczestnictwa",
-          "facts": {
-            "eligibility": [
-              "Warunek uczestnictwa Młodzież i osoby pracujące z młodzieżą (uczestnicy projektów oraz ich opiekunowie)"
-            ]
-          }
-        },
-        {
-          "label": "Strategia",
-          "facts": {
-            "funding": [
-              "Strategia Wszystkie projekty dofinansowane w ramach PURWM powinny opierać się na corocznie określanych priorytetach."
-            ]
-          }
-        },
-        {
-          "label": "Wsparcie finansowe które otrzymasz po zakwalifikowaniu się",
-          "facts": {
-            "funding": [
-              "[...] które otrzymasz po zakwalifikowaniu się Program zapewnia pokrycie kosztów dla obydwu grup narodowych.",
-              "Finansujemy koszty podróży na działanie, koszty wyżywienia i zakwaterowania, koszty działań, koszty przygotowania projektu, koszty upowszechniania rezultatów projektów, koszty specjalne związane z udziałem osób z mniejszymi [...]",
-              "Instytucje otrzymują dofinansowanie 100% kosztów projektu."
-            ]
-          }
-        },
-        {
-          "label": "Czas trwania całego projektu",
-          "facts": {}
-        }
-      ],
-      "supporting": []
-    },
-    "limitations": [
-      "HTML-reported conditions; linked programme rules can supersede overview text.",
-      "PDF-only eligibility, funding and deadlines are not verified by this adapter.",
-      "Residence and institutional affiliation are not nationality eligibility."
-    ],
-    "application_dates": [],
-    "application_closed": true
-  },
-  {
     "id": "62d9e74155d4cab38f203d03",
     "title": "Eliminacje Krajowe WorldSkills / EuroSkills Poland",
     "url": "https://www.frse.org.pl/wydarzenia-i-szkolenia/eliminacje-krajowe-worldskills-euroskills-poland",
@@ -2785,8 +2439,8 @@
     "created_at": "2026-10-14T21:06:36.598Z",
     "updated_at": "2026-10-14T21:06:36.598Z",
     "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -2857,8 +2511,8 @@
     "created_at": "2026-10-14T21:06:36.598Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -3045,8 +2699,8 @@
     "created_at": "2026-10-14T21:06:36.598Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -3238,24 +2892,24 @@
     "source": "pl-frse",
     "source_url": "https://www.frse.org.pl/",
     "published_at": null,
-    "summary": "FRSE; competitions. Termin zgłoszeń: 2027-01-14. Warunki udziału i szczegóły: oficjalna strona organizatora.",
+    "summary": "FRSE. Termin rejestracji: 2027-01-14.",
     "tags": [],
     "location": null,
     "deadline": "2027-01-14",
     "language": "pl",
-    "category": "competitions",
+    "category": "training",
     "categories": [
-      "competitions"
+      "training"
     ],
     "kind": "opportunity",
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "PL",
     "created_at": "2026-12-17T14:38:39.632Z",
-    "updated_at": "2026-12-17T14:38:39.632Z",
+    "updated_at": "2026-12-29T23:26:16.796Z",
     "first_seen_at": "2026-12-17T14:38:39.632Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "open",
     "classification": {
       "method": "publisher-html",
@@ -3307,82 +2961,6 @@
     "application_closed": false
   },
   {
-    "id": "74a48f879c20045cd395222a",
-    "title": "Konferencja: Śródokresowa ewaluacja Zintegrowanej Strategii Umiejętności 2030. Wstępna ocena i rekomendacje OECD",
-    "url": "https://www.frse.org.pl/wydarzenia-i-szkolenia/konferencja-srodokresowa-ewaluacja-zintegrowanej-strategii-umiejetnosci-2030-wstepna-ocena-i-rekom",
-    "source": "pl-frse",
-    "source_url": "https://www.frse.org.pl/",
-    "published_at": null,
-    "summary": "FRSE; training. Brak jednoznacznego terminu zgłoszeń. Warunki udziału i szczegóły: oficjalna strona organizatora.",
-    "tags": [],
-    "location": "Warszawa",
-    "deadline": null,
-    "language": "pl",
-    "category": "training",
-    "categories": [
-      "training"
-    ],
-    "kind": "opportunity",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "PL",
-    "created_at": "2026-12-01T08:18:06.858Z",
-    "updated_at": "2026-12-01T08:18:06.858Z",
-    "first_seen_at": "2026-12-01T08:18:06.858Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
-    "status": "unknown",
-    "classification": {
-      "method": "publisher-html",
-      "status": "classified",
-      "evidence": [
-        "Fundacja Rozwoju Systemu Edukacji (FRSE), https://www.frse.org.pl/; official Erasmus+, European Solidarity Corps and named FRSE programmes",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia/konferencja-srodokresowa-ewaluacja-zintegrowanej-strategii-umiejetnosci-2030-wstepna-ocena-i-rekom"
-      ]
-    },
-    "country": "PL",
-    "details": {
-      "facts": {
-        "eligibility": [
-          "Po zakończeniu procesu rejestracji uczestnicy otrzymają pocztą elektroniczną potwierdzenie udziału w wydarzeniu."
-        ],
-        "application": [
-          "Termin: 8 grudnia 2026 r. (wtorek), godz. 10:00-16:30 Miejsce: Centrum Nauki Kopernik w Warszawie",
-          "Osoby zainteresowane udziałem prosimy o wypełnienie formularza rejestracyjnego:",
-          "Zarejestruj się",
-          "Formularz będzie aktywny do 1 grudnia 2026 r. do godz. 12:00 .",
-          "Po zakończeniu procesu rejestracji uczestnicy otrzymają pocztą elektroniczną potwierdzenie udziału w wydarzeniu.",
-          "W sprawach dotyczących formularza rejestracyjnego:"
-        ]
-      },
-      "links": [
-        "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=m3u22Uq0XUq9gInu3vy3h0YjtXcgglNOkfcT8CacL8RUMlVDVURKMkwzQTZSWk1WUUlEQTFVUElYOC4u",
-        "https://www.frse.org.pl/brepo/panel_repo_files/2026/11/26/sw0gt6/agenda-8-grudnia-2026-r-konferencja-srodokresowa-e.pdf",
-        "https://www.frse.org.pl/fers-lll",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia"
-      ],
-      "material_sha256": "4a2c4cbc89fb1533c70bfb7bb7358a38de9986d5404f619c115125a63bbbc222",
-      "fields": [
-        {
-          "label": "Gdzie?",
-          "facts": {}
-        },
-        {
-          "label": "Kiedy?",
-          "facts": {}
-        }
-      ],
-      "supporting": []
-    },
-    "limitations": [
-      "HTML-reported conditions; linked programme rules can supersede overview text.",
-      "PDF-only eligibility, funding and deadlines are not verified by this adapter.",
-      "Residence and institutional affiliation are not nationality eligibility."
-    ],
-    "application_dates": [],
-    "application_closed": false
-  },
-  {
     "id": "781778461cd5bf87e77dcd33",
     "title": "Współpracuj z innymi na rzecz młodzieży!",
     "url": "https://www.frse.org.pl/finansowanie-projektow/wspolpracuj-z-innymi-na-rzecz-mlodziezy",
@@ -3405,8 +2983,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -3530,8 +3108,8 @@
     "created_at": "2026-12-22T15:19:24.738Z",
     "updated_at": "2026-12-22T15:19:24.738Z",
     "first_seen_at": "2026-12-22T15:19:24.738Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "open",
     "classification": {
       "method": "publisher-html",
@@ -3601,8 +3179,8 @@
     "created_at": "2026-10-14T21:06:36.598Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -3746,8 +3324,8 @@
     "created_at": "2026-10-14T21:06:36.598Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -3902,8 +3480,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-12-08T19:48:16.069Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -4093,8 +3671,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -4208,238 +3786,6 @@
     "application_closed": false
   },
   {
-    "id": "89c56d5757d0f596a685e141",
-    "title": "Wsparcie dla dzieci w trudnej sytuacji – nabór do nowej inicjatywy KE",
-    "url": "https://www.frse.org.pl/aktualnosci/wsparcie-dla-dzieci-w-trudnej-sytuacji-nabor-do-nowej-inicjatywy-ke",
-    "source": "pl-frse",
-    "source_url": "https://www.frse.org.pl/",
-    "published_at": null,
-    "summary": "FRSE; competitions. Termin zgłoszeń: 2027-03-01. Warunki udziału i szczegóły: oficjalna strona organizatora.",
-    "tags": [],
-    "location": null,
-    "deadline": "2027-03-01",
-    "language": "pl",
-    "category": "competitions",
-    "categories": [
-      "competitions"
-    ],
-    "kind": "opportunity",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "PL",
-    "created_at": "2026-12-19T13:36:46.008Z",
-    "updated_at": "2026-12-19T13:36:46.008Z",
-    "first_seen_at": "2026-12-19T13:36:46.008Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
-    "status": "unknown",
-    "classification": {
-      "method": "publisher-html",
-      "status": "classified",
-      "evidence": [
-        "Fundacja Rozwoju Systemu Edukacji (FRSE), https://www.frse.org.pl/; official Erasmus+, European Solidarity Corps and named FRSE programmes",
-        "https://www.frse.org.pl/aktualnosci/wsparcie-dla-dzieci-w-trudnej-sytuacji-nabor-do-nowej-inicjatywy-ke"
-      ]
-    },
-    "country": "PL",
-    "details": {
-      "facts": {
-        "eligibility": [
-          "[...] możliwości udziału w zajęciach sportowych lub kulturalnych przez co najmniej sześć miesięcy oraz z uwzględnieniem różnego typu barier (finansowych, logistycznych, kulturowych), które utrudniają dostęp do takich aktywności."
-        ],
-        "funding": [
-          "Celem inicjatywy jest dofinansowanie innowacyjnych projektów międzynarodowych, które mają za zadanie wspierać dzieci w trudnej sytuacji życiowej, zapewniając im udział w zajęciach sportowych lub kulturalnych.",
-          "Budżet dla naboru to 12 mln euro, a przewidywana wysokość dotacji wyniesie od 200 tys. do 800 tys. euro na projekt.",
-          "W ramach dofinansowanych projektów będzie można zarówno rozwijać i upowszechniać już istniejące rozwiązania, jak i testować zupełnie nowe."
-        ],
-        "application": [
-          "Komisja Europejska ogłosiła zaproszenie do składania wniosków do nowej inicjatywy: Innowacyjne rozwiązania zapewniające dzieciom w trudnej sytuacji życiowej dostęp do sportu i kultury.",
-          "Aplikacje można składać do 1 marca 2027 r.",
-          "[...] ze środków Europejskiego Funduszu Społecznego Plus (EFS+), a wnioski można składać do 1 marca 2027 r. za pośrednictwem portalu eSInnis ."
-        ]
-      },
-      "links": [
-        "https://employment-social-affairs.ec.europa.eu/policies-and-activities/social-protection-social-inclusion/addressing-poverty-and-supporting-social-inclusion/eu-anti-poverty-strategy_en",
-        "https://employment-social-affairs.ec.europa.eu/policies-and-activities/social-protection-social-inclusion/addressing-poverty-and-supporting-social-inclusion/investing-children/european-child-guarantee_en",
-        "https://esinnis.eu/login",
-        "https://socialinnovationplus.eu/call/esf-si-2026-sports-culture-01"
-      ],
-      "material_sha256": "542095677dafe2d8b5473dcd8534ad5473538dfb95b856f42df40fe3ee28b9e6",
-      "fields": [],
-      "supporting": []
-    },
-    "limitations": [
-      "HTML-reported conditions; linked programme rules can supersede overview text.",
-      "PDF-only eligibility, funding and deadlines are not verified by this adapter.",
-      "Residence and institutional affiliation are not nationality eligibility."
-    ],
-    "application_dates": [
-      {
-        "date": "2027-03-01",
-        "evidence": "Aplikacje można składać do 1 marca 2027"
-      },
-      {
-        "date": "2027-03-01",
-        "evidence": "wnioski można składać do 1 marca 2027"
-      }
-    ],
-    "application_closed": false
-  },
-  {
-    "id": "8b2d118c5435b277f448f014",
-    "title": "Koordynuj regionalne działania LLL",
-    "url": "https://www.frse.org.pl/finansowanie-projektow/koordynuj-regionalne-dzialania-lll",
-    "source": "pl-frse",
-    "source_url": "https://www.frse.org.pl/",
-    "published_at": null,
-    "summary": "FRSE; grants. Brak jednoznacznego terminu zgłoszeń. Warunki udziału i szczegóły: oficjalna strona organizatora.",
-    "tags": [],
-    "location": null,
-    "deadline": null,
-    "language": "pl",
-    "category": "grants",
-    "categories": [
-      "grants"
-    ],
-    "kind": "institutional-grant",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "PL",
-    "created_at": "2026-10-14T21:06:36.598Z",
-    "updated_at": "2026-10-14T21:06:36.598Z",
-    "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
-    "status": "expired",
-    "classification": {
-      "method": "publisher-html",
-      "status": "classified",
-      "evidence": [
-        "Fundacja Rozwoju Systemu Edukacji (FRSE), https://www.frse.org.pl/; official Erasmus+, European Solidarity Corps and named FRSE programmes",
-        "https://www.frse.org.pl/finansowanie-projektow/koordynuj-regionalne-dzialania-lll"
-      ]
-    },
-    "country": "PL",
-    "details": {
-      "facts": {
-        "eligibility": [
-          "[...] 31 października 2023 r. został zakończony nabór uzupełniający skierowany do organów wykonawczych województwa wielkopolskiego .",
-          "Wymagania i formalności:",
-          "Wkład własny Nie jest wymagany.",
-          "Warunek uczestnictwa Nabór prowadzony jest w trybie niekonkurencyjnym.",
-          "Instytucjami uprawnionymi do składania wniosków o objęcie wsparciem są wyłącznie organy wykonawcze samorządów województw , tj. zarząd województwa lub inna upoważniona jednostka pomocnicza podlegająca samorządowi województwa (np. [...]",
-          "[...] urząd marszałkowski, wojewódzki urząd pracy, placówka doskonalenia nauczycieli, spółka samorządowa), z zastrzeżeniem, że dla jednego samorządu województwa (dla jednego województwa) dofinansowanie może uzyskać wyłącznie jeden [...]"
-        ],
-        "funding": [
-          "[...] Założenia naboru przewidują wybór maksymalnie 16 projektów do dofinansowania (jeden projekt na każde z województw) zgodnie ze złożonym i zaakceptowanym wnioskiem o objęcie wsparciem, określającym zakres, warunki i budżet [...]",
-          "[...] że dla jednego samorządu województwa (dla jednego województwa) dofinansowanie może uzyskać wyłącznie jeden projekt.",
-          "[...] finansowe które otrzymasz po zakwalifikowaniu się Maksymalna kwota dofinansowania jednego projektu wynosi 21 500 000 zł .",
-          "[...] Maksymalna kwota dofinansowania jednego projektu wynosi 21 500 000 zł .",
-          "Ogólna pula środków przeznaczona na dofinansowanie projektów wynosi 344 000 000 zł."
-        ],
-        "application": [
-          "Zgłoszenie 31 października 2023 r. został zakończony nabór uzupełniający skierowany do organów wykonawczych województwa wielkopolskiego .",
-          "Szczegółowe informacje dotyczące naboru – regulamin naboru wniosków i załączniki do regulaminu – znajdują się na stronie: www.frse.org.pl/kpo-lll .",
-          "[...] projekt na każde z województw) zgodnie ze złożonym i zaakceptowanym wnioskiem o objęcie wsparciem, określającym zakres, warunki i budżet realizacji projektu.",
-          "Instytucjami uprawnionymi do składania wniosków o objęcie wsparciem są wyłącznie organy wykonawcze samorządów województw , tj. zarząd województwa lub inna upoważniona jednostka pomocnicza podlegająca samorządowi województwa (np. [...]",
-          "Wnioskowanie"
-        ],
-        "requirements": [
-          "Forma czyli jak to przebiega Założenia naboru przewidują wybór maksymalnie 16 projektów do dofinansowania (jeden projekt na każde z województw) zgodnie ze złożonym i zaakceptowanym wnioskiem o objęcie wsparciem, określającym [...]",
-          "Wsparcie finansowe które otrzymasz po zakwalifikowaniu się Maksymalna kwota dofinansowania jednego projektu wynosi 21 500 000 zł ."
-        ]
-      },
-      "links": [
-        "https://www.frse.org.pl/finansowanie-projektow",
-        "https://www.frse.org.pl/kpo-lll",
-        "https://www.frse.org.pl/kpo-lll-kontakt",
-        "https://www.frse.org.pl/kpo-lll-wnioskowanie"
-      ],
-      "material_sha256": "985cbb56a1227ea61a97a3acd7e31ec3180323f73ef08cdfbe70e211feb59ae1",
-      "fields": [
-        {
-          "label": "Zgłoszenie",
-          "facts": {
-            "eligibility": [
-              "[...] 31 października 2023 r. został zakończony nabór uzupełniający skierowany do organów wykonawczych województwa wielkopolskiego ."
-            ],
-            "application": [
-              "Zgłoszenie 31 października 2023 r. został zakończony nabór uzupełniający skierowany do organów wykonawczych województwa wielkopolskiego .",
-              "Szczegółowe informacje dotyczące naboru – regulamin naboru wniosków i załączniki do regulaminu – znajdują się na stronie: www.frse.org.pl/kpo-lll ."
-            ]
-          }
-        },
-        {
-          "label": "Twój profit czyli co zyskasz",
-          "facts": {}
-        },
-        {
-          "label": "Forma czyli jak to przebiega",
-          "facts": {
-            "funding": [
-              "[...] Założenia naboru przewidują wybór maksymalnie 16 projektów do dofinansowania (jeden projekt na każde z województw) zgodnie ze złożonym i zaakceptowanym wnioskiem o objęcie wsparciem, określającym zakres, warunki i budżet [...]"
-            ],
-            "application": [
-              "[...] projekt na każde z województw) zgodnie ze złożonym i zaakceptowanym wnioskiem o objęcie wsparciem, określającym zakres, warunki i budżet realizacji projektu."
-            ],
-            "requirements": [
-              "Forma czyli jak to przebiega Założenia naboru przewidują wybór maksymalnie 16 projektów do dofinansowania (jeden projekt na każde z województw) zgodnie ze złożonym i zaakceptowanym wnioskiem o objęcie wsparciem, określającym [...]"
-            ]
-          }
-        },
-        {
-          "label": "Wkład własny",
-          "facts": {
-            "eligibility": [
-              "Wkład własny Nie jest wymagany."
-            ]
-          }
-        },
-        {
-          "label": "Warunek uczestnictwa",
-          "facts": {
-            "eligibility": [
-              "Warunek uczestnictwa Nabór prowadzony jest w trybie niekonkurencyjnym.",
-              "Instytucjami uprawnionymi do składania wniosków o objęcie wsparciem są wyłącznie organy wykonawcze samorządów województw , tj. zarząd województwa lub inna upoważniona jednostka pomocnicza podlegająca samorządowi województwa (np. [...]",
-              "[...] urząd marszałkowski, wojewódzki urząd pracy, placówka doskonalenia nauczycieli, spółka samorządowa), z zastrzeżeniem, że dla jednego samorządu województwa (dla jednego województwa) dofinansowanie może uzyskać wyłącznie jeden [...]"
-            ],
-            "funding": [
-              "[...] że dla jednego samorządu województwa (dla jednego województwa) dofinansowanie może uzyskać wyłącznie jeden projekt."
-            ],
-            "application": [
-              "Instytucjami uprawnionymi do składania wniosków o objęcie wsparciem są wyłącznie organy wykonawcze samorządów województw , tj. zarząd województwa lub inna upoważniona jednostka pomocnicza podlegająca samorządowi województwa (np. [...]"
-            ]
-          }
-        },
-        {
-          "label": "Wsparcie finansowe które otrzymasz po zakwalifikowaniu się",
-          "facts": {
-            "funding": [
-              "[...] finansowe które otrzymasz po zakwalifikowaniu się Maksymalna kwota dofinansowania jednego projektu wynosi 21 500 000 zł .",
-              "[...] Maksymalna kwota dofinansowania jednego projektu wynosi 21 500 000 zł .",
-              "Ogólna pula środków przeznaczona na dofinansowanie projektów wynosi 344 000 000 zł."
-            ],
-            "requirements": [
-              "Wsparcie finansowe które otrzymasz po zakwalifikowaniu się Maksymalna kwota dofinansowania jednego projektu wynosi 21 500 000 zł ."
-            ]
-          }
-        },
-        {
-          "label": "Czas trwania całego projektu",
-          "facts": {}
-        }
-      ],
-      "supporting": []
-    },
-    "limitations": [
-      "HTML-reported conditions; linked programme rules can supersede overview text.",
-      "PDF-only eligibility, funding and deadlines are not verified by this adapter.",
-      "Residence and institutional affiliation are not nationality eligibility."
-    ],
-    "application_dates": [],
-    "application_closed": true
-  },
-  {
     "id": "8b34b093a29b875caf7e421f",
     "title": "Rozwój instytucji kształcenia zawodowego",
     "url": "https://www.frse.org.pl/finansowanie-projektow/rozwoj-instytucji-ksztalcenia-zawodowego",
@@ -4462,8 +3808,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -4573,24 +3919,24 @@
     "source": "pl-frse",
     "source_url": "https://www.frse.org.pl/",
     "published_at": null,
-    "summary": "FRSE; competitions. Brak jednoznacznego terminu zgłoszeń. Warunki udziału i szczegóły: oficjalna strona organizatora.",
+    "summary": "FRSE. Termin rejestracji: 2027-01-07.",
     "tags": [],
     "location": null,
-    "deadline": null,
+    "deadline": "2027-01-07",
     "language": "pl",
-    "category": "competitions",
+    "category": "training",
     "categories": [
-      "competitions"
+      "training"
     ],
     "kind": "opportunity",
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "PL",
     "created_at": "2026-12-04T16:26:29.604Z",
-    "updated_at": "2026-12-04T16:26:29.604Z",
+    "updated_at": "2026-12-29T23:26:16.796Z",
     "first_seen_at": "2026-12-04T16:26:29.604Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -4647,10 +3993,6 @@
       {
         "date": "2027-01-07",
         "evidence": "Rejestracja na spotkanie będzie otwarta do 7 stycznia 2027"
-      },
-      {
-        "date": "2027-01-12",
-        "evidence": "zgłoszenia rezygnacji do dnia 12 stycznia 2027"
       }
     ],
     "application_closed": false
@@ -4678,8 +4020,8 @@
     "created_at": "2026-10-14T21:06:36.598Z",
     "updated_at": "2026-10-14T21:06:36.598Z",
     "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -4751,8 +4093,8 @@
     "created_at": "2026-10-14T21:06:36.598Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -4907,8 +4249,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -5057,24 +4399,24 @@
     "source": "pl-frse",
     "source_url": "https://www.frse.org.pl/",
     "published_at": null,
-    "summary": "FRSE; competitions. Brak jednoznacznego terminu zgłoszeń. Warunki udziału i szczegóły: oficjalna strona organizatora.",
+    "summary": "FRSE. Termin rejestracji: 2027-01-31.",
     "tags": [],
     "location": null,
-    "deadline": null,
+    "deadline": "2027-01-31",
     "language": "pl",
-    "category": "competitions",
+    "category": "training",
     "categories": [
-      "competitions"
+      "training"
     ],
     "kind": "opportunity",
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "PL",
     "created_at": "2026-12-16T18:24:20.902Z",
-    "updated_at": "2026-12-16T18:24:20.902Z",
+    "updated_at": "2026-12-29T23:26:16.796Z",
     "first_seen_at": "2026-12-16T18:24:20.902Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -5155,8 +4497,8 @@
     "created_at": "2026-12-08T19:48:16.069Z",
     "updated_at": "2026-12-08T19:48:16.069Z",
     "first_seen_at": "2026-12-08T19:48:16.069Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "open",
     "classification": {
       "method": "publisher-html",
@@ -5240,8 +4582,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -5358,8 +4700,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-10-14T21:06:36.598Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -5429,8 +4771,8 @@
     "created_at": "2026-10-14T21:06:36.598Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -5565,7 +4907,7 @@
     "source": "pl-frse",
     "source_url": "https://www.frse.org.pl/",
     "published_at": null,
-    "summary": "FRSE; training. Brak jednoznacznego terminu zgłoszeń. Warunki udziału i szczegóły: oficjalna strona organizatora.",
+    "summary": "FRSE. Szczegóły udziału na stronie organizatora.",
     "tags": [],
     "location": "Lublin",
     "deadline": null,
@@ -5579,10 +4921,10 @@
     "eligible_countries": [],
     "publisher_country": "PL",
     "created_at": "2026-12-01T08:18:06.858Z",
-    "updated_at": "2026-12-01T08:18:06.858Z",
+    "updated_at": "2026-12-29T23:26:16.796Z",
     "first_seen_at": "2026-12-01T08:18:06.858Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -5632,6 +4974,74 @@
     "application_closed": false
   },
   {
+    "id": "bad10ec9cc4146ab6bfccfd0",
+    "title": "Targi Study in Europe w Kanadzie – rejestracja dla uczelni otwarta",
+    "url": "https://www.frse.org.pl/aktualnosci/targi-study-in-europe-w-kanadzie-rejestracja-dla-uczelni-otwarta",
+    "source": "pl-frse",
+    "source_url": "https://www.frse.org.pl/",
+    "published_at": null,
+    "summary": "FRSE. Szczegóły udziału na stronie organizatora.",
+    "tags": [],
+    "location": null,
+    "deadline": null,
+    "language": "pl",
+    "category": "other",
+    "categories": [
+      "other"
+    ],
+    "kind": "opportunity",
+    "host_countries": [],
+    "eligible_countries": [],
+    "publisher_country": "PL",
+    "created_at": "2026-12-29T23:26:16.796Z",
+    "updated_at": "2026-12-29T23:26:16.796Z",
+    "first_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
+    "status": "open",
+    "classification": {
+      "method": "publisher-html",
+      "status": "unknown",
+      "evidence": [
+        "Fundacja Rozwoju Systemu Edukacji (FRSE), https://www.frse.org.pl/; official Erasmus+, European Solidarity Corps and named FRSE programmes",
+        "https://www.frse.org.pl/aktualnosci/targi-study-in-europe-w-kanadzie-rejestracja-dla-uczelni-otwarta"
+      ]
+    },
+    "country": "PL",
+    "details": {
+      "facts": {
+        "eligibility": [
+          "Ma ona za zadanie prezentować studentom z całego świata ofertę europejskiego szkolnictwa wyższego, dostarczać informacji na temat organizacji studiów i badań naukowych, a także pomagać europejskim instytucjom szkolnictwa wyższego [...]",
+          "Uczelnie uczestniczące w targach (7 lutego 2027 r.) mogą również wziąć udział w wydarzeniu Study in Europe Institutional Event (kolejny dzień – 8 lutego 2027 r.)."
+        ],
+        "application": [
+          "Targi Study in Europe w Kanadzie – rejestracja dla uczelni otwarta",
+          "Rejestracja dla wystawców już trwa!",
+          "Termin: 7-8 lutego 2027 r.",
+          "Organizatorzy uruchomili rejestrację dla zainteresowanych wystawców:",
+          "Zarejestruj się jako wystawca Study in Europe Fair Canada 2027 (7 lutego 2027 r.)",
+          "Zarejestruj się na Institutional Event (8 lutego 2027 r.)"
+        ]
+      },
+      "links": [
+        "https://education.ec.europa.eu/study-in-europe",
+        "https://fpp.world/new/private-events?event=study-in-europe-toronto-canada",
+        "https://studyineuropefairs.eu/exhibitions/exhibitordetail/44",
+        "https://www.frse.org.pl/aktualnosci/study-in-europe-zaprasza-na-kolejne-wydarzenia"
+      ],
+      "material_sha256": "fd3f71328ab67048f0912d62116b84dae58866cf85beebc6116d7c585fec0f1a",
+      "fields": [],
+      "supporting": []
+    },
+    "limitations": [
+      "HTML-reported conditions; linked programme rules can supersede overview text.",
+      "PDF-only eligibility, funding and deadlines are not verified by this adapter.",
+      "Residence and institutional affiliation are not nationality eligibility."
+    ],
+    "application_dates": [],
+    "application_closed": false
+  },
+  {
     "id": "bd11ee4d988e2414d78f4f6e",
     "title": "Stwórz branżowe centrum umiejętności",
     "url": "https://www.frse.org.pl/finansowanie-projektow/stworz-branzowe-centrum-umiejetnosci",
@@ -5654,8 +5064,8 @@
     "created_at": "2026-10-14T21:06:36.598Z",
     "updated_at": "2026-10-14T21:06:36.598Z",
     "first_seen_at": "2026-10-14T21:06:36.598Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -5767,88 +5177,6 @@
     "application_closed": false
   },
   {
-    "id": "c8f0b7e7db016e3caed2a730",
-    "title": "eTwinning: Sieciowanie w Erasmus+ InnHUB Lublin",
-    "url": "https://www.frse.org.pl/wydarzenia-i-szkolenia/etwinning-sieciowanie-w-erasmus-innhub-lublin",
-    "source": "pl-frse",
-    "source_url": "https://www.frse.org.pl/",
-    "published_at": null,
-    "summary": "FRSE; training. Brak jednoznacznego terminu zgłoszeń. Warunki udziału i szczegóły: oficjalna strona organizatora.",
-    "tags": [],
-    "location": "Lublin",
-    "deadline": null,
-    "language": "pl",
-    "category": "training",
-    "categories": [
-      "training"
-    ],
-    "kind": "opportunity",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "PL",
-    "created_at": "2026-12-01T08:18:06.858Z",
-    "updated_at": "2026-12-01T08:18:06.858Z",
-    "first_seen_at": "2026-12-01T08:18:06.858Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
-    "status": "unknown",
-    "classification": {
-      "method": "publisher-html",
-      "status": "classified",
-      "evidence": [
-        "Fundacja Rozwoju Systemu Edukacji (FRSE), https://www.frse.org.pl/; official Erasmus+, European Solidarity Corps and named FRSE programmes",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia/etwinning-sieciowanie-w-erasmus-innhub-lublin"
-      ]
-    },
-    "country": "PL",
-    "details": {
-      "facts": {
-        "eligibility": [
-          "Spotkanie adresujemy do dyrekcji, nauczycieli oraz kadry wspierającej przedszkoli w województwie lubelskim .",
-          "Program umożliwia nauczycielom i uczniom wspólną naukę oraz realizację kreatywnych projektów.",
-          "Minimum formalności: w przeciwieństwie do tradycyjnych wymian eTwinning nie wymaga skomplikowanych wniosków finansowych – liczy się pasja i idea współpracy.",
-          "Elastyczność: to nauczyciel decyduje o temacie, czasie trwania i narzędziach projektu – bez sztywnych ram programowych."
-        ],
-        "funding": [
-          "zdobycia informacji nt. bezpłatnego doskonalenia zawodowego w ramach eTwinning",
-          "Wydarzenie jest bezpłatne, liczba miejsc ograniczona.",
-          "Bezpłatny rozwój: dostęp do darmowych szkoleń, kursów online i ogromnej bazy inspiracji dla pedagogów."
-        ],
-        "application": [
-          "Termin: 7 grudnia 2026 r. (poniedziałek), godz. 8:30-12:00 Miejsce: Lublin, ul.",
-          "Aby wziąć udział, należy wypełnić formularz zgłoszeniowy :",
-          "Zarejestruj się",
-          "[...] do tradycyjnych wymian eTwinning nie wymaga skomplikowanych wniosków finansowych – liczy się pasja i idea współpracy."
-        ]
-      },
-      "links": [
-        "https://etwinning.pl/",
-        "https://przedszkolattelublin.webankieta.pl/",
-        "https://www.frse.org.pl/brepo/panel_repo_files/2026/11/26/gfsuqz/przedszkolatte-agenda.pdf",
-        "https://www.frse.org.pl/wydarzenia-i-szkolenia"
-      ],
-      "material_sha256": "8eb18e7f72edd789945618a241b4041503c5aab5cf7f2992b0cd4fa4b1b36e33",
-      "fields": [
-        {
-          "label": "Gdzie?",
-          "facts": {}
-        },
-        {
-          "label": "Kiedy?",
-          "facts": {}
-        }
-      ],
-      "supporting": []
-    },
-    "limitations": [
-      "HTML-reported conditions; linked programme rules can supersede overview text.",
-      "PDF-only eligibility, funding and deadlines are not verified by this adapter.",
-      "Residence and institutional affiliation are not nationality eligibility."
-    ],
-    "application_dates": [],
-    "application_closed": false
-  },
-  {
     "id": "c9dcdf830cfdd9a960d26a70",
     "title": "Zostań wolontariuszem – bądź solidarny!",
     "url": "https://www.frse.org.pl/finansowanie-projektow/zostan-wolontariuszem-badz-solidarny",
@@ -5871,8 +5199,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -6022,8 +5350,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-10-14T21:06:36.598Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -6082,24 +5410,24 @@
     "source": "pl-frse",
     "source_url": "https://www.frse.org.pl/",
     "published_at": null,
-    "summary": "FRSE; competitions. Termin zgłoszeń: 2027-03-04. Warunki udziału i szczegóły: oficjalna strona organizatora.",
+    "summary": "FRSE; grants. Termin zgłoszeń: 2027-03-04. Warunki udziału i szczegóły: oficjalna strona organizatora.",
     "tags": [],
     "location": null,
     "deadline": "2027-03-04",
     "language": "pl",
-    "category": "competitions",
+    "category": "grants",
     "categories": [
-      "competitions"
+      "grants"
     ],
     "kind": "opportunity",
     "host_countries": [],
     "eligible_countries": [],
     "publisher_country": "PL",
     "created_at": "2026-12-07T21:01:46.198Z",
-    "updated_at": "2026-12-07T21:01:46.198Z",
+    "updated_at": "2026-12-29T23:26:16.796Z",
     "first_seen_at": "2026-12-07T21:01:46.198Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -6176,8 +5504,8 @@
     "created_at": "2026-12-22T15:19:24.738Z",
     "updated_at": "2026-12-22T15:19:24.738Z",
     "first_seen_at": "2026-12-22T15:19:24.738Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "open",
     "classification": {
       "method": "publisher-html",
@@ -6267,8 +5595,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-12-01T08:18:06.858Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "open",
     "classification": {
       "method": "publisher-html",
@@ -6371,8 +5699,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-11-28T16:24:56.661Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -6501,96 +5829,6 @@
     "application_closed": false
   },
   {
-    "id": "f219bba7a0d4e4b08ec2c69d",
-    "title": "Erasmus+ 2027: przewodnik po programie, informacje o naborach, kluczowe terminy",
-    "url": "https://www.frse.org.pl/aktualnosci/erasmus-2027-przewodnik-po-programie-informacje-o-naborach-kluczowe-terminy",
-    "source": "pl-frse",
-    "source_url": "https://www.frse.org.pl/",
-    "published_at": null,
-    "summary": "FRSE; competitions. Brak jednoznacznego terminu zgłoszeń. Warunki udziału i szczegóły: oficjalna strona organizatora.",
-    "tags": [],
-    "location": null,
-    "deadline": null,
-    "language": "pl",
-    "category": "competitions",
-    "categories": [
-      "competitions"
-    ],
-    "kind": "opportunity",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "PL",
-    "created_at": "2026-11-18T16:43:09.254Z",
-    "updated_at": "2026-11-18T16:43:09.254Z",
-    "first_seen_at": "2026-11-18T16:43:09.254Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
-    "status": "unknown",
-    "classification": {
-      "method": "publisher-html",
-      "status": "classified",
-      "evidence": [
-        "Fundacja Rozwoju Systemu Edukacji (FRSE), https://www.frse.org.pl/; official Erasmus+, European Solidarity Corps and named FRSE programmes",
-        "https://www.frse.org.pl/aktualnosci/erasmus-2027-przewodnik-po-programie-informacje-o-naborach-kluczowe-terminy"
-      ]
-    },
-    "country": "PL",
-    "details": {
-      "facts": {
-        "eligibility": [
-          "[...] że w 2027 r. z mobilności edukacyjnej skorzysta około 1,6 mln uczestników, a wsparcie obejmie ponad 120 tys. organizacji zaangażowanych w projekty Erasmus+, takich jak instytucje szkolnictwa wyższego, szkoły, centra [...]",
-          "23 lutego 2027 r., godz. 17:00 Akcja 2, Akademie nauczycielskie Erasmus+",
-          "[...] transformacja cyfrowa, środowisko i walka ze zmianą klimatu oraz uczestnictwo w życiu demokratycznym, wspólne wartości i aktywność obywatelska.",
-          "[...] 2026) skupią się na podnoszeniu jakości uczenia się i nauczania co najmniej jednej z umiejętności podstawowych: czytania i pisania, matematyki, nauk przyrodniczych, umiejętności cyfrowych lub obywatelskich.",
-          "[...] o dofinansowanie projektów m.in. w ramach odświeżonych Akademii nauczycielskich Erasmus+ i Centrów doskonałości zawodowej."
-        ],
-        "funding": [
-          "[...] przeznaczony na niniejsze zaproszenie szacuje się na ponad 5,3 mld euro .",
-          "Oprócz tego można się starać o dofinansowanie projektów m.in. w ramach odświeżonych Akademii nauczycielskich Erasmus+ i Centrów doskonałości zawodowej."
-        ],
-        "application": [
-          "[...] 2027: przewodnik po programie, informacje o naborach, kluczowe terminy",
-          "[...] po programie Erasmus+ na rok 2027 wraz z zaproszeniem do składania wniosków.",
-          "[...] do zapoznania się z tymi dokumentami, a zwłaszcza – z zasadami i terminami naborów!",
-          "Poniżej prezentujemy zaproszenie do składania wniosków na rok 2027, które dotyczy wszystkich akcji programu Erasmus+, w tym działań „Jean Monnet”:",
-          "Zaproszenie do składania wniosków w 2027 r.",
-          "Terminy naborów 2027",
-          "Zgodnie z dokumentem dla konkursu 2027 obowiązują następujące terminy naborów:",
-          "[...] Edukacja dorosłych oraz Młodzież – z wyjątkiem partnerstw, o które wnioskują europejskie organizacje pozarządowe Akcja 2, Partnerstwa na małą skalę w sektorach Edukacja szkolna, Kształcenie i szkolenia zawodowe, Edukacja [...]",
-          "[...] i szkolenia zawodowe, Edukacja dorosłych oraz Młodzież, o które wnioskują europejskie organizacje pozarządowe Akcja 2, Partnerstwa współpracy w sektorze Sport Akcja 2, Partnerstwa na małą skalę w sektorze Sport Akcja 2, [...]",
-          "[...] programie zawiera także opisy celów akcji i działań, informacje dla wnioskodawców (w tym jak złożyć wniosek i jakie są kryteria naboru) oraz definicje kluczowych pojęć i powszechnie stosowanych terminów związanych z programem.",
-          "[...] zapoznania się z dokumentami i życzymy powodzenia w przygotowywaniu wniosków!",
-          ".pdf Zaproszenie do składania wniosków na 2027 r. wersja polska, 18 listopada 2026 r."
-        ],
-        "requirements": [
-          "Format ten toruje drogę Europejskim sojuszom szkół, które Komisja Europejska zaproponowała jako nowe działanie w perspektywie 2028-2034.",
-          "Więcej: Informacja prasowa Komisji Europejskiej (język angielski, 18 listopada 2026 r.)",
-          "Wszystkie 24 wersje językowe przewodnika znajdują się na stronie Komisji Europejskiej: Erasmus+ Programme Guide 2027 ."
-        ]
-      },
-      "links": [
-        "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2494",
-        "https://erasmus-plus.ec.europa.eu/resources-and-tools/documents-and-guidelines/erasmus-programme-guide-2027",
-        "https://erasmusplus.org.pl/",
-        "https://erasmusplus.org.pl/wielka-brytania-szwajcaria",
-        "https://www.frse.org.pl/brepo/panel_repo_files/2026/11/18/6440be/oj-c-202606148-pl-txt.pdf",
-        "https://www.frse.org.pl/brepo/panel_repo_files/2026/11/18/97dnac/programme-guide-erasmus-27-en.pdf",
-        "https://www.frse.org.pl/brepo/panel_repo_files/2026/11/18/ds63be/programme-guide-erasmus-27-pl.pdf",
-        "https://www.frse.org.pl/brepo/panel_repo_files/2026/11/18/oxk84e/oj-c-202606148-en-txt.pdf"
-      ],
-      "material_sha256": "6a5c0c78a1167430c9e25b6a3d892810beecd61d3058c3d4856d38cff6530946",
-      "fields": [],
-      "supporting": []
-    },
-    "limitations": [
-      "HTML-reported conditions; linked programme rules can supersede overview text.",
-      "PDF-only eligibility, funding and deadlines are not verified by this adapter.",
-      "Residence and institutional affiliation are not nationality eligibility."
-    ],
-    "application_dates": [],
-    "application_closed": false
-  },
-  {
     "id": "fa587787d8a9e41d21e15c00",
     "title": "Webinaria eTwinning",
     "url": "https://www.frse.org.pl/wydarzenia-i-szkolenia/webinaria-etwinning",
@@ -6613,8 +5851,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-10-14T21:06:36.598Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -6699,8 +5937,8 @@
     "created_at": "2026-10-10T17:35:54.352Z",
     "updated_at": "2026-10-14T21:06:36.598Z",
     "first_seen_at": "2026-10-10T17:35:54.352Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-html",
@@ -6766,8 +6004,8 @@
     "created_at": "2026-10-14T08:22:34.804Z",
     "updated_at": "2026-10-14T21:06:36.598Z",
     "first_seen_at": "2026-10-14T08:22:34.804Z",
-    "last_seen_at": "2026-12-27T14:48:54.767Z",
-    "last_checked_at": "2026-12-27T15:21:05.221Z",
+    "last_seen_at": "2026-12-29T23:26:16.796Z",
+    "last_checked_at": "2026-12-30T03:09:46.620Z",
     "status": "open",
     "classification": {
       "method": "publisher-html",
