@@ -7,22 +7,22 @@
   "publisher_country": "SA",
   "publisher_type": "university",
   "attribution": "King Abdullah University of Science and Technology",
-  "state": "success",
-  "status": "success",
-  "last_attempt_at": "2026-12-29T21:23:26.316195Z",
-  "last_checked_at": "2026-12-29T21:51:18.600403Z",
+  "state": "failed",
+  "status": "fail",
+  "last_attempt_at": "2026-12-30T20:49:41.203588Z",
+  "last_checked_at": "2026-12-30T21:17:13.389784Z",
   "last_success_at": "2026-12-29T21:23:26.316195Z",
   "record_count": 125,
-  "message": "Read one grid and 125 project pages, excluded 0, formatted 125",
+  "message": "collection: Unresolved coverage: /internship/search/project/integrated-silicon-photonics-",
   "timing": {
-    "retry_at": 1798581090.7931077,
+    "retry_at": 1798665445.583345,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798579453.1102848,
+    "inventory_at": 1798663826.9159877,
     "quota_interval": null,
     "quota_until": 0
   },
-  "failure_stage": null,
-  "error": null
+  "failure_stage": "collection",
+  "error": "collection: Unresolved coverage: /internship/search/project/integrated-silicon-photonics-"
 }
