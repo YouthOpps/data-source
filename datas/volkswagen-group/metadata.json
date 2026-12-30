@@ -11,11 +11,11 @@
   "attribution": "Volkswagen AG — original factual summaries and direct official individual opportunity links.",
   "state": "success",
   "status": "success",
-  "last_attempt_at": "2026-12-30T05:59:56.453Z",
-  "last_success_at": "2026-12-30T06:36:51.419Z",
-  "last_checked_at": "2026-12-30T06:36:51.419Z",
+  "last_attempt_at": "2026-12-30T07:47:53.413Z",
+  "last_success_at": "2026-12-30T08:24:35.843Z",
+  "last_checked_at": "2026-12-30T08:24:35.843Z",
   "record_count": 139,
   "message": "Refresh retained 139 records",
   "error": null,
-  "retry_at": 1798612640.6846306
+  "retry_at": 1798619105.2128227
 }
