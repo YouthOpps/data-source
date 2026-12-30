@@ -7,18 +7,18 @@
   "attribution": "Ford official student and early-career job listings",
   "status": "success",
   "state": "success",
-  "last_attempt_at": "2026-12-29T18:51:54.204Z",
-  "last_success_at": "2026-12-29T18:51:54.204Z",
-  "last_checked_at": "2026-12-29T18:51:54.204Z",
+  "last_attempt_at": "2026-12-30T01:06:29.469Z",
+  "last_success_at": "2026-12-30T01:06:29.469Z",
+  "last_checked_at": "2026-12-30T01:06:29.469Z",
   "record_count": 1,
   "message": "Complete Ford search",
   "error": null,
   "timing": {
-    "retry_at": 1798570325.9962037,
+    "retry_at": 1798592801.282581,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798570343.7962036,
+    "inventory_at": 1798592819.082581,
     "quota_interval": null,
     "quota_until": 0
   }
