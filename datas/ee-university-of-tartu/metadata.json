@@ -9,19 +9,20 @@
   "attribution": "University of Tartu",
   "state": "success",
   "status": "success",
-  "last_attempt_at": "2026-12-30T19:26:47.341Z",
-  "last_success_at": "2026-12-30T19:26:47.341Z",
-  "last_checked_at": "2026-12-30T19:26:47.341Z",
+  "last_attempt_at": "2026-12-31T19:47:22.262Z",
+  "last_success_at": "2026-12-31T19:47:22.262Z",
+  "last_checked_at": "2026-12-31T19:47:22.262Z",
   "message": "Collected 24 mobility opportunities",
   "timing": {
-    "retry_at": 1798658817.0055077,
+    "retry_at": 1798746451.8505378,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798658749.7880695,
+    "inventory_at": 1798746384.2347538,
     "quota_interval": null,
     "quota_until": 0
   },
   "record_count": 24,
-  "error": null
+  "error": null,
+  "partial": false
 }
