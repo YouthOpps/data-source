@@ -8,13 +8,13 @@
   "publisher_country": "HR",
   "publisher_type": "university",
   "attribution": "Sveučilište u Zagrebu https://www.unizg.hr/ and the named programme administrators",
-  "last_attempt_at": "2026-12-31T13:11:57.441Z",
+  "last_attempt_at": "2026-12-31T18:10:51.827Z",
   "timing": {
-    "retry_at": 1798740638.7728071,
+    "retry_at": 1798758564.8090713,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798726365.236024,
+    "inventory_at": 1798743982.7774475,
     "quota_interval": null,
     "quota_until": 0
   },
@@ -22,8 +22,8 @@
   "status": "fail",
   "last_success_at": "2026-12-28T15:53:25.203Z",
   "last_checked_at": "2026-12-28T20:52:49.014Z",
-  "record_count": 346,
-  "message": "documents: Publisher requests deferred until 2026-12-31T18:10:38.772807+00:00",
-  "resume": "https://www.unizg.hr/nc/vijest/article/produzetak-natjecaji-za-stipendije-za-studentsku-razmjenu-u-ak-god-20172018-5-dio/",
+  "record_count": 333,
+  "message": "documents: Publisher requests deferred until 2026-12-31T23:09:24.809071+00:00",
+  "resume": "https://www.unizg.hr/nc/vijest/article/minato-international-summer-school-on-micro-and-nano-fabrication-toulouse-francuska/",
   "partial": true
 }
