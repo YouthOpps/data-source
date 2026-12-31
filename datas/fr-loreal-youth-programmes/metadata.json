@@ -8,21 +8,22 @@
   "publisher_type": "company",
   "attribution": "L’Oréal youth programme overviews",
   "status": "success",
-  "last_attempt_at": "2026-12-30T21:41:29.993757Z",
-  "last_success_at": "2026-12-30T21:41:29.993757Z",
-  "last_checked_at": "2026-12-30T21:43:14.897638Z",
+  "last_attempt_at": "2026-12-31T21:35:16.079693Z",
+  "last_success_at": "2026-12-31T21:35:16.079693Z",
+  "last_checked_at": "2026-12-31T21:37:00.260794Z",
   "record_count": 2,
   "message": "Collected 2 official programme overviews",
   "failure_stage": null,
   "error": null,
   "state": "success",
   "timing": {
-    "retry_at": 1798667007.097428,
+    "retry_at": 1798753032.4605453,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798666994.897428,
+    "inventory_at": 1798753020.2605453,
     "quota_interval": null,
     "quota_until": 0
-  }
+  },
+  "partial": false
 }
