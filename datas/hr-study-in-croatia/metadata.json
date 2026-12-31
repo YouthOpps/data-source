@@ -10,11 +10,12 @@
   "attribution": "Study in Croatia — Agency for Mobility and EU Programmes and the named programme administrators",
   "status": "success",
   "state": "success",
-  "last_attempt_at": "2026-12-30T22:29:32.674Z",
-  "last_success_at": "2026-12-30T22:40:44.112Z",
-  "last_checked_at": "2026-12-30T22:40:44.112Z",
+  "last_attempt_at": "2026-12-31T22:14:53.660Z",
+  "last_success_at": "2026-12-31T22:25:53.845Z",
+  "last_checked_at": "2026-12-31T22:25:53.845Z",
   "record_count": 10,
   "message": "Refresh published 10 records",
   "error": null,
-  "retry_at": 1798670473.3382614
+  "retry_at": 1798755983.2832615,
+  "partial": false
 }
