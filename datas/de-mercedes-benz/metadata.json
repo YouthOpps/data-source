@@ -10,14 +10,15 @@
   "attribution": "Mercedes-Benz official public job portal; original factual summaries and direct links",
   "state": "success",
   "status": "success",
-  "last_attempt_at": "2026-12-31T00:42:51.333Z",
-  "last_success_at": "2026-12-31T00:42:51.333Z",
-  "last_checked_at": "2026-12-31T01:00:40.604Z",
-  "record_count": 497,
+  "last_attempt_at": "2026-12-31T13:42:06.292Z",
+  "last_success_at": "2026-12-31T13:42:06.292Z",
+  "last_checked_at": "2026-12-31T14:01:14.401Z",
+  "record_count": 498,
   "message": "Mercedes-Benz vacancy inventory refreshed",
   "error": null,
-  "retry_at": 1798678869.6756024,
+  "retry_at": 1798725703.2498415,
   "rate_limit_strikes": 0,
   "interval": 12.2,
-  "page_interval": 30
+  "page_interval": 30,
+  "partial": false
 }
