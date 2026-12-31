@@ -8,16 +8,24 @@
   "publisher_country": null,
   "attribution": "Opportunities for Youth",
   "inventory_scope": "complete-public-wordpress-post-archive",
-  "state": "failed",
+  "state": "partial",
   "status": "fail",
-  "record_count": 5266,
-  "last_attempt_at": "2026-12-30T22:49:51.788Z",
+  "record_count": 5207,
+  "last_attempt_at": "2026-12-31T17:18:24.355Z",
   "last_success_at": "2026-10-15T10:42:32.516Z",
   "last_checked_at": "2026-10-15T10:42:32.516Z",
-  "message": "Last good data retained",
-  "error": "Unresolved WordPress pages: [14, 15, 16, 17, 18, 19, 20, 21, 22, 23]",
-  "retry_at": 1798738315.7599561,
+  "message": "Partial refresh with 1600 verified calls",
+  "error": "Publisher requests deferred until 2026-12-31T22:27:04.864304+00:00",
+  "retry_at": 1798756024.864304,
   "rate_limit_strikes": 7,
   "physical_gap_seconds": 840,
-  "failure_stage": "get_data"
+  "quota_until": 0,
+  "quota_interval": null,
+  "failure_stage": "get_data",
+  "cursor": {
+    "page": 20,
+    "pending": [],
+    "articles": {}
+  },
+  "partial": true
 }
