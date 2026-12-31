@@ -9,21 +9,22 @@
   "publisher_type": "company",
   "status": "success",
   "state": "success",
-  "last_attempt_at": "2026-12-31T02:34:07.945Z",
-  "last_success_at": "2026-12-31T02:34:07.945Z",
-  "last_checked_at": "2026-12-31T02:48:40.798Z",
-  "record_count": 655,
-  "message": "Stored 655 records, 655 current, 0 retained as expired, 7 previous IDs removed",
+  "last_attempt_at": "2026-12-31T23:24:19.237Z",
+  "last_success_at": "2026-12-31T23:24:19.237Z",
+  "last_checked_at": "2026-12-31T23:38:56.899Z",
+  "record_count": 652,
+  "message": "Two complete inventories, 652 vacancies collected",
   "error": null,
   "attribution": "Source: BMW Group public jobfinder",
   "timing": {
-    "retry_at": 1798685331.0204248,
+    "retry_at": 1798760346.9898305,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798685348.8204248,
+    "inventory_at": 1798760364.7898304,
     "quota_interval": null,
     "quota_until": 0
   },
-  "provenance_revision": "dd34918ae81a140030f572d95fec01a6a44a1cdb"
+  "provenance_revision": "dd34918ae81a140030f572d95fec01a6a44a1cdb",
+  "partial": false
 }
