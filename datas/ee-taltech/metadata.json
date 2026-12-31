@@ -9,19 +9,20 @@
   "attribution": "Tallinn University of Technology Development Fund",
   "status": "success",
   "state": "success",
-  "last_attempt_at": "2026-12-30T23:51:45.474033+00:00",
-  "last_success_at": "2026-12-30T23:51:45.474033+00:00",
-  "last_checked_at": "2026-12-30T23:51:45.474033+00:00",
+  "last_attempt_at": "2026-12-31T23:47:43.440577+00:00",
+  "last_success_at": "2026-12-31T23:47:43.440577+00:00",
+  "last_checked_at": "2026-12-31T23:47:43.440577+00:00",
   "record_count": 8,
   "message": "Checked 348 awards",
   "error": null,
   "timing": {
-    "retry_at": 1798674945.697261,
+    "retry_at": 1798761105.9849951,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798674933.497261,
+    "inventory_at": 1798761093.784995,
     "quota_interval": null,
     "quota_until": 0
-  }
+  },
+  "partial": false
 }
