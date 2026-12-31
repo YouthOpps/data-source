@@ -23,8 +23,8 @@
     "created_at": "2026-12-19T11:00:15.473Z",
     "updated_at": "2026-12-27T22:07:26.367Z",
     "first_seen_at": "2026-12-19T11:00:15.473Z",
-    "last_seen_at": "2026-12-30T13:10:19.701Z",
-    "last_checked_at": "2026-12-30T13:10:19.701Z",
+    "last_seen_at": "2026-12-31T13:29:02.719Z",
+    "last_checked_at": "2026-12-31T13:29:02.719Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-native-listing-type",
@@ -60,8 +60,8 @@
     "created_at": "2026-12-23T12:41:53.417Z",
     "updated_at": "2026-12-27T22:07:40.837Z",
     "first_seen_at": "2026-12-23T12:41:53.417Z",
-    "last_seen_at": "2026-12-30T13:10:34.090Z",
-    "last_checked_at": "2026-12-30T13:10:34.090Z",
+    "last_seen_at": "2026-12-31T13:29:17.142Z",
+    "last_checked_at": "2026-12-31T13:29:17.142Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-native-listing-type",
@@ -99,8 +99,8 @@
     "created_at": "2026-12-11T22:25:17.947Z",
     "updated_at": "2026-12-27T22:07:55.161Z",
     "first_seen_at": "2026-12-11T22:25:17.947Z",
-    "last_seen_at": "2026-12-30T13:10:48.448Z",
-    "last_checked_at": "2026-12-30T13:10:48.448Z",
+    "last_seen_at": "2026-12-31T13:29:31.196Z",
+    "last_checked_at": "2026-12-31T13:29:31.196Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-native-listing-type",
@@ -138,8 +138,8 @@
     "created_at": "2026-12-11T22:25:17.947Z",
     "updated_at": "2026-12-27T22:08:09.714Z",
     "first_seen_at": "2026-12-11T22:25:17.947Z",
-    "last_seen_at": "2026-12-30T13:11:03.109Z",
-    "last_checked_at": "2026-12-30T13:11:03.109Z",
+    "last_seen_at": "2026-12-31T13:29:45.481Z",
+    "last_checked_at": "2026-12-31T13:29:45.481Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-native-listing-type",
@@ -178,8 +178,8 @@
     "created_at": "2026-12-11T22:25:17.947Z",
     "updated_at": "2026-12-27T22:08:24.242Z",
     "first_seen_at": "2026-12-11T22:25:17.947Z",
-    "last_seen_at": "2026-12-30T13:11:17.833Z",
-    "last_checked_at": "2026-12-30T13:11:17.833Z",
+    "last_seen_at": "2026-12-31T13:29:59.796Z",
+    "last_checked_at": "2026-12-31T13:29:59.796Z",
     "status": "unknown",
     "classification": {
       "method": "publisher-native-listing-type",
@@ -189,45 +189,6 @@
         "Publisher detail: https://youthforeurope.eu/project/english-teaching-professional-internship-in-buenos-aires-argentina/",
         "Internship in publisher title",
         "Application Closing Date (day/month/year): 30/11/2029"
-      ]
-    }
-  },
-  {
-    "id": "youth-for-europe-81176",
-    "title": "Volunteer in Italy in a Residential Center for Unaccompanied Foreign Minors - TUIN",
-    "url": "https://youthforeurope.eu/project/volunteer-italy-residential-center-unaccompanied-foreign-minors/",
-    "source": "youth-for-europe",
-    "source_url": "https://youthforeurope.eu/explore/?type=general&sort=latest",
-    "published_at": "2024-09-19T12:21:42+00:00",
-    "summary": "Location: Genova, Metropolitan City of Genoa, Italy. Ends 2027-08-31. Applications close 2026-12-30.",
-    "attribution": "Youth for Europe / Associazione Joint",
-    "tags": [],
-    "location": "Genova, Metropolitan City of Genoa, Italy",
-    "deadline": "2026-12-30",
-    "language": "en",
-    "category": "volunteering",
-    "categories": [
-      "volunteering"
-    ],
-    "kind": "opportunity",
-    "host_countries": [
-      "IT"
-    ],
-    "eligible_countries": [],
-    "publisher_country": null,
-    "created_at": "2026-12-23T12:41:53.417Z",
-    "updated_at": "2026-12-27T22:09:36.516Z",
-    "first_seen_at": "2026-12-23T12:41:53.417Z",
-    "last_seen_at": "2026-12-30T13:12:30.541Z",
-    "last_checked_at": "2026-12-30T13:12:30.541Z",
-    "status": "unknown",
-    "classification": {
-      "method": "publisher-native-listing-type",
-      "status": "classified",
-      "evidence": [
-        "Native listing type: evs-project",
-        "Publisher detail: https://youthforeurope.eu/project/volunteer-italy-residential-center-unaccompanied-foreign-minors/",
-        "Application Closing Date (day/month/year): 30/12/2026"
       ]
     }
   }
