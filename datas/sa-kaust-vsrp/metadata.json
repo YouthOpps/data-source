@@ -9,20 +9,21 @@
   "attribution": "King Abdullah University of Science and Technology",
   "state": "success",
   "status": "success",
-  "last_attempt_at": "2026-12-30T22:59:45.580729Z",
-  "last_checked_at": "2026-12-30T23:27:05.518734Z",
-  "last_success_at": "2026-12-30T22:59:45.580729Z",
+  "last_attempt_at": "2026-12-31T20:58:11.386482Z",
+  "last_checked_at": "2026-12-31T21:25:15.256556Z",
+  "last_success_at": "2026-12-31T20:58:11.386482Z",
   "record_count": 125,
   "message": "Read one grid and 125 project pages, excluded 0, formatted 125",
   "timing": {
-    "retry_at": 1798673237.713053,
+    "retry_at": 1798752327.4464893,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798671631.3326602,
+    "inventory_at": 1798750736.8264866,
     "quota_interval": null,
     "quota_until": 0
   },
   "failure_stage": null,
-  "error": null
+  "error": null,
+  "partial": false
 }
