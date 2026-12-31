@@ -8,20 +8,21 @@
   "attribution": "GLODEP consortium",
   "status": "success",
   "state": "success",
-  "last_attempt_at": "2026-12-30T22:51:47.333567Z",
-  "last_checked_at": "2026-12-30T22:52:05.682565Z",
-  "last_success_at": "2026-12-30T22:52:05.682565Z",
+  "last_attempt_at": "2026-12-31T22:44:45.904245Z",
+  "last_checked_at": "2026-12-31T22:45:05.548056Z",
+  "last_success_at": "2026-12-31T22:45:05.548056Z",
   "record_count": 1,
   "message": "1 calendar, 1 intakes, 1 self-paid rounds excluded, 0 closed or expired funded rounds, 1 current scholarships",
   "failure_stage": null,
   "error": null,
   "timing": {
-    "retry_at": 1798671153.5940807,
+    "retry_at": 1798757133.3241403,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798671123.5940807,
+    "inventory_at": 1798757103.3241403,
     "quota_interval": null,
     "quota_until": 0
-  }
+  },
+  "partial": false
 }
