@@ -7,14 +7,14 @@
   "publisher_country": "US",
   "publisher_type": "public-institution",
   "status": "success",
-  "last_attempt_at": "2026-12-30T14:05:50.345Z",
-  "last_success_at": "2026-12-30T14:06:23.105Z",
-  "last_checked_at": "2026-12-30T14:06:23.105Z",
+  "last_attempt_at": "2026-12-31T14:20:18.485Z",
+  "last_success_at": "2026-12-31T14:20:46.379Z",
+  "last_checked_at": "2026-12-31T14:20:46.379Z",
   "record_count": 1,
   "message": "Read 2 topics",
   "error": null,
   "timing": {
-    "retry_at": 1798639588.3679435,
+    "retry_at": 1798726856.5425014,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
@@ -22,5 +22,6 @@
     "quota_interval": null,
     "quota_until": 0
   },
-  "state": "success"
+  "state": "success",
+  "partial": false
 }
