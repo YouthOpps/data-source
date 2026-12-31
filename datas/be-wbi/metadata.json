@@ -7,21 +7,22 @@
   "publisher_country": "BE",
   "publisher_type": "government",
   "status": "success",
-  "last_attempt_at": "2026-12-30T15:03:24.739Z",
-  "last_success_at": "2026-12-30T15:03:24.739Z",
-  "last_checked_at": "2026-12-30T15:09:08.824Z",
+  "last_attempt_at": "2026-12-31T15:15:27.083Z",
+  "last_success_at": "2026-12-31T15:15:27.083Z",
+  "last_checked_at": "2026-12-31T15:21:25.295Z",
   "record_count": 25,
   "message": "WBI inventory complete",
   "error": null,
   "attribution": "Wallonie-Bruxelles International (WBI) – www.wbi.be",
   "timing": {
-    "retry_at": 1798643359.0239193,
+    "retry_at": 1798730494.2517087,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798643080.5164852,
+    "inventory_at": 1798730205.7352483,
     "quota_interval": null,
     "quota_until": 0
   },
-  "state": "success"
+  "state": "success",
+  "partial": false
 }
