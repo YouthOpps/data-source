@@ -9,13 +9,14 @@
   "attribution": "Source: Università degli Studi di Napoli Federico II, Apple Developer Academy",
   "status": "success",
   "record_count": 2,
-  "last_attempt_at": "2026-12-30T22:30:21.903+00:00",
-  "last_success_at": "2026-12-30T22:30:21.903+00:00",
-  "last_checked_at": "2026-12-30T22:30:21.903+00:00",
+  "last_attempt_at": "2026-12-31T22:15:56.233+00:00",
+  "last_success_at": "2026-12-31T22:15:56.233+00:00",
+  "last_checked_at": "2026-12-31T22:15:56.233+00:00",
   "message": "Collected 12 cohorts",
-  "retry_at": 1798669851.886814,
+  "retry_at": 1798755386.223671,
   "strikes": 0,
   "quota_interval": null,
   "quota_until": 0,
-  "state": "success"
+  "state": "success",
+  "partial": false
 }
