@@ -9,17 +9,17 @@
   "attribution": "ETH Zürich",
   "status": "success",
   "state": "success",
-  "last_attempt_at": "2026-12-31T00:02:25.123721Z",
-  "last_success_at": "2026-12-31T00:02:40.018508Z",
-  "last_checked_at": "2026-12-31T00:02:40.018508Z",
+  "last_attempt_at": "2026-12-31T23:54:05.175463Z",
+  "last_success_at": "2026-12-31T23:54:20.555451Z",
+  "last_checked_at": "2026-12-31T23:54:20.555451Z",
   "record_count": 0,
   "message": "ETH cohort 2027 closed or expired",
   "timing": {
-    "retry_at": 1798675372.2119486,
+    "retry_at": 1798761272.7496946,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798675390.0119486,
+    "inventory_at": 1798761290.5496945,
     "quota_interval": null,
     "quota_until": 0
   },
@@ -28,5 +28,6 @@
   "closed_cohort": {
     "id": "ch-eth-zurich-summer-research-fellowship-2027",
     "deadline": "2026-12-16T12:00:00Z"
-  }
+  },
+  "partial": false
 }
