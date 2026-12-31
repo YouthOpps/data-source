@@ -1,12 +1,12 @@
 {
-  "state": "success",
-  "last_attempt_at": "2026-12-30T17:20:52.273778Z",
+  "state": "blocked",
+  "last_attempt_at": "2026-12-31T17:33:21.138545Z",
   "timing": {
-    "retry_at": 1798657710.3995657,
+    "retry_at": 1798743560.06915,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798652813.220175,
+    "inventory_at": 1798739935.536425,
     "quota_interval": null,
     "quota_until": 0,
     "slovak_gap": 45
@@ -22,9 +22,10 @@
   "attribution": "SAIA, n. o. – www.saia.sk",
   "last_success_at": "2026-12-30T19:08:23.547550Z",
   "last_checked_at": "2026-12-30T19:08:23.547550Z",
-  "status": "success",
-  "error": null,
+  "status": "fail",
+  "error": "HTTP 403 at grants.saia.sk/Pages/ProgramZoznam.aspx",
   "record_count": 335,
-  "message": "English and Slovak SAIA catalogue programmes",
-  "description": "Noncommercial use. Destination rates unverified."
+  "message": "Previous records retained",
+  "description": "Noncommercial use. Destination rates unverified.",
+  "failure_stage": "collection"
 }
