@@ -35,8 +35,8 @@
     "created_at": "2026-10-15T14:20:00.068Z",
     "first_seen_at": "2026-10-15T14:20:00.068Z",
     "updated_at": "2026-12-28T11:41:05.131Z",
-    "last_seen_at": "2026-12-30T20:54:09.157Z",
-    "last_checked_at": "2026-12-30T20:54:09.157Z"
+    "last_seen_at": "2026-12-31T12:03:00.114Z",
+    "last_checked_at": "2026-12-31T12:03:00.114Z"
   },
   {
     "id": "fr-campus-france-268",
@@ -72,8 +72,8 @@
     "created_at": "2026-10-15T14:20:00.068Z",
     "first_seen_at": "2026-10-15T14:20:00.068Z",
     "updated_at": "2026-12-28T11:41:05.131Z",
-    "last_seen_at": "2026-12-30T20:54:09.157Z",
-    "last_checked_at": "2026-12-30T20:54:09.157Z"
+    "last_seen_at": "2026-12-31T12:03:00.114Z",
+    "last_checked_at": "2026-12-31T12:03:00.114Z"
   },
   {
     "id": "fr-campus-france-269",
@@ -109,8 +109,8 @@
     "created_at": "2026-10-15T14:20:00.068Z",
     "first_seen_at": "2026-10-15T14:20:00.068Z",
     "updated_at": "2026-12-28T11:41:05.131Z",
-    "last_seen_at": "2026-12-30T20:54:09.157Z",
-    "last_checked_at": "2026-12-30T20:54:09.157Z"
+    "last_seen_at": "2026-12-31T12:03:00.114Z",
+    "last_checked_at": "2026-12-31T12:03:00.114Z"
   },
   {
     "id": "fr-campus-france-270",
@@ -147,8 +147,8 @@
     "created_at": "2026-10-15T14:20:00.068Z",
     "first_seen_at": "2026-10-15T14:20:00.068Z",
     "updated_at": "2026-12-28T11:41:05.131Z",
-    "last_seen_at": "2026-12-30T20:54:09.157Z",
-    "last_checked_at": "2026-12-30T20:54:09.157Z"
+    "last_seen_at": "2026-12-31T12:03:00.114Z",
+    "last_checked_at": "2026-12-31T12:03:00.114Z"
   },
   {
     "id": "fr-campus-france-297",
@@ -184,8 +184,8 @@
     "created_at": "2026-10-15T14:20:00.068Z",
     "first_seen_at": "2026-10-15T14:20:00.068Z",
     "updated_at": "2026-12-28T11:41:05.131Z",
-    "last_seen_at": "2026-12-30T20:54:09.157Z",
-    "last_checked_at": "2026-12-30T20:54:09.157Z"
+    "last_seen_at": "2026-12-31T12:03:00.114Z",
+    "last_checked_at": "2026-12-31T12:03:00.114Z"
   },
   {
     "id": "fr-campus-france-321",
@@ -221,48 +221,8 @@
     "created_at": "2026-10-15T14:20:00.068Z",
     "first_seen_at": "2026-10-15T14:20:00.068Z",
     "updated_at": "2026-12-28T11:41:05.131Z",
-    "last_seen_at": "2026-12-30T20:54:09.157Z",
-    "last_checked_at": "2026-12-30T20:54:09.157Z"
-  },
-  {
-    "id": "fr-campus-france-925",
-    "title": "Research Internship Abroad Scholarship (BEPE) - Fundação de Amparo in Pesquisa do Estado de São Paulo",
-    "url": "https://campusbourses.campusfrance.org/?lang=en",
-    "source": "fr-campus-france",
-    "source_url": "https://campusbourses.campusfrance.org/?lang=en",
-    "published_at": null,
-    "summary": "Find this programme by its title in the official CampusBourses catalogue. Check the programme details there for application conditions and dates.",
-    "tags": [
-      "Study",
-      "Research",
-      "Internship"
-    ],
-    "location": null,
-    "deadline": "2026-12-30",
-    "language": "und",
-    "category": "scholarships",
-    "categories": [
-      "scholarships",
-      "grants"
-    ],
-    "kind": "programme-overview",
-    "host_countries": [],
-    "eligible_countries": [],
-    "publisher_country": "FR",
-    "status": "unknown",
-    "classification": {
-      "method": "publisher-financial-support-catalogue",
-      "status": "classified",
-      "evidence": [
-        "CampusBourses financial-support programme"
-      ]
-    },
-    "summary_language": "en",
-    "created_at": "2026-10-15T14:20:00.068Z",
-    "first_seen_at": "2026-10-15T14:20:00.068Z",
-    "updated_at": "2026-12-28T11:41:05.131Z",
-    "last_seen_at": "2026-12-30T20:54:09.157Z",
-    "last_checked_at": "2026-12-30T20:54:09.157Z"
+    "last_seen_at": "2026-12-31T12:03:00.114Z",
+    "last_checked_at": "2026-12-31T12:03:00.114Z"
   },
   {
     "id": "fr-campus-france-1038",
@@ -298,8 +258,8 @@
     "created_at": "2026-10-15T14:20:00.068Z",
     "first_seen_at": "2026-10-15T14:20:00.068Z",
     "updated_at": "2026-12-28T11:41:05.131Z",
-    "last_seen_at": "2026-12-30T20:54:09.157Z",
-    "last_checked_at": "2026-12-30T20:54:09.157Z"
+    "last_seen_at": "2026-12-31T12:03:00.114Z",
+    "last_checked_at": "2026-12-31T12:03:00.114Z"
   },
   {
     "id": "fr-campus-france-1039",
@@ -335,8 +295,8 @@
     "created_at": "2026-10-15T14:20:00.068Z",
     "first_seen_at": "2026-10-15T14:20:00.068Z",
     "updated_at": "2026-12-28T11:41:05.131Z",
-    "last_seen_at": "2026-12-30T20:54:09.157Z",
-    "last_checked_at": "2026-12-30T20:54:09.157Z"
+    "last_seen_at": "2026-12-31T12:03:00.114Z",
+    "last_checked_at": "2026-12-31T12:03:00.114Z"
   },
   {
     "id": "fr-campus-france-1040",
@@ -372,8 +332,8 @@
     "created_at": "2026-10-15T14:20:00.068Z",
     "first_seen_at": "2026-10-15T14:20:00.068Z",
     "updated_at": "2026-12-28T11:41:05.131Z",
-    "last_seen_at": "2026-12-30T20:54:09.157Z",
-    "last_checked_at": "2026-12-30T20:54:09.157Z"
+    "last_seen_at": "2026-12-31T12:03:00.114Z",
+    "last_checked_at": "2026-12-31T12:03:00.114Z"
   },
   {
     "id": "fr-campus-france-1065",
@@ -409,8 +369,8 @@
     "created_at": "2026-10-15T14:20:00.068Z",
     "first_seen_at": "2026-10-15T14:20:00.068Z",
     "updated_at": "2026-12-28T11:41:05.131Z",
-    "last_seen_at": "2026-12-30T20:54:09.157Z",
-    "last_checked_at": "2026-12-30T20:54:09.157Z"
+    "last_seen_at": "2026-12-31T12:03:00.114Z",
+    "last_checked_at": "2026-12-31T12:03:00.114Z"
   },
   {
     "id": "fr-campus-france-1080",
@@ -446,8 +406,8 @@
     "created_at": "2026-10-15T14:20:00.068Z",
     "first_seen_at": "2026-10-15T14:20:00.068Z",
     "updated_at": "2026-12-28T11:41:05.131Z",
-    "last_seen_at": "2026-12-30T20:54:09.157Z",
-    "last_checked_at": "2026-12-30T20:54:09.157Z"
+    "last_seen_at": "2026-12-31T12:03:00.114Z",
+    "last_checked_at": "2026-12-31T12:03:00.114Z"
   },
   {
     "id": "fr-campus-france-1239",
@@ -483,8 +443,8 @@
     "created_at": "2026-10-15T14:20:00.068Z",
     "first_seen_at": "2026-10-15T14:20:00.068Z",
     "updated_at": "2026-12-28T11:41:05.131Z",
-    "last_seen_at": "2026-12-30T20:54:09.157Z",
-    "last_checked_at": "2026-12-30T20:54:09.157Z"
+    "last_seen_at": "2026-12-31T12:03:00.114Z",
+    "last_checked_at": "2026-12-31T12:03:00.114Z"
   },
   {
     "id": "fr-campus-france-1243",
@@ -520,8 +480,8 @@
     "created_at": "2026-11-25T23:15:37.520Z",
     "first_seen_at": "2026-11-25T23:15:37.520Z",
     "updated_at": "2026-12-28T11:41:05.131Z",
-    "last_seen_at": "2026-12-30T20:54:09.157Z",
-    "last_checked_at": "2026-12-30T20:54:09.157Z"
+    "last_seen_at": "2026-12-31T12:03:00.114Z",
+    "last_checked_at": "2026-12-31T12:03:00.114Z"
   },
   {
     "id": "fr-campus-france-1246",
@@ -557,8 +517,8 @@
     "created_at": "2026-11-25T23:15:37.520Z",
     "first_seen_at": "2026-11-25T23:15:37.520Z",
     "updated_at": "2026-12-28T11:41:05.131Z",
-    "last_seen_at": "2026-12-30T20:54:09.157Z",
-    "last_checked_at": "2026-12-30T20:54:09.157Z"
+    "last_seen_at": "2026-12-31T12:03:00.114Z",
+    "last_checked_at": "2026-12-31T12:03:00.114Z"
   },
   {
     "id": "fr-campus-france-1268",
@@ -594,8 +554,8 @@
     "created_at": "2026-10-15T14:20:00.068Z",
     "first_seen_at": "2026-10-15T14:20:00.068Z",
     "updated_at": "2026-12-28T11:41:05.131Z",
-    "last_seen_at": "2026-12-30T20:54:09.157Z",
-    "last_checked_at": "2026-12-30T20:54:09.157Z"
+    "last_seen_at": "2026-12-31T12:03:00.114Z",
+    "last_checked_at": "2026-12-31T12:03:00.114Z"
   },
   {
     "id": "fr-campus-france-1269",
@@ -631,8 +591,8 @@
     "created_at": "2026-10-15T14:20:00.068Z",
     "first_seen_at": "2026-10-15T14:20:00.068Z",
     "updated_at": "2026-12-28T11:41:05.131Z",
-    "last_seen_at": "2026-12-30T20:54:09.157Z",
-    "last_checked_at": "2026-12-30T20:54:09.157Z"
+    "last_seen_at": "2026-12-31T12:03:00.114Z",
+    "last_checked_at": "2026-12-31T12:03:00.114Z"
   },
   {
     "id": "fr-campus-france-1373",
@@ -668,8 +628,8 @@
     "created_at": "2026-10-15T14:20:00.068Z",
     "first_seen_at": "2026-10-15T14:20:00.068Z",
     "updated_at": "2026-12-28T11:41:05.131Z",
-    "last_seen_at": "2026-12-30T20:54:09.157Z",
-    "last_checked_at": "2026-12-30T20:54:09.157Z"
+    "last_seen_at": "2026-12-31T12:03:00.114Z",
+    "last_checked_at": "2026-12-31T12:03:00.114Z"
   },
   {
     "id": "fr-campus-france-1379",
@@ -705,8 +665,8 @@
     "created_at": "2026-10-15T14:20:00.068Z",
     "first_seen_at": "2026-10-15T14:20:00.068Z",
     "updated_at": "2026-12-28T11:41:05.131Z",
-    "last_seen_at": "2026-12-30T20:54:09.157Z",
-    "last_checked_at": "2026-12-30T20:54:09.157Z"
+    "last_seen_at": "2026-12-31T12:03:00.114Z",
+    "last_checked_at": "2026-12-31T12:03:00.114Z"
   },
   {
     "id": "fr-campus-france-1413",
@@ -742,8 +702,8 @@
     "created_at": "2026-10-15T14:20:00.068Z",
     "first_seen_at": "2026-10-15T14:20:00.068Z",
     "updated_at": "2026-12-28T11:41:05.131Z",
-    "last_seen_at": "2026-12-30T20:54:09.157Z",
-    "last_checked_at": "2026-12-30T20:54:09.157Z"
+    "last_seen_at": "2026-12-31T12:03:00.114Z",
+    "last_checked_at": "2026-12-31T12:03:00.114Z"
   },
   {
     "id": "fr-campus-france-1435",
@@ -779,8 +739,8 @@
     "created_at": "2026-10-15T14:20:00.068Z",
     "first_seen_at": "2026-10-15T14:20:00.068Z",
     "updated_at": "2026-12-28T11:41:05.131Z",
-    "last_seen_at": "2026-12-30T20:54:09.157Z",
-    "last_checked_at": "2026-12-30T20:54:09.157Z"
+    "last_seen_at": "2026-12-31T12:03:00.114Z",
+    "last_checked_at": "2026-12-31T12:03:00.114Z"
   },
   {
     "id": "fr-campus-france-1657",
@@ -816,8 +776,8 @@
     "created_at": "2026-10-15T14:20:00.068Z",
     "first_seen_at": "2026-10-15T14:20:00.068Z",
     "updated_at": "2026-12-28T11:41:05.131Z",
-    "last_seen_at": "2026-12-30T20:54:09.157Z",
-    "last_checked_at": "2026-12-30T20:54:09.157Z"
+    "last_seen_at": "2026-12-31T12:03:00.114Z",
+    "last_checked_at": "2026-12-31T12:03:00.114Z"
   },
   {
     "id": "fr-campus-france-1685",
@@ -854,8 +814,8 @@
     "created_at": "2026-10-15T14:20:00.068Z",
     "first_seen_at": "2026-10-15T14:20:00.068Z",
     "updated_at": "2026-12-28T11:41:05.131Z",
-    "last_seen_at": "2026-12-30T20:54:09.157Z",
-    "last_checked_at": "2026-12-30T20:54:09.157Z"
+    "last_seen_at": "2026-12-31T12:03:00.114Z",
+    "last_checked_at": "2026-12-31T12:03:00.114Z"
   },
   {
     "id": "fr-campus-france-1721",
@@ -891,8 +851,8 @@
     "created_at": "2026-10-15T14:20:00.068Z",
     "first_seen_at": "2026-10-15T14:20:00.068Z",
     "updated_at": "2026-12-28T11:41:05.131Z",
-    "last_seen_at": "2026-12-30T20:54:09.157Z",
-    "last_checked_at": "2026-12-30T20:54:09.157Z"
+    "last_seen_at": "2026-12-31T12:03:00.114Z",
+    "last_checked_at": "2026-12-31T12:03:00.114Z"
   },
   {
     "id": "fr-campus-france-1727",
@@ -928,8 +888,8 @@
     "created_at": "2026-10-15T14:20:00.068Z",
     "first_seen_at": "2026-10-15T14:20:00.068Z",
     "updated_at": "2026-12-28T11:41:05.131Z",
-    "last_seen_at": "2026-12-30T20:54:09.157Z",
-    "last_checked_at": "2026-12-30T20:54:09.157Z"
+    "last_seen_at": "2026-12-31T12:03:00.114Z",
+    "last_checked_at": "2026-12-31T12:03:00.114Z"
   },
   {
     "id": "fr-campus-france-1744",
@@ -965,8 +925,8 @@
     "created_at": "2026-10-15T14:20:00.068Z",
     "first_seen_at": "2026-10-15T14:20:00.068Z",
     "updated_at": "2026-12-28T11:41:05.131Z",
-    "last_seen_at": "2026-12-30T20:54:09.157Z",
-    "last_checked_at": "2026-12-30T20:54:09.157Z"
+    "last_seen_at": "2026-12-31T12:03:00.114Z",
+    "last_checked_at": "2026-12-31T12:03:00.114Z"
   },
   {
     "id": "fr-campus-france-1752",
@@ -1003,8 +963,8 @@
     "created_at": "2026-10-15T14:20:00.068Z",
     "first_seen_at": "2026-10-15T14:20:00.068Z",
     "updated_at": "2026-12-28T11:41:05.131Z",
-    "last_seen_at": "2026-12-30T20:54:09.157Z",
-    "last_checked_at": "2026-12-30T20:54:09.157Z"
+    "last_seen_at": "2026-12-31T12:03:00.114Z",
+    "last_checked_at": "2026-12-31T12:03:00.114Z"
   },
   {
     "id": "fr-campus-france-1761",
@@ -1040,8 +1000,8 @@
     "created_at": "2026-11-17T21:14:42.612Z",
     "first_seen_at": "2026-11-17T21:14:42.612Z",
     "updated_at": "2026-12-28T11:41:05.131Z",
-    "last_seen_at": "2026-12-30T20:54:09.157Z",
-    "last_checked_at": "2026-12-30T20:54:09.157Z"
+    "last_seen_at": "2026-12-31T12:03:00.114Z",
+    "last_checked_at": "2026-12-31T12:03:00.114Z"
   },
   {
     "id": "fr-campus-france-1767",
@@ -1077,8 +1037,8 @@
     "created_at": "2026-12-03T08:17:22.404Z",
     "first_seen_at": "2026-12-03T08:17:22.404Z",
     "updated_at": "2026-12-28T11:41:05.131Z",
-    "last_seen_at": "2026-12-30T20:54:09.157Z",
-    "last_checked_at": "2026-12-30T20:54:09.157Z"
+    "last_seen_at": "2026-12-31T12:03:00.114Z",
+    "last_checked_at": "2026-12-31T12:03:00.114Z"
   },
   {
     "id": "fr-campus-france-1769",
@@ -1115,7 +1075,47 @@
     "created_at": "2026-12-19T16:50:53.272Z",
     "first_seen_at": "2026-12-19T16:50:53.272Z",
     "updated_at": "2026-12-28T11:41:05.131Z",
-    "last_seen_at": "2026-12-30T20:54:09.157Z",
-    "last_checked_at": "2026-12-30T20:54:09.157Z"
+    "last_seen_at": "2026-12-31T12:03:00.114Z",
+    "last_checked_at": "2026-12-31T12:03:00.114Z"
+  },
+  {
+    "id": "fr-campus-france-925",
+    "title": "Research Internship Abroad Scholarship (BEPE) - Fundação de Amparo in Pesquisa do Estado de São Paulo",
+    "url": "https://campusbourses.campusfrance.org/?lang=en",
+    "source": "fr-campus-france",
+    "source_url": "https://campusbourses.campusfrance.org/?lang=en",
+    "published_at": null,
+    "summary": "Find this programme by its title in the official CampusBourses catalogue. Check the programme details there for application conditions and dates.",
+    "tags": [
+      "Study",
+      "Research",
+      "Internship"
+    ],
+    "location": null,
+    "deadline": "2026-12-30",
+    "language": "und",
+    "category": "scholarships",
+    "categories": [
+      "scholarships",
+      "grants"
+    ],
+    "kind": "programme-overview",
+    "host_countries": [],
+    "eligible_countries": [],
+    "publisher_country": "FR",
+    "status": "expired",
+    "classification": {
+      "method": "publisher-financial-support-catalogue",
+      "status": "classified",
+      "evidence": [
+        "CampusBourses financial-support programme"
+      ]
+    },
+    "summary_language": "en",
+    "created_at": "2026-10-15T14:20:00.068Z",
+    "first_seen_at": "2026-10-15T14:20:00.068Z",
+    "updated_at": "2026-12-31T12:03:00.114Z",
+    "last_seen_at": "2026-12-31T12:03:00.114Z",
+    "last_checked_at": "2026-12-31T12:03:00.114Z"
   }
 ]
