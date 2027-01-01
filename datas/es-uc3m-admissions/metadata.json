@@ -9,18 +9,19 @@
   "status": "success",
   "state": "success",
   "message": "Validated official early admission",
-  "last_attempt_at": "2026-12-31T11:34:44.541083+00:00",
-  "last_success_at": "2026-12-31T11:34:44.541083+00:00",
-  "last_checked_at": "2026-12-31T11:34:44.541083+00:00",
+  "last_attempt_at": "2027-01-01T11:50:43.850014+00:00",
+  "last_success_at": "2027-01-01T11:50:43.850014+00:00",
+  "last_checked_at": "2027-01-01T11:50:43.850014+00:00",
   "timing": {
-    "retry_at": 1798716935.4521372,
+    "retry_at": 1798804294.8090644,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798716910.5566194,
+    "inventory_at": 1798804269.9149876,
     "quota_interval": null,
     "quota_until": 0
   },
   "record_count": 1,
-  "error": null
+  "error": null,
+  "partial": false
 }
