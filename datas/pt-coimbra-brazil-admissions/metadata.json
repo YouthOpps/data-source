@@ -9,20 +9,21 @@
   "attribution": "University of Coimbra",
   "state": "success",
   "status": "success",
-  "last_attempt_at": "2026-12-31T00:40:29.617798+00:00",
-  "last_success_at": "2026-12-31T00:40:29.617798+00:00",
-  "last_checked_at": "2026-12-31T00:40:44.969772+00:00",
+  "last_attempt_at": "2027-01-01T00:57:01.997842+00:00",
+  "last_success_at": "2027-01-01T00:57:01.997842+00:00",
+  "last_checked_at": "2027-01-01T00:57:18.070773+00:00",
   "timing": {
-    "retry_at": 1798677655.6515799,
+    "retry_at": 1798765048.3929596,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798677673.4515798,
+    "inventory_at": 1798765066.1929595,
     "quota_interval": null,
     "quota_until": 0
   },
   "failure_stage": null,
   "error": null,
   "message": "Refreshed undergraduate admissions calendar",
-  "record_count": 4
+  "record_count": 4,
+  "partial": false
 }
