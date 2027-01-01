@@ -9,7 +9,7 @@
   "attribution": "University of Klagenfurt",
   "state": "blocked",
   "status": "fail",
-  "last_attempt_at": "2026-12-31T00:42:26.427815Z",
+  "last_attempt_at": "2027-01-01T00:59:36.115222Z",
   "last_success_at": "2026-11-19T01:33:27.945502Z",
   "last_checked_at": "2026-11-19T01:34:46.354589Z",
   "record_count": 2,
@@ -21,5 +21,6 @@
     "kind": "security_check",
     "observed_at": "2026-12-26T01:00:43.494037Z",
     "evidence": "https://github.com/YouthOpps/data-pipeline/actions/runs/51874435166/job/160378978765"
-  }
+  },
+  "partial": false
 }
