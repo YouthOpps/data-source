@@ -9,15 +9,16 @@
   "attribution": "Fulbright Bulgaria — Bulgarian-American Commission for Educational Exchange",
   "state": "success",
   "status": "success",
-  "last_attempt_at": "2026-12-31T10:10:19.358Z",
-  "last_success_at": "2026-12-31T10:24:49.428Z",
-  "last_checked_at": "2026-12-31T10:24:49.428Z",
+  "last_attempt_at": "2027-01-01T10:40:32.383Z",
+  "last_success_at": "2027-01-01T10:54:54.205Z",
+  "last_checked_at": "2027-01-01T10:54:54.205Z",
   "record_count": 17,
   "message": "Stored 17 Fulbright Bulgaria records",
   "error": null,
-  "retry_at": 1798712718.7989483,
+  "retry_at": 1798800923.6550393,
   "rate_limit_strikes": 0,
   "interval": 12.2,
   "page_interval": 30,
-  "robots_delay": 0
+  "robots_delay": 0,
+  "partial": false
 }
