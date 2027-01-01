@@ -11,19 +11,19 @@
   "attribution": "Comenius University, Faculty of Mathematics, Physics and Informatics (FMFI)",
   "state": "success",
   "status": "success",
-  "last_attempt_at": "2026-12-31T13:38:19.176057+00:00",
+  "last_attempt_at": "2027-01-01T08:08:50.037600+00:00",
   "record_count": 14,
   "message": "success, partial=False, stored 14 records, 0 previous IDs removed",
   "timing": {
-    "retry_at": 1798731346.6836329,
+    "retry_at": 1798797895.9608977,
     "strikes": 0,
     "physical_gap": 24.4,
     "inventory_gap": 60,
-    "inventory_at": 1798730941.6993897,
+    "inventory_at": 1798797487.3379197,
     "quota_interval": null,
     "quota_until": 0
   },
-  "last_checked_at": "2026-12-31T15:35:23.612746+00:00",
-  "last_success_at": "2026-12-31T13:38:19.176057+00:00",
+  "last_checked_at": "2027-01-01T10:04:32.894607+00:00",
+  "last_success_at": "2027-01-01T08:08:50.037600+00:00",
   "partial": false
 }
