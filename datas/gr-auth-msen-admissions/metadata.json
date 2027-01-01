@@ -10,19 +10,20 @@
   "state": "success",
   "status": "success",
   "record_count": 1,
-  "last_attempt_at": "2026-12-31T00:25:35.602+00:00",
-  "last_success_at": "2026-12-31T00:25:49.965+00:00",
-  "last_checked_at": "2026-12-31T00:25:49.965+00:00",
+  "last_attempt_at": "2027-01-01T00:17:24.214+00:00",
+  "last_success_at": "2027-01-01T00:17:38.743+00:00",
+  "last_checked_at": "2027-01-01T00:17:38.743+00:00",
   "message": "Checked the official MSEn admissions page",
   "failure_stage": null,
   "error": null,
   "timing": {
-    "retry_at": 1798676762.1402903,
+    "retry_at": 1798762670.9309685,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798676749.9402902,
+    "inventory_at": 1798762658.7309685,
     "quota_interval": null,
     "quota_until": 0
-  }
+  },
+  "partial": false
 }
