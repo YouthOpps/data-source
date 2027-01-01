@@ -8,14 +8,14 @@
   "publisher_country": "DK",
   "publisher_type": "government",
   "inventory_scope": "ministry-funding-programmes",
-  "state": "failed",
-  "status": "fail",
-  "last_attempt_at": "2026-12-31T16:45:09.802Z",
-  "last_success_at": "2026-12-30T16:33:03.573Z",
-  "last_checked_at": "2026-12-30T16:33:03.573Z",
+  "state": "success",
+  "status": "success",
+  "last_attempt_at": "2027-01-01T16:55:30.034Z",
+  "last_success_at": "2027-01-01T16:56:55.798Z",
+  "last_checked_at": "2027-01-01T16:56:55.798Z",
   "record_count": 7,
-  "message": "Last good data retained",
-  "error": "Unresolved collection gaps (1): Off-origin child sitemap at /sitemap.xml.gz",
-  "failure_stage": "get_data",
-  "retry_at": 1798735579.5206995
+  "message": "Refresh retained 7 records",
+  "error": null,
+  "retry_at": 1798822645.2540348,
+  "partial": false
 }
