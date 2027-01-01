@@ -9,19 +9,20 @@
   "publisher_type": "university",
   "state": "success",
   "status": "success",
-  "last_attempt_at": "2026-12-31T07:21:26.658Z",
-  "last_checked_at": "2026-12-31T07:29:12.821Z",
-  "message": "Collected 25 funding pages and notices",
+  "last_attempt_at": "2027-01-01T07:38:40.180Z",
+  "last_checked_at": "2027-01-01T07:46:30.179Z",
+  "message": "success, partial=False, stored 48 records, 1 previous IDs removed",
   "timing": {
-    "retry_at": 1798702164.9583888,
+    "retry_at": 1798789602.303692,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798702152.7583888,
+    "inventory_at": 1798789590.103692,
     "quota_interval": null,
     "quota_until": 0
   },
-  "last_success_at": "2026-12-31T07:29:12.821Z",
-  "record_count": 49,
-  "error": null
+  "last_success_at": "2027-01-01T07:46:30.179Z",
+  "record_count": 48,
+  "error": null,
+  "partial": false
 }
