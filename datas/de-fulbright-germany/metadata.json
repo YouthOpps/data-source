@@ -8,23 +8,24 @@
   "publisher_type": "unknown",
   "state": "success",
   "status": "success",
-  "last_attempt_at": "2026-12-31T00:33:16.959+00:00",
+  "last_attempt_at": "2027-01-01T00:50:51.703+00:00",
   "message": "Read one programme",
   "error": null,
-  "last_success_at": "2026-12-31T00:33:33.606Z",
-  "last_checked_at": "2026-12-31T00:33:33.606Z",
+  "last_success_at": "2027-01-01T00:51:08.550Z",
+  "last_checked_at": "2027-01-01T00:51:08.550Z",
   "record_count": 0,
   "timing": {
-    "retry_at": 1798677223.914558,
+    "retry_at": 1798764678.8008633,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798677241.714558,
+    "inventory_at": 1798764696.6008632,
     "quota_interval": null,
     "quota_until": 0
   },
   "programme_dates": {
     "first_seen_at": "2026-10-08T12:08:53.740Z",
     "created_at": "2026-10-08T12:08:53.740Z"
-  }
+  },
+  "partial": false
 }
