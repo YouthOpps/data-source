@@ -9,7 +9,7 @@
   "attribution": "Graz University of Technology",
   "status": "fail",
   "state": "failed",
-  "last_attempt_at": "2027-01-01T00:58:03.238377Z",
+  "last_attempt_at": "2027-01-02T00:56:58.813484Z",
   "last_success_at": "2026-12-31T00:41:50.377678Z",
   "last_checked_at": "2026-12-31T00:46:52.801053Z",
   "record_count": 1,
@@ -17,7 +17,7 @@
   "failure_stage": "collection",
   "error": "/robots.txt: RemoteDisconnected",
   "timing": {
-    "retry_at": 1798766285.9594724,
+    "retry_at": 1798852622.6663115,
     "strikes": 0,
     "physical_gap": 300,
     "inventory_gap": 30,
