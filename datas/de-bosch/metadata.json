@@ -12,12 +12,12 @@
   "inventory_scope": "student-and-graduate-programmes",
   "state": "success",
   "status": "success",
-  "last_attempt_at": "2027-01-01T18:45:40.070Z",
-  "last_success_at": "2027-01-01T18:51:54.103Z",
-  "last_checked_at": "2027-01-01T18:51:54.103Z",
+  "last_attempt_at": "2027-01-02T17:16:19.568Z",
+  "last_success_at": "2027-01-02T17:22:26.816Z",
+  "last_checked_at": "2027-01-02T17:22:26.816Z",
   "record_count": 22,
   "message": "Refresh retained 22 records",
   "error": null,
-  "retry_at": 1798829543.4632912,
+  "retry_at": 1798910576.2081816,
   "partial": false
 }
