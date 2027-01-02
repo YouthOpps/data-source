@@ -1,12 +1,12 @@
 {
   "state": "success",
-  "last_attempt_at": "2027-01-01T17:47:30.609595Z",
+  "last_attempt_at": "2027-01-02T16:40:04.802730Z",
   "timing": {
-    "retry_at": 1798832057.6395338,
+    "retry_at": 1798914454.544898,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798827208.1592398,
+    "inventory_at": 1798909567.5300453,
     "quota_interval": null,
     "quota_until": 0,
     "slovak_gap": 45
@@ -20,8 +20,8 @@
   "publisher_country": "SK",
   "publisher_type": "nonprofit",
   "attribution": "SAIA, n. o. – www.saia.sk",
-  "last_success_at": "2027-01-01T19:34:10.972308Z",
-  "last_checked_at": "2027-01-01T19:34:10.972308Z",
+  "last_success_at": "2027-01-02T18:27:27.463727Z",
+  "last_checked_at": "2027-01-02T18:27:27.463727Z",
   "status": "success",
   "error": null,
   "record_count": 335,
