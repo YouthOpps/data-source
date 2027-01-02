@@ -8,21 +8,21 @@
   "publisher_type": "aggregator",
   "attribution": "Youth for Europe / Associazione Joint",
   "inventory_scope": "complete-publisher-browse-opportunities",
-  "state": "failed",
-  "status": "fail",
-  "last_attempt_at": "2027-01-01T13:57:23.853Z",
+  "state": "success",
+  "status": "success",
+  "last_attempt_at": "2027-01-02T12:38:12.153Z",
   "record_count": 5,
-  "message": "Explore page 1: Missing or ambiguous Explore inventory on page 1",
+  "message": "success, partial=False, stored 5 records, 0 previous IDs removed",
   "timing": {
-    "retry_at": 1798811899.6227582,
+    "retry_at": 1798893680.6770759,
     "strikes": 0,
     "physical_gap": 12.2,
     "inventory_gap": 30,
-    "inventory_at": 1798811917.422758,
+    "inventory_at": 1798893698.4770758,
     "quota_interval": null,
     "quota_until": 0
   },
-  "last_checked_at": "2026-12-31T13:28:33.385Z",
-  "last_success_at": "2026-12-31T13:28:33.385Z",
-  "error": "Explore page 1: Missing or ambiguous Explore inventory on page 1"
+  "last_checked_at": "2027-01-02T12:38:12.153Z",
+  "last_success_at": "2027-01-02T12:38:12.153Z",
+  "partial": false
 }
