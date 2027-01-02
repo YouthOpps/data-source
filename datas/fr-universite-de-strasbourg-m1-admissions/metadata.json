@@ -10,11 +10,11 @@
   "state": "success",
   "status": "success",
   "record_count": 3,
-  "last_attempt_at": "2027-01-01T15:55:01.864Z",
-  "last_success_at": "2027-01-01T15:55:16.526Z",
-  "last_checked_at": "2027-01-01T15:55:16.526Z",
+  "last_attempt_at": "2027-01-02T14:40:24.347Z",
+  "last_success_at": "2027-01-02T14:40:38.486Z",
+  "last_checked_at": "2027-01-02T14:40:38.486Z",
   "message": "Refresh published 3 records",
   "error": null,
-  "retry_at": 1798818945.767085,
+  "retry_at": 1798900867.9332383,
   "partial": false
 }
